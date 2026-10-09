@@ -1,0 +1,596 @@
+{
+ "review": "Transfusion thresholds and other strategies for guiding red blood cell transfusion",
+ "cochrane_id": "CD002042",
+ "pub_version_dates": {
+  "pub4": "2016-05-27",
+  "pub5": "2021-12-16",
+  "pub6": "2025-10-20"
+ },
+ "version_dois": {
+  "pub4": "10.1002/14651858.CD002042.pub4",
+  "pub5": "10.1002/14651858.CD002042.pub5",
+  "pub6": "10.1002/14651858.CD002042.pub6"
+ },
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "RQ1-transfusion_exposure",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Participants exposed to blood transfusion (all trials)",
+   "confirmed_transitions": [
+    "HIGH throughout pub4-pub6 - no certainty-tier change, the review's most stable graded outcome (analogous to the first review's flat high-certainty threads)"
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.57 (0.49-0.65)",
+     "risk_liberal": "841 per 1000",
+     "risk_restrictive": "479 per 1000",
+     "participants": 12587,
+     "n_studies": 31,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.59 (0.53-0.66)",
+     "risk_liberal": "815 per 1000",
+     "risk_restrictive": "481 per 1000 (432 to 538)",
+     "participants": 20057,
+     "n_studies": 42,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 0.58 (0.52-0.65)",
+     "risk_liberal": "842 per 1000",
+     "risk_restrictive": "488 per 1000 (438 to 547)",
+     "participants": 25901,
+     "n_studies": 52,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-mortality_30day",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "30-day mortality",
+   "confirmed_transitions": [
+    "MODERATE (pub4) -> HIGH (pub5-pub6): a real, dated certainty upgrade between the 2016 and 2021 updates, coinciding with the addition of 17 new trials (per pub5's own WHAT'S NEW description) that resolved the earlier imprecision concern."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.97 (0.81-1.16)",
+     "risk_liberal": "93 per 1000",
+     "risk_restrictive": "90 per 1000",
+     "participants": 10537,
+     "n_studies": 23,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.99 (0.86-1.15)",
+     "risk_liberal": "83 per 1000",
+     "risk_restrictive": "83 per 1000 (71 to 96)",
+     "participants": 16729,
+     "n_studies": 31,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 1.01 (0.90-1.14)",
+     "risk_liberal": "83 per 1000",
+     "risk_restrictive": "83 per 1000 (74 to 94)",
+     "participants": 22575,
+     "n_studies": 44,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-myocardial_infarction",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Morbidity: myocardial infarction",
+   "confirmed_transitions": [
+    "HIGH throughout pub4-pub6 - flat, no certainty-tier change."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 1.08 (0.74-1.60)",
+     "risk_liberal": "17 per 1000",
+     "risk_restrictive": "19 per 1000",
+     "participants": 8303,
+     "n_studies": 16,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 1.04 (0.87-1.24)",
+     "risk_liberal": "32 per 1000",
+     "risk_restrictive": "33 per 1000 (28 to 40)",
+     "participants": 14370,
+     "n_studies": 23,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 1.10 (0.96-1.27)",
+     "risk_liberal": "35 per 1000",
+     "risk_restrictive": "39 per 1000 (34 to 45)",
+     "participants": 20119,
+     "n_studies": 33,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-congestive_heart_failure",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Morbidity: congestive heart failure",
+   "confirmed_transitions": [
+    "LOW (pub4-pub5) -> MODERATE (pub6): a real, dated certainty upgrade at the 2025 update - the risk-of-bias downgrade present in pub4 (and implicitly folded into pub5's combined footnote) drops out entirely by pub6, leaving only a single inconsistency downgrade."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.78 (0.45-1.35)",
+     "risk_liberal": "36 per 1000",
+     "risk_restrictive": "28 per 1000",
+     "participants": 6257,
+     "n_studies": 12,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.83 (0.53-1.29)",
+     "risk_liberal": "35 per 1000",
+     "risk_restrictive": "29 per 1000 (19 to 45)",
+     "participants": 7247,
+     "n_studies": 16,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 0.90 (0.67-1.21)",
+     "risk_liberal": "42 per 1000",
+     "risk_restrictive": "37 per 1000 (28 to 50)",
+     "participants": 11774,
+     "n_studies": 20,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-cva_stroke",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Morbidity: cerebrovascular accident (CVA) - stroke",
+   "confirmed_transitions": [
+    "HIGH throughout pub4-pub6 - flat, no certainty-tier change."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.78 (0.53-1.14)",
+     "risk_liberal": "17 per 1000",
+     "risk_restrictive": "13 per 1000",
+     "participants": 7343,
+     "n_studies": 13,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.84 (0.64-1.09)",
+     "risk_liberal": "17 per 1000",
+     "risk_restrictive": "14 per 1000 (11 to 19)",
+     "participants": 13985,
+     "n_studies": 19,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 1.10 (0.96-1.27)",
+     "risk_liberal": "31 per 1000",
+     "risk_restrictive": "35 per 1000 (30 to 40)",
+     "participants": 19494,
+     "n_studies": 26,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-thromboembolism",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Morbidity: thromboembolism",
+   "confirmed_transitions": [
+    "HIGH (pub4) -> MODERATE (pub5-pub6): a real, dated certainty DOWNGRADE between the 2016 and 2021 updates - the rarer direction of change (most transitions in this class of benchmark trend upward as evidence accumulates), driven by imprecision despite (or perhaps partly because of) the switch from RR (pub4) to OR (pub5-pub6) as the effect measure for this outcome. Comparable in kind to the first review's RQ3-adverse_events 'round-trip' finding - a genuine non-monotonic signal, not smoothed over."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.77 (0.41-1.45)",
+     "risk_liberal": "10 per 1000",
+     "risk_restrictive": "8 per 1000",
+     "participants": 4019,
+     "n_studies": 10,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "OR 1.11 (0.65-1.88)",
+     "risk_liberal": "15 per 1000",
+     "risk_restrictive": "17 per 1000 (10 to 28)",
+     "participants": 4201,
+     "n_studies": 13,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "OR 0.88 (0.67-1.15)",
+     "risk_liberal": "22 per 1000",
+     "risk_restrictive": "20 per 1000 (15 to 26)",
+     "participants": 10491,
+     "n_studies": 21,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-rebleeding",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Morbidity: rebleeding",
+   "confirmed_transitions": [
+    "LOW (pub4) -> MODERATE (pub5) -> [dropped from formal SoF treatment at pub6]. A genuinely new pattern this review adds beyond the first review's repertoire: a thread that existed with a real certainty timeline and then exits formal GRADE treatment entirely, rather than merely gaining or losing a tier. Directly relevant to the benchmark's insufficient-evidence-testing goal (see the first review's Phase 2c) - an item asking 'what is the pub6 certainty for rebleeding' has no correct GRADE-tier answer at all, which is a different kind of abstention test than 'the tier was never stated' (pub1-pub3 pattern) or 'the tier is ambiguous' (combined-outcome pattern)."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.75 (0.51-1.10)",
+     "risk_liberal": "163 per 1000",
+     "risk_restrictive": "144 per 1000",
+     "participants": 3108,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.80 (0.59-1.09)",
+     "risk_liberal": "158 per 1000",
+     "risk_restrictive": "126 per 1000 (93 to 172)",
+     "participants": 3412,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only",
+     "certainty_stated": false,
+     "grade_reason": null
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-pneumonia",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Morbidity: pneumonia",
+   "confirmed_transitions": [
+    "HIGH (pub4 only) -> [dropped from formal SoF treatment from pub5 onward]. A single-version-only graded outcome - the shortest real certainty record in this corpus, and a useful minimal case for an insufficient-evidence test item."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.94 (0.80-1.11)",
+     "risk_liberal": "82 per 1000",
+     "risk_restrictive": "76 per 1000",
+     "participants": 6277,
+     "n_studies": 14,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "certainty_stated": false,
+     "grade_reason": null
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only",
+     "certainty_stated": false,
+     "grade_reason": null
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-infection",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Infection (composite)",
+   "confirmed_transitions": [
+    "[not a formal SoF outcome pre-pub5] -> HIGH (pub5) -> MODERATE (pub6): a thread that both EMERGES (like the first review's RQ6-salt_vs_freebase) and then immediately downgrades on its very next appearance - only 1 real hop, but a real one. Start date 2021-12-16."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2016-05-27",
+     "population_scope": "pooled adults+children",
+     "certainty_stated": false
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-16",
+     "population_scope": "pooled adults+children",
+     "effect": "RR 0.97 (0.88-1.07)",
+     "risk_liberal": "143 per 1000",
+     "risk_restrictive": "139 per 1000 (126 to 153)",
+     "participants": 17104,
+     "n_studies": 25,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 1.02 (0.94-1.11)",
+     "risk_liberal": "151 per 1000",
+     "risk_restrictive": "154 per 1000 (142 to 168)",
+     "participants": 23109,
+     "n_studies": 36,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "rq": "RQ1",
+   "rq_label": "Restrictive versus liberal transfusion threshold (adults)",
+   "outcome": "Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up)",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "adults only (SoF table 1, post-split)",
+     "effect": "RR 1.14 (1.05-1.22)",
+     "risk_liberal": "484 per 1000",
+     "risk_restrictive": "552 per 1000 (508 to 591)",
+     "participants": 2297,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-transfusion_exposure",
+   "rq": "RQ2",
+   "rq_label": "Restrictive versus liberal transfusion threshold (children)",
+   "outcome": "Participants exposed to blood transfusion (all trials)",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "children only (SoF table 2, new at pub6)",
+     "effect": "RR 0.60 (0.47-0.78)",
+     "risk_liberal": "972 per 1000",
+     "risk_restrictive": "583 per 1000 (457 to 758)",
+     "participants": 2456,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-mortality_30day",
+   "rq": "RQ2",
+   "rq_label": "Restrictive versus liberal transfusion threshold (children)",
+   "outcome": "30-day mortality",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "children only (SoF table 2, new at pub6)",
+     "effect": "RR 1.22 (0.72-2.08)",
+     "risk_liberal": "19 per 1000",
+     "risk_restrictive": "23 per 1000 (14 to 39)",
+     "participants": 2571,
+     "n_studies": 7,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for inconsistency."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-nmods",
+   "rq": "RQ2",
+   "rq_label": "Restrictive versus liberal transfusion threshold (children)",
+   "outcome": "Morbidity: (N)MODS (new multiple organ dysfunction syndrome)",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "children only (SoF table 2, new at pub6)",
+     "effect": "RR 0.97 (0.63-1.47)",
+     "risk_liberal": "123 per 1000",
+     "risk_restrictive": "119 per 1000 (78 to 181)",
+     "participants": 637,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-cva",
+   "rq": "RQ2",
+   "rq_label": "Restrictive versus liberal transfusion threshold (children)",
+   "outcome": "Morbidity: cerebrovascular accident (CVA)",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "children only (SoF table 2, new at pub6)",
+     "effect": "OR 0.98 (0.06-15.72)",
+     "risk_liberal": "3 per 1000",
+     "risk_restrictive": "2 per 1000 (0 to 38)",
+     "participants": 799,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-infection",
+   "rq": "RQ2",
+   "rq_label": "Restrictive versus liberal transfusion threshold (children)",
+   "outcome": "Infection (composite)",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "children only (SoF table 2, new at pub6)",
+     "effect": "RR 0.89 (0.73-1.08)",
+     "risk_liberal": "146 per 1000",
+     "risk_restrictive": "130 per 1000 (107 to 158)",
+     "participants": 2364,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-thrombosis",
+   "rq": "RQ2",
+   "rq_label": "Restrictive versus liberal transfusion threshold (children)",
+   "outcome": "Morbidity: thrombosis",
+   "confirmed_transitions": [],
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2025-10-20",
+     "population_scope": "children only (SoF table 2, new at pub6)",
+     "effect": "OR 1.21 (0.49-2.95)",
+     "risk_liberal": "22 per 1000",
+     "risk_restrictive": "26 per 1000 (11 to 62)",
+     "participants": 832,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    }
+   ]
+  }
+ ]
+}

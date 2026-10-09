@@ -1,0 +1,31 @@
+{
+ "benchmark_version": "LES-v1.0",
+ "files": {
+  "data/contamination_audit.json": "0ebcf8038671c865b8f76c43d844225e88056955f84c687b62bd486c756b8500",
+  "data/eic_matched_item_ids.json": "3c766e99bac9efee290ec2902e8a43068925126749d7169099ffcd6b8506816a",
+  "data/full_pool_item_ids.json": "5683358d019523b24c6c2b0c2fb3cba3c0225911139da8260974f3f2ab3299fd",
+  "data/review1/eic_construction_data.json": "74c911b349a1ba55df9aaf771bb103a2bcf45cda2ad6d2aed617d53a605a1777",
+  "data/review1/qa_pairs.json": "378e726a2e1b85c1ed3041be53c60885d0641fca2be673b86857ac18648d2969",
+  "data/review1/qa_pairs_additions.json": "79e5e243925e0895da1f13460ff6f5a67406f7aa52b527803963cd434298796c",
+  "data/review1/review_context.json": "8ceadb0658d5c0945f8dbfcc817f83f838bc03cad43ff09a20872ad440aa5865",
+  "data/review1/trials.json": "369cce901003fa1d0c1d8fd140c36f8ae76a68988ba8fcdb74762435779a23c6",
+  "data/review1/value-timelines.json": "45346eb7191fa84d568feaf3b3673aa4ea5c0d53f62cce4de54963e012a7cb9b",
+  "data/review1/version-history.json": "4f1cdd4128b14bd983acb607ed0a48a8b58115b5a8a0a686c2420bd218cb3f97",
+  "data/review2/eic_construction_data.json": "ab1ad3fc72441dc718f30172c2b953ddf63696be5274f5b5eb23a4ee0f9a53b4",
+  "data/review2/qa_pairs.json": "a5874492133832fe9bcca9f560c7cbe650d0a7c8e9cdd8e3336ada44267e77bb",
+  "data/review2/qa_pairs_additions.json": "837645debd5453a7170a8b529bbe372459c09eec4fce7526afbbf1334bb5fa75",
+  "data/review2/review_context.json": "9b57c8cfd5ef35e2dc23fddb2d46698febfa02bff3be70e5a63b1619e4345f04",
+  "data/review2/trials.json": "3527457649ddd40117bda62e19bfe0b77c496edcfc8320f9b30b59d91a0467ee",
+  "data/review2/value-timelines.json": "90eed62b57d6e418875d70e27c6c9693d2fa1ed8707efa9d82d86c8a52df35da",
+  "data/review2/version-history.json": "65a0407787bc3efe385b7ec01cbca745b9b162add2df3e747b795bb394e5cfc8",
+  "data/review3/eic_construction_data.json": "91a7e163c1f5beba638c36e9a6e638a5dfdbb23118c6063bbae3eb0da2a27845",
+  "data/review3/qa_pairs.json": "e041803fc421b5e6b3bcea65f3fdbb860b0e58636097c994690f89cfc6c7cb99",
+  "data/review3/qa_pairs_additions.json": "af8c7a1b702d90f937962a0276825d53fd61aef8afb5256e14d940da058d275c",
+  "data/review3/review_context.json": "1b12b8911c046295475daaeb1b55b66e8a28d38d259bff883baf6ad08066389c",
+  "data/review3/trials.json": "9a2ce7c0dabae15cd971c45ae1fefdf36443c2f740a69ced849e9b5331d07182",
+  "data/review3/value-timelines.json": "eb4c2556fbd670625e88a0fa7f8774753eb21727e7df3f7f8af25448234e6120",
+  "data/review3/version-history.json": "5193706265e1804ee8114b811345c63edf7a702a124a75406b9851a692bf461e",
+  "data/same_trial_relabels.json": "c67b5c7d0d21138f2f6e72d53835c52e914c47b9711797f816d06dd9d1e2cfca",
+  "data/taxonomy.json": "b4bf3102a510e2d55f94faf4744ada998fff320d10344c903680bf92a81e90ab"
+ }
+}

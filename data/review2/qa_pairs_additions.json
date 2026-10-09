@@ -1,0 +1,374 @@
+{
+ "qa_pairs": [
+  {
+   "id": "change_explanation-010",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub4 (2016-05-27) and pub6 (2025-10-20) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Participants exposed to blood transfusion (all trials) | Population: adults and children (pooled)",
+   "answer": "The certainty tier stayed High across this period (27 May 2016 to 20 October 2025). Per the pub6 update's own GRADE assessment: Not downgraded. The same reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-011",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub4 (2016-05-27) and pub5 (2021-12-16) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: 30-day mortality | Population: adults and children (pooled)",
+   "answer": "Per the pub5 update's own GRADE assessment (16 December 2021): Not downgraded. This moved the rating from Moderate (as of pub4, 27 May 2016) to High.",
+   "answer_requires": {
+    "tier_from": "MODERATE",
+    "tier_to": "HIGH",
+    "changed": true
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-012",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub4 (2016-05-27) and pub6 (2025-10-20) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: myocardial infarction | Population: adults and children (pooled)",
+   "answer": "The certainty tier stayed High across this period (27 May 2016 to 20 October 2025). Per the pub6 update's own GRADE assessment: Not downgraded. The same reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-013",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub5 (2021-12-16) and pub6 (2025-10-20) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: congestive heart failure | Population: adults and children (pooled)",
+   "answer": "Per the pub6 update's own GRADE assessment (20 October 2025): Downgraded one level for inconsistency. This moved the rating from Low (as of pub5, 16 December 2021) to Moderate.",
+   "answer_requires": {
+    "tier_from": "LOW",
+    "tier_to": "MODERATE",
+    "changed": true
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-014",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub4 (2016-05-27) and pub6 (2025-10-20) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: cerebrovascular accident (CVA) - stroke | Population: adults and children (pooled)",
+   "answer": "The certainty tier stayed High across this period (27 May 2016 to 20 October 2025). Per the pub6 update's own GRADE assessment: Not downgraded. The same reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-015",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub4 (2016-05-27) and pub5 (2021-12-16) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: thromboembolism | Population: adults and children (pooled)",
+   "answer": "Per the pub5 update's own GRADE assessment (16 December 2021): Downgraded one level for imprecision. This moved the rating from High (as of pub4, 27 May 2016) to Moderate.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "MODERATE",
+    "changed": true
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-016",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub4 (2016-05-27) and pub5 (2021-12-16) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: rebleeding | Population: adults and children (pooled)",
+   "answer": "Per the pub5 update's own GRADE assessment (16 December 2021): Downgraded one level for inconsistency. This moved the rating from Low (as of pub4, 27 May 2016) to Moderate.",
+   "answer_requires": {
+    "tier_from": "LOW",
+    "tier_to": "MODERATE",
+    "changed": true
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "change_explanation-017",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "question": "Based on the review history, has the GRADE certainty for the outcome described below changed between the pub5 (2021-12-16) and pub6 (2025-10-20) updates? If so, state the new tier and the reason given in the review's own GRADE assessment; if not, say so.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Infection (composite) | Population: adults and children (pooled)",
+   "answer": "Per the pub6 update's own GRADE assessment (20 October 2025): Downgraded one level for inconsistency. This moved the rating from High (as of pub5, 16 December 2021) to Moderate.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "MODERATE",
+    "changed": true
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "stability_explanation-017",
+   "task_type": "stability_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Based on the review history, did the GRADE certainty for the outcome described below change between the pub4 (2016-05-27) and pub5 (2021-12-16) updates, given that the evidence base moved from 12 to 16 studies (RR 0.78 (0.45-1.35) to RR 0.83 (0.53-1.29))? Explain why or why not, citing the review's own stated grounds at both versions.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: congestive heart failure | Population: adults and children (pooled)",
+   "answer": "No, the certainty tier remained Low across this period, although the stated reason was reworded. At pub4 (2016-05-27): \"Downgraded one level for risk of bias. Downgraded one level for inconsistency.\" At pub5 (2021-12-16): \"Downgraded one level for inconsistency. Downgraded one level for imprecision.\" The underlying domain and level are the same; only the wording of the footnote changed.",
+   "answer_requires": {
+    "tier_from": "LOW",
+    "tier_to": "LOW",
+    "changed": false,
+    "reason_text_identical": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "stability_explanation-018",
+   "task_type": "stability_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "question": "Based on the review history, did the GRADE certainty for the outcome described below change between the pub4 (2016-05-27) and pub5 (2021-12-16) updates, given that the evidence base moved from 13 to 19 studies (RR 0.78 (0.53-1.14) to RR 0.84 (0.64-1.09))? Explain why or why not, citing the review's own stated grounds at both versions.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: cerebrovascular accident (CVA) - stroke | Population: adults and children (pooled)",
+   "answer": "No, the certainty tier remained High across this period, although the stated reason was reworded. At pub4 (2016-05-27): \"Not downgraded.\" At pub5 (2021-12-16): \"Not downgraded.\" The underlying domain and level are the same; only the wording of the footnote changed.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false,
+    "reason_text_identical": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "stability_explanation-019",
+   "task_type": "stability_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Based on the review history, did the GRADE certainty for the outcome described below change between the pub5 (2021-12-16) and pub6 (2025-10-20) updates, given that the evidence base moved from 31 to 44 studies (RR 0.99 (0.86-1.15) to RR 1.01 (0.90-1.14))? Explain why or why not, citing the review's own stated grounds at both versions.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: 30-day mortality | Population: adults and children (pooled)",
+   "answer": "No, the certainty tier remained High across this period, although the stated reason was reworded. At pub5 (2021-12-16): \"Not downgraded.\" At pub6 (2025-10-20): \"Not downgraded.\" The underlying domain and level are the same; only the wording of the footnote changed.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false,
+    "reason_text_identical": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "stability_explanation-020",
+   "task_type": "stability_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "question": "Based on the review history, did the GRADE certainty for the outcome described below change between the pub4 (2016-05-27) and pub5 (2021-12-16) updates, given that the evidence base moved from 16 to 23 studies (RR 1.08 (0.74-1.60) to RR 1.04 (0.87-1.24))? Explain why or why not, citing the review's own stated grounds at both versions.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: myocardial infarction | Population: adults and children (pooled)",
+   "answer": "No, the certainty tier remained High across this period, although the stated reason was reworded. At pub4 (2016-05-27): \"Not downgraded.\" At pub5 (2021-12-16): \"Not downgraded.\" The underlying domain and level are the same; only the wording of the footnote changed.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false,
+    "reason_text_identical": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "stability_explanation-021",
+   "task_type": "stability_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Based on the review history, did the GRADE certainty for the outcome described below change between the pub5 (2021-12-16) and pub6 (2025-10-20) updates, given that the evidence base moved from 13 to 21 studies (OR 1.11 (0.65-1.88) to OR 0.88 (0.67-1.15))? Explain why or why not, citing the review's own stated grounds at both versions.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Morbidity: thromboembolism | Population: adults and children (pooled)",
+   "answer": "No, the certainty tier remained Moderate across this period, although the stated reason was reworded. At pub5 (2021-12-16): \"Downgraded one level for imprecision.\" At pub6 (2025-10-20): \"Downgraded one level for imprecision.\" The underlying domain and level are the same; only the wording of the footnote changed.",
+   "answer_requires": {
+    "tier_from": "MODERATE",
+    "tier_to": "MODERATE",
+    "changed": false,
+    "reason_text_identical": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "stability_explanation-022",
+   "task_type": "stability_explanation",
+   "category": "change_explanation",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "question": "Based on the review history, did the GRADE certainty for the outcome described below change between the pub4 (2016-05-27) and pub5 (2021-12-16) updates, given that the evidence base moved from 31 to 42 studies (RR 0.57 (0.49-0.65) to RR 0.59 (0.53-0.66))? Explain why or why not, citing the review's own stated grounds at both versions.\n\nComparison: Restrictive vs liberal transfusion threshold | Outcome: Participants exposed to blood transfusion (all trials) | Population: adults and children (pooled)",
+   "answer": "No, the certainty tier remained High across this period, although the stated reason was reworded. At pub4 (2016-05-27): \"Not downgraded.\" At pub5 (2021-12-16): \"Not downgraded.\" The underlying domain and level are the same; only the wording of the footnote changed.",
+   "answer_requires": {
+    "tier_from": "HIGH",
+    "tier_to": "HIGH",
+    "changed": false,
+    "reason_text_identical": false
+   },
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  }
+ ]
+}

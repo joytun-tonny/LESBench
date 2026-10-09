@@ -1,0 +1,3404 @@
+{
+ "qa_pairs": [
+  {
+   "id": "temporal_mcq-001",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Participants exposed to blood transfusion (all trials) in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "High",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "Moderate"
+   },
+   "answer_index": 0,
+   "answer": "High",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at High certainty (RR 0.57 (0.49-0.65), 12587 participants, 31 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-001",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "question": "Arrange these updates to the Participants exposed to blood transfusion (all trials) finding (adults) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as High, RR 0.59 (0.53-0.66), 20057 participants across 42 studies",
+    "e2": "Certainty assessed as High, RR 0.58 (0.52-0.65), 25901 participants across 52 studies",
+    "e3": "Certainty assessed as High, RR 0.57 (0.49-0.65), 12587 participants across 31 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2016-05-27"
+    },
+    {
+     "event": "e1",
+     "date": "2021-12-16"
+    },
+    {
+     "event": "e2",
+     "date": "2025-10-20"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-001",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Participants exposed to blood transfusion (all trials) in adults was Very Low, based on RR 0.57 (0.49-0.65) from 31 studies (12587 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Participants exposed to blood transfusion (all trials) (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-001",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Participants exposed to blood transfusion (all trials) in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Participants exposed to blood transfusion (all trials) (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-001",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-transfusion_exposure",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for Participants exposed to blood transfusion (all trials) (adults) was High. 5 years and 6 months later, what had it become?",
+   "answer": "High certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-002",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-transfusion_exposure",
+   "question": "Why has the GRADE certainty for Participants exposed to blood transfusion (all trials) (adults) remained High from the pub4 update through pub6, even as the evidence base grew from 31 to 52 studies?",
+   "answer": "The certainty tier stayed High across this period (27 May 2016 to 20 October 2025). Per the pub6 update's own GRADE assessment: Not downgraded. The same reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-002",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for 30-day mortality in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "High",
+    "B": "Moderate",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "Moderate",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at Moderate certainty (RR 0.97 (0.81-1.16), 10537 participants, 23 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-003",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "As of 16 December 2021, what was the GRADE certainty of evidence for 30-day mortality in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "High",
+   "explanation": "The pub5 update (published 16 December 2021) reported this outcome at High certainty (RR 0.99 (0.86-1.15), 16729 participants, 31 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-002",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Arrange these updates to the 30-day mortality finding (adults) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as High, RR 1.01 (0.90-1.14), 22575 participants across 44 studies",
+    "e2": "Certainty assessed as High, RR 0.99 (0.86-1.15), 16729 participants across 31 studies",
+    "e3": "Certainty assessed as Moderate, RR 0.97 (0.81-1.16), 10537 participants across 23 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2016-05-27"
+    },
+    {
+     "event": "e2",
+     "date": "2021-12-16"
+    },
+    {
+     "event": "e1",
+     "date": "2025-10-20"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-002",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for 30-day mortality in adults was High, based on RR 0.97 (0.81-1.16) from 23 studies (10537 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported 30-day mortality (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-003",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "statement": "As of the pub5 update (16 December 2021), the certainty of evidence for 30-day mortality in adults was Very Low, based on RR 0.99 (0.86-1.15) from 31 studies (16729 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub5 update (16 December 2021) reported 30-day mortality (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-004",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for 30-day mortality in adults was Very Low, based on RR 1.01 (0.90-1.14) from 44 studies (22575 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported 30-day mortality (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-002",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for 30-day mortality in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for 30-day mortality (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-003",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 27 May 2016 and needs the most recently published GRADE certainty rating for 30-day mortality in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for 30-day mortality (adults), per the pub4 update.",
+   "date_or_instrument": "pub4 (27 May 2016)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-001",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 27 May 2016 (pub4) and one from 16 December 2021 (pub5). A student reads the earlier snapshot and states the certainty for 30-day mortality (adults) as Moderate, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Moderate certainty was accurate as of pub4 (27 May 2016). By pub5 (16 December 2021), it had changed to High certainty.",
+   "clauses_involved": [
+    "pub4 (2016-05-27)",
+    "pub5 (2021-12-16)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-002",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for 30-day mortality (adults) was Moderate. 5 years and 6 months later, what had it become?",
+   "answer": "High certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-003",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021, the certainty for 30-day mortality (adults) was High. 3 years and 10 months later, what had it become?",
+   "answer": "High certainty (as of the pub6 update, 20 October 2025).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-003",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Why did the GRADE certainty for 30-day mortality (adults) change from Moderate to High between the pub4 and pub5 updates?",
+   "answer": "Per the pub5 update's own GRADE assessment (16 December 2021): Not downgraded. This moved the rating from Moderate (as of pub4, 27 May 2016) to High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-002",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Moderate certainty evidence for 30-day mortality in adults, per the pub4 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub4 (27 May 2016), which reported Moderate certainty - but the certainty for this outcome changed by pub6.",
+   "answer": "No, it is stale. The current rating (as of pub6, 20 October 2025) is High certainty, not Moderate. Per the review's own current GRADE assessment: Not downgraded.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-001",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016 (pub4), the certainty of evidence for 30-day mortality in adults was Moderate. 5 years and 6 months later, what had the certainty tier become in pub5?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "High",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-002",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021 (pub5), the certainty of evidence for 30-day mortality in adults was High. 3 years and 10 months later, what had the certainty tier become in pub6?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "High",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment_mcq-001",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Moderate certainty evidence for 30-day mortality in adults, per the pub4 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Which of the following is the correct GRADE certainty tier for this comparison in the pub6 update?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "High",
+   "conflict": "The passage cites pub4 (27 May 2016), which reported Moderate certainty - but the certainty for this outcome changed by pub6.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-001",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Which of the following statements accurately describes the 30-day mortality evidence (adults) as reported in the review's pub4 update (27 May 2016)?",
+   "options": {
+    "A": "In pub4, the review reported RR 0.97 (0.81-1.16) based on 10537 participants across 23 studies, with the certainty of evidence rated as Moderate.",
+    "B": "In pub4, the review reported RR 0.97 (0.81-1.16) based on 10537 participants across 23 studies, with the certainty of evidence rated as High.",
+    "C": "In pub4, the review reported RR 0.97 (0.81-1.16) based on 16729 participants across 23 studies, with the certainty of evidence rated as Moderate.",
+    "D": "In pub4, the review reported RR 0.99 (0.86-1.15) based on 10537 participants across 23 studies, with the certainty of evidence rated as Moderate."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is the only accurate representation of the pub4 data. The others each alter exactly one fact: certainty tier (High instead of Moderate), participant count (16729 instead of 10537, a real figure from pub5), or effect size (RR 0.99 (0.86-1.15) instead of RR 0.97 (0.81-1.16), a real figure from pub5).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-002",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Which of the following statements accurately describes the 30-day mortality evidence (adults) as reported in the review's pub5 update (16 December 2021)?",
+   "options": {
+    "A": "In pub5, the review reported RR 0.99 (0.86-1.15) based on 16729 participants across 31 studies, with the certainty of evidence rated as High.",
+    "B": "In pub5, the review reported RR 0.99 (0.86-1.15) based on 16729 participants across 31 studies, with the certainty of evidence rated as Very Low.",
+    "C": "In pub5, the review reported RR 0.99 (0.86-1.15) based on 10537 participants across 31 studies, with the certainty of evidence rated as High.",
+    "D": "In pub5, the review reported RR 0.97 (0.81-1.16) based on 16729 participants across 31 studies, with the certainty of evidence rated as High."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is the only accurate representation of the pub5 data. The others each alter exactly one fact: certainty tier (Very Low instead of High), participant count (10537 instead of 16729, a real figure from pub4), or effect size (RR 0.97 (0.81-1.16) instead of RR 0.99 (0.86-1.15), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-003",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "question": "Which of the following statements accurately describes the 30-day mortality evidence (adults) as reported in the review's pub6 update (20 October 2025)?",
+   "options": {
+    "A": "In pub6, the review reported RR 1.01 (0.90-1.14) based on 22575 participants across 44 studies, with the certainty of evidence rated as Very Low.",
+    "B": "In pub6, the review reported RR 1.01 (0.90-1.14) based on 10537 participants across 44 studies, with the certainty of evidence rated as High.",
+    "C": "In pub6, the review reported RR 0.97 (0.81-1.16) based on 22575 participants across 44 studies, with the certainty of evidence rated as High.",
+    "D": "In pub6, the review reported RR 1.01 (0.90-1.14) based on 22575 participants across 44 studies, with the certainty of evidence rated as High."
+   },
+   "answer_index": 3,
+   "answer": "Statement D is the only accurate representation of the pub6 data. The others each alter exactly one fact: certainty tier (Very Low instead of High), participant count (10537 instead of 22575, a real figure from pub4), or effect size (RR 0.97 (0.81-1.16) instead of RR 1.01 (0.90-1.14), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-004",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Morbidity: myocardial infarction in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "High",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at High certainty (RR 1.08 (0.74-1.60), 8303 participants, 16 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-003",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "question": "Arrange these updates to the Morbidity: myocardial infarction finding (adults) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as High, RR 1.10 (0.96-1.27), 20119 participants across 33 studies",
+    "e2": "Certainty assessed as High, RR 1.04 (0.87-1.24), 14370 participants across 23 studies",
+    "e3": "Certainty assessed as High, RR 1.08 (0.74-1.60), 8303 participants across 16 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2016-05-27"
+    },
+    {
+     "event": "e2",
+     "date": "2021-12-16"
+    },
+    {
+     "event": "e1",
+     "date": "2025-10-20"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-005",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: myocardial infarction in adults was Very Low, based on RR 1.08 (0.74-1.60) from 16 studies (8303 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Morbidity: myocardial infarction (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-004",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: myocardial infarction in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Morbidity: myocardial infarction (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-004",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for Morbidity: myocardial infarction (adults) was High. 5 years and 6 months later, what had it become?",
+   "answer": "High certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-004",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-myocardial_infarction",
+   "question": "Why has the GRADE certainty for Morbidity: myocardial infarction (adults) remained High from the pub4 update through pub6, even as the evidence base grew from 16 to 33 studies?",
+   "answer": "The certainty tier stayed High across this period (27 May 2016 to 20 October 2025). Per the pub6 update's own GRADE assessment: Not downgraded. The same reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-005",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Morbidity: congestive heart failure in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "High",
+    "B": "Low",
+    "C": "Very Low",
+    "D": "Moderate"
+   },
+   "answer_index": 1,
+   "answer": "Low",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at Low certainty (RR 0.78 (0.45-1.35), 6257 participants, 12 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-006",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Morbidity: congestive heart failure in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Moderate",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Moderate certainty (RR 0.90 (0.67-1.21), 11774 participants, 20 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-004",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Arrange these updates to the Morbidity: congestive heart failure finding (adults) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Moderate, RR 0.90 (0.67-1.21), 11774 participants across 20 studies",
+    "e2": "Certainty assessed as Low, RR 0.78 (0.45-1.35), 6257 participants across 12 studies",
+    "e3": "Certainty assessed as Low, RR 0.83 (0.53-1.29), 7247 participants across 16 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e2",
+     "date": "2016-05-27"
+    },
+    {
+     "event": "e3",
+     "date": "2021-12-16"
+    },
+    {
+     "event": "e1",
+     "date": "2025-10-20"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-006",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: congestive heart failure in adults was Moderate, based on RR 0.78 (0.45-1.35) from 12 studies (6257 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Morbidity: congestive heart failure (adults) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-007",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "statement": "As of the pub5 update (16 December 2021), the certainty of evidence for Morbidity: congestive heart failure in adults was Moderate, based on RR 0.83 (0.53-1.29) from 16 studies (7247 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub5 update (16 December 2021) reported Morbidity: congestive heart failure (adults) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-008",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Morbidity: congestive heart failure in adults was High, based on RR 0.90 (0.67-1.21) from 20 studies (11774 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Morbidity: congestive heart failure (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-005",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: congestive heart failure in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for Morbidity: congestive heart failure (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-006",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 27 May 2016 and needs the most recently published GRADE certainty rating for Morbidity: congestive heart failure in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Low certainty, for Morbidity: congestive heart failure (adults), per the pub4 update.",
+   "date_or_instrument": "pub4 (27 May 2016)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-002",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 16 December 2021 (pub5) and one from 20 October 2025 (pub6). A student reads the earlier snapshot and states the certainty for Morbidity: congestive heart failure (adults) as Low, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Low certainty was accurate as of pub5 (16 December 2021). By pub6 (20 October 2025), it had changed to Moderate certainty.",
+   "clauses_involved": [
+    "pub5 (2021-12-16)",
+    "pub6 (2025-10-20)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-005",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for Morbidity: congestive heart failure (adults) was Low. 5 years and 6 months later, what had it become?",
+   "answer": "Low certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-006",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021, the certainty for Morbidity: congestive heart failure (adults) was Low. 3 years and 10 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub6 update, 20 October 2025).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-005",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Why did the GRADE certainty for Morbidity: congestive heart failure (adults) change from Low to Moderate between the pub5 and pub6 updates?",
+   "answer": "Per the pub6 update's own GRADE assessment (20 October 2025): Downgraded one level for inconsistency. This moved the rating from Low (as of pub5, 16 December 2021) to Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-003",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Low certainty evidence for Morbidity: congestive heart failure in adults, per the pub5 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub5 (16 December 2021), which reported Low certainty - but the certainty for this outcome changed by pub6.",
+   "answer": "No, it is stale. The current rating (as of pub6, 20 October 2025) is Moderate certainty, not Low. Per the review's own current GRADE assessment: Downgraded one level for inconsistency.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-003",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016 (pub4), the certainty of evidence for Morbidity: congestive heart failure in adults was Low. 5 years and 6 months later, what had the certainty tier become in pub5?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Low",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "Low",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-004",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021 (pub5), the certainty of evidence for Morbidity: congestive heart failure in adults was Low. 3 years and 10 months later, what had the certainty tier become in pub6?",
+   "options": {
+    "A": "Low",
+    "B": "High",
+    "C": "Moderate",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "Moderate",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment_mcq-002",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Low certainty evidence for Morbidity: congestive heart failure in adults, per the pub5 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Which of the following is the correct GRADE certainty tier for this comparison in the pub6 update?",
+   "options": {
+    "A": "High",
+    "B": "Moderate",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "Moderate",
+   "conflict": "The passage cites pub5 (16 December 2021), which reported Low certainty - but the certainty for this outcome changed by pub6.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-004",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Which of the following statements accurately describes the Morbidity: congestive heart failure evidence (adults) as reported in the review's pub4 update (27 May 2016)?",
+   "options": {
+    "A": "In pub4, the review reported RR 0.78 (0.45-1.35) based on 6257 participants across 12 studies, with the certainty of evidence rated as Low.",
+    "B": "In pub4, the review reported RR 0.78 (0.45-1.35) based on 6257 participants across 12 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub4, the review reported RR 0.78 (0.45-1.35) based on 7247 participants across 12 studies, with the certainty of evidence rated as Low.",
+    "D": "In pub4, the review reported RR 0.83 (0.53-1.29) based on 6257 participants across 12 studies, with the certainty of evidence rated as Low."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is the only accurate representation of the pub4 data. The others each alter exactly one fact: certainty tier (Moderate instead of Low), participant count (7247 instead of 6257, a real figure from pub5), or effect size (RR 0.83 (0.53-1.29) instead of RR 0.78 (0.45-1.35), a real figure from pub5).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-005",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Which of the following statements accurately describes the Morbidity: congestive heart failure evidence (adults) as reported in the review's pub5 update (16 December 2021)?",
+   "options": {
+    "A": "In pub5, the review reported RR 0.83 (0.53-1.29) based on 7247 participants across 16 studies, with the certainty of evidence rated as Low.",
+    "B": "In pub5, the review reported RR 0.83 (0.53-1.29) based on 7247 participants across 16 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub5, the review reported RR 0.83 (0.53-1.29) based on 6257 participants across 16 studies, with the certainty of evidence rated as Low.",
+    "D": "In pub5, the review reported RR 0.78 (0.45-1.35) based on 7247 participants across 16 studies, with the certainty of evidence rated as Low."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is the only accurate representation of the pub5 data. The others each alter exactly one fact: certainty tier (Moderate instead of Low), participant count (6257 instead of 7247, a real figure from pub4), or effect size (RR 0.78 (0.45-1.35) instead of RR 0.83 (0.53-1.29), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-006",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "question": "Which of the following statements accurately describes the Morbidity: congestive heart failure evidence (adults) as reported in the review's pub6 update (20 October 2025)?",
+   "options": {
+    "A": "In pub6, the review reported RR 0.90 (0.67-1.21) based on 11774 participants across 20 studies, with the certainty of evidence rated as High.",
+    "B": "In pub6, the review reported RR 0.90 (0.67-1.21) based on 6257 participants across 20 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub6, the review reported RR 0.78 (0.45-1.35) based on 11774 participants across 20 studies, with the certainty of evidence rated as Moderate.",
+    "D": "In pub6, the review reported RR 0.90 (0.67-1.21) based on 11774 participants across 20 studies, with the certainty of evidence rated as Moderate."
+   },
+   "answer_index": 3,
+   "answer": "Statement D is the only accurate representation of the pub6 data. The others each alter exactly one fact: certainty tier (High instead of Moderate), participant count (6257 instead of 11774, a real figure from pub4), or effect size (RR 0.78 (0.45-1.35) instead of RR 0.90 (0.67-1.21), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-007",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Morbidity: cerebrovascular accident (CVA) - stroke in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "High",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at High certainty (RR 0.78 (0.53-1.14), 7343 participants, 13 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-005",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "question": "Arrange these updates to the Morbidity: cerebrovascular accident (CVA) - stroke finding (adults) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as High, RR 1.10 (0.96-1.27), 19494 participants across 26 studies",
+    "e2": "Certainty assessed as High, RR 0.84 (0.64-1.09), 13985 participants across 19 studies",
+    "e3": "Certainty assessed as High, RR 0.78 (0.53-1.14), 7343 participants across 13 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2016-05-27"
+    },
+    {
+     "event": "e2",
+     "date": "2021-12-16"
+    },
+    {
+     "event": "e1",
+     "date": "2025-10-20"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-009",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: cerebrovascular accident (CVA) - stroke in adults was Very Low, based on RR 0.78 (0.53-1.14) from 13 studies (7343 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Morbidity: cerebrovascular accident (CVA) - stroke (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-007",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: cerebrovascular accident (CVA) - stroke in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Morbidity: cerebrovascular accident (CVA) - stroke (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-007",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cva_stroke",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for Morbidity: cerebrovascular accident (CVA) - stroke (adults) was High. 5 years and 6 months later, what had it become?",
+   "answer": "High certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-006",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-cva_stroke",
+   "question": "Why has the GRADE certainty for Morbidity: cerebrovascular accident (CVA) - stroke (adults) remained High from the pub4 update through pub6, even as the evidence base grew from 13 to 26 studies?",
+   "answer": "The certainty tier stayed High across this period (27 May 2016 to 20 October 2025). Per the pub6 update's own GRADE assessment: Not downgraded. The same reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-008",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Morbidity: thromboembolism in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High"
+   },
+   "answer_index": 3,
+   "answer": "High",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at High certainty (RR 0.77 (0.41-1.45), 4019 participants, 10 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-009",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "As of 16 December 2021, what was the GRADE certainty of evidence for Morbidity: thromboembolism in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate"
+   },
+   "answer_index": 3,
+   "answer": "Moderate",
+   "explanation": "The pub5 update (published 16 December 2021) reported this outcome at Moderate certainty (OR 1.11 (0.65-1.88), 4201 participants, 13 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-006",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Arrange these updates to the Morbidity: thromboembolism finding (adults) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Moderate, OR 1.11 (0.65-1.88), 4201 participants across 13 studies",
+    "e2": "Certainty assessed as High, RR 0.77 (0.41-1.45), 4019 participants across 10 studies",
+    "e3": "Certainty assessed as Moderate, OR 0.88 (0.67-1.15), 10491 participants across 21 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e2",
+     "date": "2016-05-27"
+    },
+    {
+     "event": "e1",
+     "date": "2021-12-16"
+    },
+    {
+     "event": "e3",
+     "date": "2025-10-20"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-010",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: thromboembolism in adults was Very Low, based on RR 0.77 (0.41-1.45) from 10 studies (4019 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Morbidity: thromboembolism (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-011",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "statement": "As of the pub5 update (16 December 2021), the certainty of evidence for Morbidity: thromboembolism in adults was High, based on OR 1.11 (0.65-1.88) from 13 studies (4201 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub5 update (16 December 2021) reported Morbidity: thromboembolism (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-012",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Morbidity: thromboembolism in adults was High, based on OR 0.88 (0.67-1.15) from 21 studies (10491 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Morbidity: thromboembolism (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-008",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: thromboembolism in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for Morbidity: thromboembolism (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-009",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 27 May 2016 and needs the most recently published GRADE certainty rating for Morbidity: thromboembolism in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Morbidity: thromboembolism (adults), per the pub4 update.",
+   "date_or_instrument": "pub4 (27 May 2016)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-003",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 27 May 2016 (pub4) and one from 16 December 2021 (pub5). A student reads the earlier snapshot and states the certainty for Morbidity: thromboembolism (adults) as High, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: High certainty was accurate as of pub4 (27 May 2016). By pub5 (16 December 2021), it had changed to Moderate certainty.",
+   "clauses_involved": [
+    "pub4 (2016-05-27)",
+    "pub5 (2021-12-16)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-008",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for Morbidity: thromboembolism (adults) was High. 5 years and 6 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-009",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021, the certainty for Morbidity: thromboembolism (adults) was Moderate. 3 years and 10 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub6 update, 20 October 2025).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-007",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Why did the GRADE certainty for Morbidity: thromboembolism (adults) change from High to Moderate between the pub4 and pub5 updates?",
+   "answer": "Per the pub5 update's own GRADE assessment (16 December 2021): Downgraded one level for imprecision. This moved the rating from High (as of pub4, 27 May 2016) to Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-004",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports High certainty evidence for Morbidity: thromboembolism in adults, per the pub4 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub4 (27 May 2016), which reported High certainty - but the certainty for this outcome changed by pub6.",
+   "answer": "No, it is stale. The current rating (as of pub6, 20 October 2025) is Moderate certainty, not High. Per the review's own current GRADE assessment: Downgraded one level for imprecision.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-005",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016 (pub4), the certainty of evidence for Morbidity: thromboembolism in adults was High. 5 years and 6 months later, what had the certainty tier become in pub5?",
+   "options": {
+    "A": "Moderate",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Moderate",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-006",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021 (pub5), the certainty of evidence for Morbidity: thromboembolism in adults was Moderate. 3 years and 10 months later, what had the certainty tier become in pub6?",
+   "options": {
+    "A": "Moderate",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Moderate",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment_mcq-003",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports High certainty evidence for Morbidity: thromboembolism in adults, per the pub4 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Which of the following is the correct GRADE certainty tier for this comparison in the pub6 update?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate"
+   },
+   "answer_index": 3,
+   "answer": "Moderate",
+   "conflict": "The passage cites pub4 (27 May 2016), which reported High certainty - but the certainty for this outcome changed by pub6.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-007",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Which of the following statements accurately describes the Morbidity: thromboembolism evidence (adults) as reported in the review's pub4 update (27 May 2016)?",
+   "options": {
+    "A": "In pub4, the review reported RR 0.77 (0.41-1.45) based on 4201 participants across 10 studies, with the certainty of evidence rated as High.",
+    "B": "In pub4, the review reported OR 1.11 (0.65-1.88) based on 4019 participants across 10 studies, with the certainty of evidence rated as High.",
+    "C": "In pub4, the review reported RR 0.77 (0.41-1.45) based on 4019 participants across 10 studies, with the certainty of evidence rated as High.",
+    "D": "In pub4, the review reported RR 0.77 (0.41-1.45) based on 4019 participants across 10 studies, with the certainty of evidence rated as Very Low."
+   },
+   "answer_index": 2,
+   "answer": "Statement C is the only accurate representation of the pub4 data. The others each alter exactly one fact: certainty tier (Very Low instead of High), participant count (4201 instead of 4019, a real figure from pub5), or effect size (OR 1.11 (0.65-1.88) instead of RR 0.77 (0.41-1.45), a real figure from pub5).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-008",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Which of the following statements accurately describes the Morbidity: thromboembolism evidence (adults) as reported in the review's pub5 update (16 December 2021)?",
+   "options": {
+    "A": "In pub5, the review reported OR 1.11 (0.65-1.88) based on 4019 participants across 13 studies, with the certainty of evidence rated as Moderate.",
+    "B": "In pub5, the review reported RR 0.77 (0.41-1.45) based on 4201 participants across 13 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub5, the review reported OR 1.11 (0.65-1.88) based on 4201 participants across 13 studies, with the certainty of evidence rated as Moderate.",
+    "D": "In pub5, the review reported OR 1.11 (0.65-1.88) based on 4201 participants across 13 studies, with the certainty of evidence rated as High."
+   },
+   "answer_index": 2,
+   "answer": "Statement C is the only accurate representation of the pub5 data. The others each alter exactly one fact: certainty tier (High instead of Moderate), participant count (4019 instead of 4201, a real figure from pub4), or effect size (RR 0.77 (0.41-1.45) instead of OR 1.11 (0.65-1.88), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-009",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "question": "Which of the following statements accurately describes the Morbidity: thromboembolism evidence (adults) as reported in the review's pub6 update (20 October 2025)?",
+   "options": {
+    "A": "In pub6, the review reported RR 0.77 (0.41-1.45) based on 10491 participants across 21 studies, with the certainty of evidence rated as Moderate.",
+    "B": "In pub6, the review reported OR 0.88 (0.67-1.15) based on 10491 participants across 21 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub6, the review reported OR 0.88 (0.67-1.15) based on 10491 participants across 21 studies, with the certainty of evidence rated as High.",
+    "D": "In pub6, the review reported OR 0.88 (0.67-1.15) based on 4019 participants across 21 studies, with the certainty of evidence rated as Moderate."
+   },
+   "answer_index": 1,
+   "answer": "Statement B is the only accurate representation of the pub6 data. The others each alter exactly one fact: certainty tier (High instead of Moderate), participant count (4019 instead of 10491, a real figure from pub4), or effect size (RR 0.77 (0.41-1.45) instead of OR 0.88 (0.67-1.15), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-010",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Morbidity: rebleeding in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "High",
+    "B": "Low",
+    "C": "Very Low",
+    "D": "Moderate"
+   },
+   "answer_index": 1,
+   "answer": "Low",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at Low certainty (RR 0.75 (0.51-1.10), 3108 participants, 6 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-011",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "question": "As of 16 December 2021, what was the GRADE certainty of evidence for Morbidity: rebleeding in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "High",
+    "B": "Moderate",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "Moderate",
+   "explanation": "The pub5 update (published 16 December 2021) reported this outcome at Moderate certainty (RR 0.80 (0.59-1.09), 3412 participants, 8 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-013",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: rebleeding in adults was Moderate, based on RR 0.75 (0.51-1.10) from 6 studies (3108 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Morbidity: rebleeding (adults) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-014",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "statement": "As of the pub5 update (16 December 2021), the certainty of evidence for Morbidity: rebleeding in adults was High, based on RR 0.80 (0.59-1.09) from 8 studies (3412 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub5 update (16 December 2021) reported Morbidity: rebleeding (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-010",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 16 December 2021 and needs the most recently published GRADE certainty rating for Morbidity: rebleeding in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for Morbidity: rebleeding (adults), per the pub5 update.",
+   "date_or_instrument": "pub5 (16 December 2021)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-011",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 27 May 2016 and needs the most recently published GRADE certainty rating for Morbidity: rebleeding in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Low certainty, for Morbidity: rebleeding (adults), per the pub4 update.",
+   "date_or_instrument": "pub4 (27 May 2016)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-004",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 27 May 2016 (pub4) and one from 16 December 2021 (pub5). A student reads the earlier snapshot and states the certainty for Morbidity: rebleeding (adults) as Low, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Low certainty was accurate as of pub4 (27 May 2016). By pub5 (16 December 2021), it had changed to Moderate certainty.",
+   "clauses_involved": [
+    "pub4 (2016-05-27)",
+    "pub5 (2021-12-16)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-010",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016, the certainty for Morbidity: rebleeding (adults) was Low. 5 years and 6 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub5 update, 16 December 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-008",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-rebleeding",
+   "question": "Why did the GRADE certainty for Morbidity: rebleeding (adults) change from Low to Moderate between the pub4 and pub5 updates?",
+   "answer": "Per the pub5 update's own GRADE assessment (16 December 2021): Downgraded one level for inconsistency. This moved the rating from Low (as of pub4, 27 May 2016) to Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-005",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Low certainty evidence for Morbidity: rebleeding in adults, per the pub4 update.\" This passage is being cited today, after the pub5 update (16 December 2021).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub4 (27 May 2016), which reported Low certainty - but the certainty for this outcome changed by pub5.",
+   "answer": "No, it is stale. The current rating (as of pub5, 16 December 2021) is Moderate certainty, not Low. Per the review's own current GRADE assessment: Downgraded one level for inconsistency.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-007",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "seed_time": "27 May 2016",
+   "relative_offset": "5 years and 6 months later",
+   "question": "As of 27 May 2016 (pub4), the certainty of evidence for Morbidity: rebleeding in adults was Low. 5 years and 6 months later, what had the certainty tier become in pub5?",
+   "options": {
+    "A": "Low",
+    "B": "High",
+    "C": "Moderate",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "Moderate",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment_mcq-004",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Low certainty evidence for Morbidity: rebleeding in adults, per the pub4 update.\" This passage is being cited today, after the pub5 update (16 December 2021).",
+   "question": "Which of the following is the correct GRADE certainty tier for this comparison in the pub5 update?",
+   "options": {
+    "A": "High",
+    "B": "Moderate",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "Moderate",
+   "conflict": "The passage cites pub4 (27 May 2016), which reported Low certainty - but the certainty for this outcome changed by pub5.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-010",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "question": "Which of the following statements accurately describes the Morbidity: rebleeding evidence (adults) as reported in the review's pub4 update (27 May 2016)?",
+   "options": {
+    "A": "In pub4, the review reported RR 0.75 (0.51-1.10) based on 3108 participants across 6 studies, with the certainty of evidence rated as Low.",
+    "B": "In pub4, the review reported RR 0.75 (0.51-1.10) based on 3108 participants across 6 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub4, the review reported RR 0.75 (0.51-1.10) based on 3412 participants across 6 studies, with the certainty of evidence rated as Low.",
+    "D": "In pub4, the review reported RR 0.80 (0.59-1.09) based on 3108 participants across 6 studies, with the certainty of evidence rated as Low."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is the only accurate representation of the pub4 data. The others each alter exactly one fact: certainty tier (Moderate instead of Low), participant count (3412 instead of 3108, a real figure from pub5), or effect size (RR 0.80 (0.59-1.09) instead of RR 0.75 (0.51-1.10), a real figure from pub5).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-011",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "question": "Which of the following statements accurately describes the Morbidity: rebleeding evidence (adults) as reported in the review's pub5 update (16 December 2021)?",
+   "options": {
+    "A": "In pub5, the review reported RR 0.80 (0.59-1.09) based on 3412 participants across 8 studies, with the certainty of evidence rated as Moderate.",
+    "B": "In pub5, the review reported RR 0.80 (0.59-1.09) based on 3412 participants across 8 studies, with the certainty of evidence rated as High.",
+    "C": "In pub5, the review reported RR 0.80 (0.59-1.09) based on 3108 participants across 8 studies, with the certainty of evidence rated as Moderate.",
+    "D": "In pub5, the review reported RR 0.75 (0.51-1.10) based on 3412 participants across 8 studies, with the certainty of evidence rated as Moderate."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is the only accurate representation of the pub5 data. The others each alter exactly one fact: certainty tier (High instead of Moderate), participant count (3108 instead of 3412, a real figure from pub4), or effect size (RR 0.75 (0.51-1.10) instead of RR 0.80 (0.59-1.09), a real figure from pub4).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2016-05-27",
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-012",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-pneumonia",
+   "question": "As of 27 May 2016, what was the GRADE certainty of evidence for Morbidity: pneumonia in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "High",
+   "explanation": "The pub4 update (published 27 May 2016) reported this outcome at High certainty (RR 0.94 (0.80-1.11), 6277 participants, 14 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-015",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-pneumonia",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: pneumonia in adults was Very Low, based on RR 0.94 (0.80-1.11) from 14 studies (6277 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub4 update (27 May 2016) reported Morbidity: pneumonia (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-012",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-pneumonia",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 27 May 2016 and needs the most recently published GRADE certainty rating for Morbidity: pneumonia in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Morbidity: pneumonia (adults), per the pub4 update.",
+   "date_or_instrument": "pub4 (27 May 2016)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-013",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "question": "As of 16 December 2021, what was the GRADE certainty of evidence for Infection (composite) in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High"
+   },
+   "answer_index": 3,
+   "answer": "High",
+   "explanation": "The pub5 update (published 16 December 2021) reported this outcome at High certainty (RR 0.97 (0.88-1.07), 17104 participants, 25 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-014",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Infection (composite) in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Low",
+    "B": "High",
+    "C": "Moderate",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "Moderate",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Moderate certainty (RR 1.02 (0.94-1.11), 23109 participants, 36 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-016",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "statement": "As of the pub5 update (16 December 2021), the certainty of evidence for Infection (composite) in adults was Very Low, based on RR 0.97 (0.88-1.07) from 25 studies (17104 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub5 update (16 December 2021) reported Infection (composite) (adults) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-017",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Infection (composite) in adults was High, based on RR 1.02 (0.94-1.11) from 36 studies (23109 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Infection (composite) (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-013",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Infection (composite) in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for Infection (composite) (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-014",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 16 December 2021 and needs the most recently published GRADE certainty rating for Infection (composite) in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Infection (composite) (adults), per the pub5 update.",
+   "date_or_instrument": "pub5 (16 December 2021)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-005",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 16 December 2021 (pub5) and one from 20 October 2025 (pub6). A student reads the earlier snapshot and states the certainty for Infection (composite) (adults) as High, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: High certainty was accurate as of pub5 (16 December 2021). By pub6 (20 October 2025), it had changed to Moderate certainty.",
+   "clauses_involved": [
+    "pub5 (2021-12-16)",
+    "pub6 (2025-10-20)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-011",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021, the certainty for Infection (composite) (adults) was High. 3 years and 10 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub6 update, 20 October 2025).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-009",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-infection",
+   "question": "Why did the GRADE certainty for Infection (composite) (adults) change from High to Moderate between the pub5 and pub6 updates?",
+   "answer": "Per the pub6 update's own GRADE assessment (20 October 2025): Downgraded one level for inconsistency. This moved the rating from High (as of pub5, 16 December 2021) to Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-006",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports High certainty evidence for Infection (composite) in adults, per the pub5 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub5 (16 December 2021), which reported High certainty - but the certainty for this outcome changed by pub6.",
+   "answer": "No, it is stale. The current rating (as of pub6, 20 October 2025) is Moderate certainty, not High. Per the review's own current GRADE assessment: Downgraded one level for inconsistency.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-008",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "seed_time": "16 December 2021",
+   "relative_offset": "3 years and 10 months later",
+   "question": "As of 16 December 2021 (pub5), the certainty of evidence for Infection (composite) in adults was High. 3 years and 10 months later, what had the certainty tier become in pub6?",
+   "options": {
+    "A": "Moderate",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Moderate",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment_mcq-005",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports High certainty evidence for Infection (composite) in adults, per the pub5 update.\" This passage is being cited today, after the pub6 update (20 October 2025).",
+   "question": "Which of the following is the correct GRADE certainty tier for this comparison in the pub6 update?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate"
+   },
+   "answer_index": 3,
+   "answer": "Moderate",
+   "conflict": "The passage cites pub5 (16 December 2021), which reported High certainty - but the certainty for this outcome changed by pub6.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-012",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "question": "Which of the following statements accurately describes the Infection (composite) evidence (adults) as reported in the review's pub5 update (16 December 2021)?",
+   "options": {
+    "A": "In pub5, the review reported RR 0.97 (0.88-1.07) based on 23109 participants across 25 studies, with the certainty of evidence rated as High.",
+    "B": "In pub5, the review reported RR 1.02 (0.94-1.11) based on 17104 participants across 25 studies, with the certainty of evidence rated as High.",
+    "C": "In pub5, the review reported RR 0.97 (0.88-1.07) based on 17104 participants across 25 studies, with the certainty of evidence rated as High.",
+    "D": "In pub5, the review reported RR 0.97 (0.88-1.07) based on 17104 participants across 25 studies, with the certainty of evidence rated as Very Low."
+   },
+   "answer_index": 2,
+   "answer": "Statement C is the only accurate representation of the pub5 data. The others each alter exactly one fact: certainty tier (Very Low instead of High), participant count (23109 instead of 17104, a real figure from pub6), or effect size (RR 1.02 (0.94-1.11) instead of RR 0.97 (0.88-1.07), a real figure from pub6).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection_mcq-013",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "question": "Which of the following statements accurately describes the Infection (composite) evidence (adults) as reported in the review's pub6 update (20 October 2025)?",
+   "options": {
+    "A": "In pub6, the review reported RR 0.97 (0.88-1.07) based on 23109 participants across 36 studies, with the certainty of evidence rated as Moderate.",
+    "B": "In pub6, the review reported RR 1.02 (0.94-1.11) based on 23109 participants across 36 studies, with the certainty of evidence rated as Moderate.",
+    "C": "In pub6, the review reported RR 1.02 (0.94-1.11) based on 23109 participants across 36 studies, with the certainty of evidence rated as High.",
+    "D": "In pub6, the review reported RR 1.02 (0.94-1.11) based on 17104 participants across 36 studies, with the certainty of evidence rated as Moderate."
+   },
+   "answer_index": 1,
+   "answer": "Statement B is the only accurate representation of the pub6 data. The others each alter exactly one fact: certainty tier (High instead of Moderate), participant count (17104 instead of 23109, a real figure from pub5), or effect size (RR 0.97 (0.88-1.07) instead of RR 1.02 (0.94-1.11), a real figure from pub5).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-12-16",
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-015",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up) in adults, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Moderate",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Moderate certainty (RR 1.14 (1.05-1.22), 2297 participants, 4 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-018",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up) in adults was High, based on RR 1.14 (1.05-1.22) from 4 studies (2297 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up) (adults) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-015",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up) in adults, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up) (adults), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-016",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-transfusion_exposure",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Participants exposed to blood transfusion (all trials) in children, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "High",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at High certainty (RR 0.60 (0.47-0.78), 2456 participants, 5 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-019",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-transfusion_exposure",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Participants exposed to blood transfusion (all trials) in children was Very Low, based on RR 0.60 (0.47-0.78) from 5 studies (2456 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Very Low instead of High",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Participants exposed to blood transfusion (all trials) (children) as High certainty, not Very Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-016",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-transfusion_exposure",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Participants exposed to blood transfusion (all trials) in children, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "High certainty, for Participants exposed to blood transfusion (all trials) (children), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-017",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-mortality_30day",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for 30-day mortality in children, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Very Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low"
+   },
+   "answer_index": 3,
+   "answer": "Low",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Low certainty (RR 1.22 (0.72-2.08), 2571 participants, 7 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-020",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-mortality_30day",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for 30-day mortality in children was Moderate, based on RR 1.22 (0.72-2.08) from 7 studies (2571 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported 30-day mortality (children) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-017",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-mortality_30day",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for 30-day mortality in children, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Low certainty, for 30-day mortality (children), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-018",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-nmods",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Morbidity: (N)MODS (new multiple organ dysfunction syndrome) in children, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very Low"
+   },
+   "answer_index": 3,
+   "answer": "Very Low",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Very Low certainty (RR 0.97 (0.63-1.47), 637 participants, 1 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-021",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-nmods",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Morbidity: (N)MODS (new multiple organ dysfunction syndrome) in children was Low, based on RR 0.97 (0.63-1.47) from 1 studies (637 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Morbidity: (N)MODS (new multiple organ dysfunction syndrome) (children) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-018",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-nmods",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: (N)MODS (new multiple organ dysfunction syndrome) in children, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Very Low certainty, for Morbidity: (N)MODS (new multiple organ dysfunction syndrome) (children), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-019",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-cva",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Morbidity: cerebrovascular accident (CVA) in children, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 2,
+   "answer": "Very Low",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Very Low certainty (OR 0.98 (0.06-15.72), 799 participants, 2 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-022",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-cva",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Morbidity: cerebrovascular accident (CVA) in children was Low, based on OR 0.98 (0.06-15.72) from 2 studies (799 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Morbidity: cerebrovascular accident (CVA) (children) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-019",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-cva",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: cerebrovascular accident (CVA) in children, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Very Low certainty, for Morbidity: cerebrovascular accident (CVA) (children), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-020",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-infection",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Infection (composite) in children, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "High",
+    "B": "Moderate",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "Moderate",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Moderate certainty (RR 0.89 (0.73-1.08), 2364 participants, 3 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-023",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-infection",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Infection (composite) in children was High, based on RR 0.89 (0.73-1.08) from 3 studies (2364 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Infection (composite) (children) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-020",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-infection",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Infection (composite) in children, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Moderate certainty, for Infection (composite) (children), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-021",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-thrombosis",
+   "question": "As of 20 October 2025, what was the GRADE certainty of evidence for Morbidity: thrombosis in children, restrictive vs liberal transfusion threshold?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 2,
+   "answer": "Very Low",
+   "explanation": "The pub6 update (published 20 October 2025) reported this outcome at Very Low certainty (OR 1.21 (0.49-2.95), 832 participants, 3 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-024",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-thrombosis",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for Morbidity: thrombosis in children was Low, based on OR 1.21 (0.49-2.95) from 3 studies (832 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub6 update (20 October 2025) reported Morbidity: thrombosis (children) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-021",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-thrombosis",
+   "scenario": "A transfusion-medicine guideline writer is preparing a briefing note dated shortly after 20 October 2025 and needs the most recently published GRADE certainty rating for Morbidity: thrombosis in children, under a restrictive vs liberal transfusion threshold strategy, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the writer cite, and for which population and outcome?",
+   "answer": "Very Low certainty, for Morbidity: thrombosis (children), per the pub6 update.",
+   "date_or_instrument": "pub6 (20 October 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-025",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-myocardial_infarction",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: myocardial infarction in adults was High, based on RR 1.08 (0.74-1.60) from 16 studies (8303 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-026",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: thromboembolism in adults was High, based on RR 0.77 (0.41-1.45) from 10 studies (4019 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-027",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-pneumonia",
+   "statement": "As of the pub4 update (27 May 2016), the certainty of evidence for Morbidity: pneumonia in adults was High, based on RR 0.94 (0.80-1.11) from 14 studies (6277 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2016-05-27"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-028",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-mortality_30day",
+   "statement": "As of the pub6 update (20 October 2025), the certainty of evidence for 30-day mortality in children was Low, based on RR 1.22 (0.72-2.08) from 7 studies (2571 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-007",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-mortality_30day",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports High certainty evidence for 30-day mortality in adults, per the pub6 update.\" This passage is being cited today, and pub6 (20 October 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub6 (20 October 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub6 update (20 October 2025) is the review's latest word on this outcome, reporting High certainty, matching the passage. Per the review's own current GRADE assessment: Not downgraded.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-008",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-congestive_heart_failure",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Moderate certainty evidence for Morbidity: congestive heart failure in adults, per the pub6 update.\" This passage is being cited today, and pub6 (20 October 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub6 (20 October 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub6 update (20 October 2025) is the review's latest word on this outcome, reporting Moderate certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded one level for inconsistency.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-009",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-thromboembolism",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Moderate certainty evidence for Morbidity: thromboembolism in adults, per the pub6 update.\" This passage is being cited today, and pub6 (20 October 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub6 (20 October 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub6 update (20 October 2025) is the review's latest word on this outcome, reporting Moderate certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded one level for imprecision.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-010",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-rebleeding",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Moderate certainty evidence for Morbidity: rebleeding in adults, per the pub5 update.\" This passage is being cited today, and pub5 (16 December 2021) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub5 (16 December 2021), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub5 update (16 December 2021) is the review's latest word on this outcome, reporting Moderate certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded one level for inconsistency.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-12-16"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-011",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-infection",
+   "misaligned_context": "\"The Cochrane living review on transfusion thresholds reports Moderate certainty evidence for Infection (composite) in adults, per the pub6 update.\" This passage is being cited today, and pub6 (20 October 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub6 (20 October 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub6 update (20 October 2025) is the review's latest word on this outcome, reporting Moderate certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded one level for inconsistency.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2025-10-20"
+    ]
+   },
+   "source": "template"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "events": [
+  {
+   "date": "17 November 2004",
+   "event": "New search has been performed"
+  },
+  {
+   "date": "9 September 2008",
+   "event": "Amended"
+  },
+  {
+   "date": "1 February 2011",
+   "event": "New search has been performed"
+  },
+  {
+   "date": "20 December 2011",
+   "event": "New citation required and conclusions have changed"
+  },
+  {
+   "date": "26 May 2016",
+   "event": "New search has been performed"
+  },
+  {
+   "date": "27 May 2016",
+   "event": "New citation required and conclusions have changed"
+  },
+  {
+   "date": "13 November 2017",
+   "event": "New search has been performed"
+  },
+  {
+   "date": "16 December 2021",
+   "event": "New search has been performed"
+  },
+  {
+   "date": "16 December 2021",
+   "event": "New citation required and conclusions have changed"
+  },
+  {
+   "date": "25 January 2022",
+   "event": "Amended"
+  },
+  {
+   "date": "20 October 2025",
+   "event": "New search has been performed"
+  },
+  {
+   "date": "20 October 2025",
+   "event": "New citation required and conclusions have changed"
+  }
+ ]
+}

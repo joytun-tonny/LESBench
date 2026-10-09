@@ -1,0 +1,297 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Auer 2024",
+   "title": "Electronic nicotine-delivery systems for smoking cessation",
+   "authors": "Auer R; Schoeni A; Jacot-Sadowski I; Berlin I; Stuber MJ",
+   "year": "2024",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa2308815"
+  },
+  {
+   "label": "Auer 2024a"
+  },
+  {
+   "label": "Avila 2024",
+   "title": "Using pod based e-cigarettes and nicotine pouches to reduce harm for adults with low socioeconomic status who smoke: a pilot randomized controlled trial",
+   "authors": "Avila JC; Maglalang DD; Nollen N; Lee SC; Suh R; Malone M",
+   "year": "2024",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntae047"
+  },
+  {
+   "label": "Begh 2021",
+   "title": "Examining the effectiveness of general practitioner and nurse promotion of electronic cigarettes versus standard care for smoking reduction and abstinence in hardcore smokers with smoking-related chronic disease: a randomised controlled trial",
+   "authors": "Begh R; Bateman P; Williams N; Grabey J; Stevens R",
+   "year": "2021",
+   "venue": "Statistical Analysis Report, Version 2.0",
+   "doi": "10.1186/s13063-019-3850-1"
+  },
+  {
+   "label": "Bullen 2013",
+   "title": "Electronic cigarettes for smoking cessation: a randomised controlled trial",
+   "authors": "Bullen C; Howe C; Laugesen M; McRobbie H; Parag V; Williman J",
+   "year": "2013",
+   "venue": "Lancet",
+   "doi": "10.1016/j.jvs.2014.01.028"
+  },
+  {
+   "label": "Caponnetto 2013a"
+  },
+  {
+   "label": "Carpenter 2017",
+   "title": "A naturalistic, randomized pilot trial of e-cigarettes: uptake, exposure, and behavioral effects",
+   "authors": "Carpenter MJ; Heckman BW; Wahlquist AE; Wagener TL; Goniewicz ML; Gray KM",
+   "year": "2017",
+   "venue": "Cancer Epidemiology, Biomarkers & Prevention",
+   "doi": "10.1158/1055-9965.epi-17-0460"
+  },
+  {
+   "label": "Carpenter 2017a"
+  },
+  {
+   "label": "Carpenter 2017b"
+  },
+  {
+   "label": "Carpenter 2023",
+   "title": "Complementary approaches to examining relationships between e-cigarettes and smoking: novel data from the US",
+   "authors": "Carpenter MJ; Wahlquist A; Cummings KM; Smith T",
+   "year": "2023",
+   "venue": "SRNT 29th Annual Meeting; 2023 Mar 1-4; San Antonio (TX), USA. SYM5-1",
+   "doi": null
+  },
+  {
+   "label": "Cobb 2021",
+   "title": "Effect of an electronic nicotine delivery system with 0, 8, or 36 mg/mL liquid nicotine versus a cigarette substitute on tobacco-related toxicant exposure: a four-arm, parallel-group, randomised, controlled trial",
+   "authors": "Cobb CO; Foulds J; Veldheer S; Lopez AA; Yingst JM",
+   "year": "2021",
+   "venue": "Lancet Respiratory Medicine",
+   "doi": "10.1016/s2213-2600(21)00022-9"
+  },
+  {
+   "label": "Dawkins 2020",
+   "title": "A cluster feasibility trial to explore the uptake and use of e-cigarettes versus usual care offered to smokers attending homeless centres in Great Britain",
+   "authors": "Dawkins L; Bauld L; Ford A; Robson D; Hajek P; Parrott S",
+   "year": "2020",
+   "venue": "PloS One",
+   "doi": "10.32388/vsy13h"
+  },
+  {
+   "label": "ESTxENDS Trial"
+  },
+  {
+   "label": "Edmiston 2022"
+  },
+  {
+   "label": "Eisenberg 2020",
+   "title": "Effect of e-cigarettes plus counseling vs counseling alone on smoking cessation: a randomized clinical trial",
+   "authors": "Eisenberg MJ; Hébert-Losier M; Windle SB; Greenspoon T; Brandys T; Fülöp T",
+   "year": "2020",
+   "venue": "JAMA",
+   "doi": "10.1001/jama.2020.18889"
+  },
+  {
+   "label": "George 2019",
+   "title": "Cardiovascular effects of switching from tobacco cigarettes to electronic cigarettes",
+   "authors": "George J; Hussain M; Vadiveloo T; Ireland S; Hopkinson P; Struthers AD",
+   "year": "2019",
+   "venue": "Journal of the American College of Cardiology",
+   "doi": "10.1016/j.jacc.2019.09.067"
+  },
+  {
+   "label": "Hajek 2019",
+   "title": "A randomized trial of e-cigarettes versus nicotine-replacement therapy",
+   "authors": "Hajek P; Phillips-Waller A; Przulj D; Pesola F; Myers Smith K; Bisal N",
+   "year": "2019",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/nejmoa1808779"
+  },
+  {
+   "label": "Hajek 2022",
+   "title": "Electronic cigarettes versus nicotine patches for smoking cessation in pregnancy: a randomized controlled trial",
+   "authors": "Hajek P; Przulj D; Pesola F; Griffiths C; Walton R; McRobbie H",
+   "year": "2022",
+   "venue": "Nature Medicine",
+   "doi": "10.1038/s41591-022-01808-0"
+  },
+  {
+   "label": "Hajek 2022c"
+  },
+  {
+   "label": "Halpern 2018",
+   "title": "A pragmatic trial of e-cigarettes, incentives, and drugs for smoking cessation",
+   "authors": "Halpern SD; Harhay MO; Saulsgiver K; Brophy C; Troxel AB; Volpp KG",
+   "year": "2018",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/nejmsa1715757"
+  },
+  {
+   "label": "Holliday 2019",
+   "title": "A feasibility study with embedded pilot randomised controlled trial and process evaluation of electronic cigarettes for smoking cessation in patients with periodontitis",
+   "authors": "Holliday R; Preshaw PM; Ryan V; Sniehotta FF; McDonald S; Bauld L",
+   "year": "2019",
+   "venue": "Pilot and Feasibility Studies",
+   "doi": "10.1186/s40814-019-0451-4"
+  },
+  {
+   "label": "Holliday 2019b"
+  },
+  {
+   "label": "Holliday 2019c"
+  },
+  {
+   "label": "ISRCTN14140672"
+  },
+  {
+   "label": "Kale 2025",
+   "title": "Providing an e-cigarette starter kit for smoking cessation and reduction as adjunct to usual care to smokers with a mental health condition: findings from the ESCAPE feasibility study",
+   "authors": "Kale D; Beard E; Pervin J; Wu Q; Ratschen E",
+   "year": "2025",
+   "venue": "BMC Psychiatry",
+   "doi": "10.1186/s12888-024-06387-7"
+  },
+  {
+   "label": "Klonizakis 2022",
+   "title": "Medium-and longer-term cardiovascular effects of e-cigarettes in adults making a stop-smoking attempt: a randomized controlled trial",
+   "authors": "Klonizakis M; Gumber A; McIntosh E; Brose LS",
+   "year": "2022",
+   "venue": "BMC Medicine",
+   "doi": "10.1186/s12916-022-02451-9"
+  },
+  {
+   "label": "Kouroutzoglou 2024",
+   "title": "Smoking cessation medicines and e-cigarettes in smokers with obesity",
+   "authors": "Kouroutzoglou A; Ioakeimidis N; Terentes-Printzios D; Tsabras T; Katsi V; Lazaros G",
+   "year": "2024",
+   "venue": "European Heart Journal",
+   "doi": "10.1093/eurheartj/ehae666.2955"
+  },
+  {
+   "label": "Lee 2018",
+   "title": "E-cigarettes versus nicotine patches for perioperative smoking cessation: a pilot randomized trial",
+   "authors": "Lee SM; Tenney R; Wallace AW; Arjomandi M",
+   "year": "2018",
+   "venue": "PeerJ",
+   "doi": "10.7717/peerj.5609"
+  },
+  {
+   "label": "Lee 2018a"
+  },
+  {
+   "label": "Lucchiari 2020"
+  },
+  {
+   "label": "Lucchiari 2022",
+   "title": "Nicotine-free e-cigarettes might promote tobacco smoking reduction better than nicotine delivery devices: results of a double-blind randomized controlled trial at 1 year",
+   "authors": "Lucchiari C; Masiero M; Mazzocco K; Veronesi G; Maisonneuve P; Jemos C",
+   "year": "2022",
+   "venue": "Current Oncology (Toronto, Ont.)",
+   "doi": "10.3390/curroncol29110676"
+  },
+  {
+   "label": "Meier 2017",
+   "title": "A pilot randomized crossover trial of electronic cigarette sampling among smokers",
+   "authors": "Meier E; Wahlquist AE; Heckman BW; Cummings KM; Froeliger B; Carpenter MJ",
+   "year": "2017",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntw157"
+  },
+  {
+   "label": "Myers-Smith 2022"
+  },
+  {
+   "label": "NCT02417467"
+  },
+  {
+   "label": "NCT03492463"
+  },
+  {
+   "label": "Okuyemi 2022",
+   "title": "A randomized trial of nicotine vs. no-nicotine e-cigarettes among African American smokers: changes in smoking and tobacco biomarkers",
+   "authors": "Okuyemi KS; Ojo-Fati O; Aremu TO; Friedrichsen CS; Grude L; Oyenuga M",
+   "year": "2022",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntab212"
+  },
+  {
+   "label": "Piper 2025",
+   "title": "The impact of three alternate nicotine-delivery products on combusted cigarette use: a randomized controlled trial",
+   "authors": "Piper ME; Schlam TR; Donny EC; Kobinsky K; Matthews J; Piasecki TM",
+   "year": "2025",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntae014"
+  },
+  {
+   "label": "Piper 2025b"
+  },
+  {
+   "label": "Pope 2024",
+   "title": "CessatiOn of Smoking Trial in the Emergency Department (COSTED): a multicentre randomised controlled trial",
+   "authors": "Pope I; Clark LV; Clark A; Ward E; Belderson P; Stirling S",
+   "year": "2024",
+   "venue": "Emergency Medicine Journal",
+   "doi": "10.1136/emermed-2023-213824"
+  },
+  {
+   "label": "Pratt 2022",
+   "title": "E-cigarette provision to promote switching in cigarette smokers with serious mental illness - a randomized trial",
+   "authors": "Pratt SI; Brunette MF; Ferron JC; Santos M; Sargent J; Xie H",
+   "year": "2022",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntac082"
+  },
+  {
+   "label": "Pulvers 2020",
+   "title": "Effect of pod e-cigarettes vs cigarettes on carcinogen exposure among African American and Latinx smokers: a randomized clinical trial",
+   "authors": "Pulvers K; Nollen NL; Rice M; Schmid CH; Qu K; Benowitz NL",
+   "year": "2020",
+   "venue": "JAMA Network Open",
+   "doi": "10.1001/jamanetworkopen.2020.26324"
+  },
+  {
+   "label": "Rose 2023"
+  },
+  {
+   "label": "Russell 2021"
+  },
+  {
+   "label": "Smith 2025",
+   "title": "Pilot study to test the feasibility for a randomized controlled trial of e-cigarettes as harm reduction tools among people who smoke and previously failed to quit with pharmacotherapy",
+   "authors": "Smith TT; Crawford A; Wahlquist AE; Cummings KM; Rojewski AM; McClure EA",
+   "year": "2025",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntae212"
+  },
+  {
+   "label": "Tuisku 2024",
+   "title": "Electronic cigcarettes vs varenicline for smoking cessation in adults: a randomized clinical trial",
+   "authors": "Tuisku A; Rahkola M; Nieminen P; Toljamo T",
+   "year": "2024",
+   "venue": "JAMA Internal Medicine",
+   "doi": "10.1001/jamainternmed.2024.1822"
+  },
+  {
+   "label": "Vojjala 2025",
+   "title": "Switching to e-cigarettes as harm reduction among individuals with chronic disease who currently smoke: results of a pilot randomized controlled trial",
+   "authors": "Vojjala M; Stevens ER; Nicholson A; Morgan T; Kaneria A; Xiang G",
+   "year": "2025",
+   "venue": "Nicotine & Tobacco Research",
+   "doi": "10.1093/ntr/ntae158"
+  },
+  {
+   "label": "Wagener 2023",
+   "title": "E-cigarette versus combination nicotine replacement therapy delivered through state quitlines on smoking abstinence following a recent failed quit attempt: a randomized trial",
+   "authors": "Wagener T; Beebe L; Businelle M; Carpenter M; Hinton A; Hart J",
+   "year": "2023",
+   "venue": "Society for Research on Nicotine and Tobacco (SRNT) 29th Annual Meeting; 2023 Mar 1-4; San Antonio (TX), USA",
+   "doi": "10.1016/j.lana.2025.101351"
+  },
+  {
+   "label": "Walele 2018"
+  },
+  {
+   "label": "Xu 2023"
+  }
+ ]
+}

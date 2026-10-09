@@ -1,0 +1,1630 @@
+{
+ "hops": [
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub1",
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bullen 2013"
+   ],
+   "new_papers": [
+    "Bullen 2013"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018"
+   ],
+   "new_papers": [
+    "Hajek 2019",
+    "Lee 2018"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Bullen 2013"
+   ],
+   "new_papers": [
+    "Lee 2018"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lee 2018",
+    "Hajek 2019"
+   ],
+   "new_papers": [
+    "Lee 2018",
+    "Hajek 2019"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub1",
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a"
+   ],
+   "new_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Lucchiari 2020"
+   ],
+   "new_papers": [
+    "Lucchiari 2020"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "Bullen 2013"
+   ],
+   "new_papers": [
+    "Meier 2017"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Caponnetto 2013a",
+    "NCT02417467"
+   ],
+   "new_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Caponnetto 2013a",
+    "NCT02417467"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020",
+    "ISRCTN14140672"
+   ],
+   "new_papers": [
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020",
+    "ISRCTN14140672"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "new_papers": [
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "George 2019",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019",
+    "NCT02417467"
+   ],
+   "new_papers": [
+    "George 2019",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019",
+    "NCT02417467"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018",
+    "Russell 2021"
+   ],
+   "new_papers": [
+    "Russell 2021"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018",
+    "Russell 2021"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Klonizakis 2022",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Klonizakis 2022"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Klonizakis 2022",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Klonizakis 2022",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Hajek 2022c"
+   ],
+   "new_papers": [
+    "Hajek 2022c"
+   ],
+   "dropped_papers": [
+    "Hajek 2022"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Klonizakis 2022",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Hajek 2022c"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Klonizakis 2022",
+    "Kouroutzoglou 2024",
+    "Lee 2018",
+    "Myers-Smith 2022",
+    "Russell 2021",
+    "Vojjala 2025",
+    "Hajek 2022c"
+   ],
+   "new_papers": [
+    "Kouroutzoglou 2024",
+    "Vojjala 2025"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Bullen 2013"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Bullen 2013"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Wagener 2023"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Lee 2018a",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Lee 2018a"
+   ],
+   "dropped_papers": [
+    "Lee 2018"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Lee 2018a",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2022",
+    "Lee 2018a",
+    "Myers-Smith 2022",
+    "Piper 2025b",
+    "Smith 2025",
+    "Wagener 2023"
+   ],
+   "new_papers": [
+    "Piper 2025b",
+    "Smith 2025"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Hajek 2019"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Hajek 2019"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Hajek 2019"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Hajek 2019",
+    "Bullen 2013"
+   ],
+   "new_papers": [
+    "Bullen 2013"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Hajek 2019",
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2019",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Myers-Smith 2022",
+    "Hajek 2022"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2019",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Lee 2018",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2019",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Wagener 2023"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Lee 2018",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2019",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Lee 2018a",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2019",
+    "Hajek 2022"
+   ],
+   "new_papers": [
+    "Lee 2018a"
+   ],
+   "dropped_papers": [
+    "Lee 2018"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Lee 2018a",
+    "Wagener 2023",
+    "Bullen 2013",
+    "Myers-Smith 2022",
+    "Hajek 2019",
+    "Hajek 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Hajek 2019",
+    "Hajek 2022",
+    "Lee 2018a",
+    "Myers-Smith 2022",
+    "Piper 2025b",
+    "Smith 2025",
+    "Wagener 2023"
+   ],
+   "new_papers": [
+    "Piper 2025b",
+    "Smith 2025"
+   ],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Lucchiari 2020"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Eisenberg 2020",
+    "Lucchiari 2020"
+   ],
+   "new_papers": [
+    "Eisenberg 2020"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Eisenberg 2020",
+    "Lucchiari 2020"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Lucchiari 2020"
+   ],
+   "new_papers": [
+    "Cobb 2021"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Lucchiari 2020"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Lucchiari 2020"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Lucchiari 2020"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Klonizakis 2022",
+    "Lucchiari 2022"
+   ],
+   "new_papers": [
+    "Klonizakis 2022",
+    "Lucchiari 2022"
+   ],
+   "dropped_papers": [
+    "Lucchiari 2020"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Klonizakis 2022",
+    "Lucchiari 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Klonizakis 2022",
+    "Lucchiari 2022"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Klonizakis 2022",
+    "Lucchiari 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Klonizakis 2022",
+    "Lucchiari 2022",
+    "Tuisku 2024"
+   ],
+   "new_papers": [
+    "Tuisku 2024"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Meier 2017",
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "Bullen 2013",
+    "Eisenberg 2020"
+   ],
+   "new_papers": [
+    "Eisenberg 2020"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Meier 2017",
+    "Bullen 2013",
+    "Eisenberg 2020"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "Bullen 2013",
+    "Eisenberg 2020"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Meier 2017",
+    "Bullen 2013",
+    "Eisenberg 2020"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "Eisenberg 2020",
+    "Bullen 2013",
+    "Okuyemi 2022",
+    "NCT03492463"
+   ],
+   "new_papers": [
+    "Okuyemi 2022",
+    "NCT03492463"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Meier 2017",
+    "Eisenberg 2020",
+    "Bullen 2013",
+    "Okuyemi 2022",
+    "NCT03492463"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "Eisenberg 2020",
+    "Bullen 2013",
+    "Okuyemi 2022",
+    "NCT03492463"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Meier 2017",
+    "Eisenberg 2020",
+    "Bullen 2013",
+    "Okuyemi 2022",
+    "NCT03492463"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "Rose 2023",
+    "Eisenberg 2020",
+    "Bullen 2013",
+    "Okuyemi 2022"
+   ],
+   "new_papers": [
+    "Rose 2023"
+   ],
+   "dropped_papers": [
+    "NCT03492463"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Meier 2017",
+    "Rose 2023",
+    "Eisenberg 2020",
+    "Bullen 2013",
+    "Okuyemi 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Eisenberg 2020",
+    "Meier 2017",
+    "Okuyemi 2022",
+    "Rose 2023"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Caponnetto 2013a",
+    "NCT02417467"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Eisenberg 2020",
+    "Caponnetto 2013a"
+   ],
+   "new_papers": [
+    "Eisenberg 2020"
+   ],
+   "dropped_papers": [
+    "NCT02417467"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Eisenberg 2020",
+    "Caponnetto 2013a"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Caponnetto 2013a"
+   ],
+   "new_papers": [
+    "Bullen 2013",
+    "Cobb 2021"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Caponnetto 2013a"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Okuyemi 2022",
+    "Caponnetto 2013a",
+    "NCT03492463"
+   ],
+   "new_papers": [
+    "Okuyemi 2022",
+    "NCT03492463"
+   ],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Okuyemi 2022",
+    "Caponnetto 2013a",
+    "NCT03492463"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Okuyemi 2022",
+    "Caponnetto 2013a",
+    "Lucchiari 2022",
+    "NCT03492463"
+   ],
+   "new_papers": [
+    "Lucchiari 2022"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Okuyemi 2022",
+    "Caponnetto 2013a",
+    "Lucchiari 2022",
+    "NCT03492463"
+   ],
+   "target_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Rose 2023",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Okuyemi 2022",
+    "Caponnetto 2013a",
+    "Lucchiari 2022"
+   ],
+   "new_papers": [
+    "Rose 2023"
+   ],
+   "dropped_papers": [
+    "NCT03492463"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Meier 2017",
+    "George 2019",
+    "Rose 2023",
+    "Bullen 2013",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "Okuyemi 2022",
+    "Caponnetto 2013a",
+    "Lucchiari 2022"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a",
+    "Cobb 2021",
+    "Eisenberg 2020",
+    "George 2019",
+    "Lucchiari 2022",
+    "Meier 2017",
+    "Okuyemi 2022",
+    "Rose 2023",
+    "Tuisku 2024"
+   ],
+   "new_papers": [
+    "Tuisku 2024"
+   ],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020",
+    "ISRCTN14140672"
+   ],
+   "target_papers": [
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020"
+   ],
+   "new_papers": [
+    "Dawkins 2020",
+    "Eisenberg 2020"
+   ],
+   "dropped_papers": [
+    "ISRCTN14140672"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020"
+   ],
+   "target_papers": [
+    "Begh 2021",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020"
+   ],
+   "new_papers": [
+    "Begh 2021"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Begh 2021",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020"
+   ],
+   "target_papers": [
+    "Begh 2021",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020",
+    "Pratt 2022"
+   ],
+   "new_papers": [
+    "Pratt 2022"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Begh 2021",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2020",
+    "Pratt 2022"
+   ],
+   "target_papers": [
+    "Begh 2021",
+    "Carpenter 2023",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2022",
+    "Pratt 2022",
+    "ESTxENDS Trial"
+   ],
+   "new_papers": [
+    "Carpenter 2023",
+    "Lucchiari 2022",
+    "ESTxENDS Trial"
+   ],
+   "dropped_papers": [
+    "Lucchiari 2020"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Begh 2021",
+    "Carpenter 2023",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019",
+    "Lucchiari 2022",
+    "Pratt 2022",
+    "ESTxENDS Trial"
+   ],
+   "target_papers": [
+    "Auer 2024a",
+    "Begh 2021",
+    "Carpenter 2023",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019b",
+    "Lucchiari 2022",
+    "Pope 2024",
+    "Pratt 2022",
+    "Xu 2023"
+   ],
+   "new_papers": [
+    "Auer 2024a",
+    "Holliday 2019b",
+    "Pope 2024",
+    "Xu 2023"
+   ],
+   "dropped_papers": [
+    "Holliday 2019",
+    "ESTxENDS Trial"
+   ],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Auer 2024a",
+    "Begh 2021",
+    "Carpenter 2023",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019b",
+    "Lucchiari 2022",
+    "Pope 2024",
+    "Pratt 2022",
+    "Xu 2023"
+   ],
+   "target_papers": [
+    "Auer 2024a",
+    "Begh 2021",
+    "Carpenter 2023",
+    "Dawkins 2020",
+    "Eisenberg 2020",
+    "Halpern 2018",
+    "Holliday 2019b",
+    "Lucchiari 2022",
+    "Pope 2024",
+    "Pratt 2022",
+    "Xu 2023"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "target_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "new_papers": [
+    "Eisenberg 2020"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "target_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "target_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "target_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "target_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017a",
+    "Auer 2024",
+    "Carpenter 2023",
+    "Holliday 2019b"
+   ],
+   "new_papers": [
+    "Carpenter 2017a",
+    "Auer 2024",
+    "Carpenter 2023",
+    "Holliday 2019b"
+   ],
+   "dropped_papers": [
+    "Carpenter 2017",
+    "Holliday 2019"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "Eisenberg 2020",
+    "Walele 2018",
+    "Carpenter 2017a",
+    "Auer 2024",
+    "Carpenter 2023",
+    "Holliday 2019b"
+   ],
+   "target_papers": [
+    "Auer 2024",
+    "Carpenter 2017a",
+    "Carpenter 2023",
+    "Eisenberg 2020",
+    "Holliday 2019b",
+    "Kale 2025",
+    "Piper 2025",
+    "Walele 2018"
+   ],
+   "new_papers": [
+    "Kale 2025",
+    "Piper 2025"
+   ],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "George 2019",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Holliday 2019",
+    "NCT02417467"
+   ],
+   "target_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019"
+   ],
+   "new_papers": [
+    "Pulvers 2020",
+    "Eisenberg 2020"
+   ],
+   "dropped_papers": [
+    "NCT02417467"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019"
+   ],
+   "target_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019",
+    "Begh 2021"
+   ],
+   "new_papers": [
+    "Begh 2021"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019",
+    "Begh 2021"
+   ],
+   "target_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Pratt 2022",
+    "Edmiston 2022",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019",
+    "Begh 2021"
+   ],
+   "new_papers": [
+    "Pratt 2022",
+    "Edmiston 2022"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Pratt 2022",
+    "Edmiston 2022",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019",
+    "Begh 2021"
+   ],
+   "target_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Pratt 2022",
+    "Edmiston 2022",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019",
+    "Begh 2021",
+    "ESTxENDS Trial"
+   ],
+   "new_papers": [
+    "ESTxENDS Trial"
+   ],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub8",
+   "target_version": "pub9",
+   "predecessor_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Pratt 2022",
+    "Edmiston 2022",
+    "Walele 2018",
+    "Carpenter 2017",
+    "Eisenberg 2020",
+    "Holliday 2019",
+    "Begh 2021",
+    "ESTxENDS Trial"
+   ],
+   "target_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Pratt 2022",
+    "Edmiston 2022",
+    "Walele 2018",
+    "Carpenter 2017b",
+    "Auer 2024",
+    "Carpenter 2023",
+    "Eisenberg 2020",
+    "Holliday 2019c",
+    "Pope 2024",
+    "Begh 2021"
+   ],
+   "new_papers": [
+    "Carpenter 2017b",
+    "Auer 2024",
+    "Carpenter 2023",
+    "Holliday 2019c",
+    "Pope 2024"
+   ],
+   "dropped_papers": [
+    "Carpenter 2017",
+    "Holliday 2019",
+    "ESTxENDS Trial"
+   ],
+   "real_n_studies_target": 12
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "predecessor_version": "pub9",
+   "target_version": "pub10",
+   "predecessor_papers": [
+    "George 2019",
+    "Pulvers 2020",
+    "Pratt 2022",
+    "Edmiston 2022",
+    "Walele 2018",
+    "Carpenter 2017b",
+    "Auer 2024",
+    "Carpenter 2023",
+    "Eisenberg 2020",
+    "Holliday 2019c",
+    "Pope 2024",
+    "Begh 2021"
+   ],
+   "target_papers": [
+    "Auer 2024",
+    "Avila 2024",
+    "Begh 2021",
+    "Carpenter 2017a",
+    "Carpenter 2023",
+    "Edmiston 2022",
+    "Eisenberg 2020",
+    "George 2019",
+    "Holliday 2019c",
+    "Kale 2025",
+    "Piper 2025",
+    "Pope 2024",
+    "Pratt 2022",
+    "Pulvers 2020",
+    "Walele 2018"
+   ],
+   "new_papers": [
+    "Avila 2024",
+    "Carpenter 2017a",
+    "Kale 2025",
+    "Piper 2025"
+   ],
+   "dropped_papers": [
+    "Carpenter 2017b"
+   ],
+   "real_n_studies_target": 15
+  },
+  {
+   "thread_id": "RQ1-cessation",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Bullen 2013"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Bullen 2013"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a"
+   ],
+   "target_papers": [
+    "Bullen 2013",
+    "Caponnetto 2013a"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Bullen 2013"
+   ],
+   "target_papers": [
+    "Bullen 2013"
+   ],
+   "new_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "real_n_studies_target": 0
+  }
+ ]
+}

@@ -1,0 +1,1197 @@
+{
+ "hops": [
+  {
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Brenes 2007",
+    "Chu 2008",
+    "Doyne 1987",
+    "Dunn 2005",
+    "Epstein 1986",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hess-Homeier 1981",
+    "Hoffman 2010",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Martinsen 1985",
+    "Mather 2002",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Pilu 2007",
+    "Reuter 1984",
+    "Schuch 2011",
+    "Setaro 1985",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 1997",
+    "Singh 2005",
+    "Veale 1992",
+    "Williams 2008"
+   ],
+   "target_papers": [
+    "Abdollahi 2017",
+    "Bademli 2023",
+    "Barclay 2014",
+    "Belvederi Murri 2015",
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Brenes 2007",
+    "Brush 2022",
+    "Cheung 2018",
+    "Chu 2008",
+    "De Groot 2019",
+    "Doose 2015",
+    "Doyne 1987",
+    "Dunn 2005",
+    "Epstein 1986",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Heinzel 2022",
+    "Heissel 2015",
+    "Hemat-Far 2012",
+    "Hess-Homeier 1981",
+    "Ho 2014",
+    "Hoffman 2010",
+    "Huang 2015",
+    "Khoshnab 2017",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Kruisdijk 2018",
+    "La Rocque 2021",
+    "Legrand 2014",
+    "Legrand 2016",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Olson 2017",
+    "Orth 1979",
+    "Pilu 2007",
+    "Prakhinkit 2014",
+    "Reuter 1984",
+    "Roy 2018",
+    "Salehi 2016",
+    "Schuch 2015",
+    "Setaro 1985",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 2005",
+    "Siqueira 2016",
+    "Taheri 2018",
+    "Veale 1992",
+    "Wang 2022",
+    "Williams 2008",
+    "Yu 2023"
+   ],
+   "new_papers": [
+    "Abdollahi 2017",
+    "Bademli 2023",
+    "Barclay 2014",
+    "Belvederi Murri 2015",
+    "Brush 2022",
+    "Cheung 2018",
+    "De Groot 2019",
+    "Doose 2015",
+    "Heinzel 2022",
+    "Heissel 2015",
+    "Ho 2014",
+    "Huang 2015",
+    "Khoshnab 2017",
+    "Kruisdijk 2018",
+    "La Rocque 2021",
+    "Legrand 2014",
+    "Legrand 2016",
+    "Olson 2017",
+    "Prakhinkit 2014",
+    "Roy 2018",
+    "Salehi 2016",
+    "Schuch 2015",
+    "Siqueira 2016",
+    "Taheri 2018",
+    "Wang 2022",
+    "Yu 2023"
+   ],
+   "dropped_papers": [
+    "Martinsen 1985",
+    "Mather 2002",
+    "Schuch 2011",
+    "Singh 1997"
+   ],
+   "real_n_studies_target": 57
+  },
+  {
+   "thread_id": "RQ1-symptoms_follow_up",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 1999",
+    "Fremont 1987",
+    "Gary 2010",
+    "Klein 1985",
+    "Krogh 2009",
+    "Mather 2002",
+    "Sims 2009",
+    "Singh 1997"
+   ],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Fremont 1987",
+    "Gary 2010",
+    "Heinzel 2022",
+    "Huang 2015",
+    "Klein 1985",
+    "Krogh 2009",
+    "Sims 2009",
+    "Wang 2022"
+   ],
+   "new_papers": [
+    "Heinzel 2022",
+    "Huang 2015",
+    "Wang 2022"
+   ],
+   "dropped_papers": [
+    "Mather 2002",
+    "Singh 1997"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "RQ1-completed_intervention",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Chu 2008",
+    "Dunn 2005",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hoffman 2010",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Martinsen 1985",
+    "Mather 2002",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Pilu 2007",
+    "Schuch 2011",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 1997",
+    "Singh 2005",
+    "Veale 1992",
+    "Williams 2008"
+   ],
+   "target_papers": [
+    "Abdollahi 2017",
+    "Bademli 2023",
+    "Barclay 2014",
+    "Belvederi Murri 2015",
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Brush 2022",
+    "Cheung 2018",
+    "Chu 2008",
+    "De Groot 2019",
+    "Doose 2015",
+    "Dunn 2005",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Haller 2018",
+    "Heinzel 2022",
+    "Heissel 2015",
+    "Hemat-Far 2012",
+    "Ho 2014",
+    "Hoffman 2010",
+    "Huang 2015",
+    "Khoshnab 2017",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Kruisdijk 2018",
+    "La Rocque 2021",
+    "Legrand 2014",
+    "Legrand 2016",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Olson 2017",
+    "Orth 1979",
+    "Pilu 2007",
+    "Prakhinkit 2014",
+    "Roy 2018",
+    "Salehi 2016",
+    "Schuch 2015",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 2005",
+    "Siqueira 2016",
+    "Taheri 2018",
+    "Veale 1992",
+    "Williams 2008",
+    "Yu 2023"
+   ],
+   "new_papers": [
+    "Abdollahi 2017",
+    "Bademli 2023",
+    "Barclay 2014",
+    "Belvederi Murri 2015",
+    "Brush 2022",
+    "Cheung 2018",
+    "De Groot 2019",
+    "Doose 2015",
+    "Haller 2018",
+    "Heinzel 2022",
+    "Heissel 2015",
+    "Ho 2014",
+    "Huang 2015",
+    "Khoshnab 2017",
+    "Kruisdijk 2018",
+    "La Rocque 2021",
+    "Legrand 2014",
+    "Legrand 2016",
+    "Olson 2017",
+    "Prakhinkit 2014",
+    "Roy 2018",
+    "Salehi 2016",
+    "Schuch 2015",
+    "Siqueira 2016",
+    "Taheri 2018",
+    "Yu 2023"
+   ],
+   "dropped_papers": [
+    "Martinsen 1985",
+    "Mather 2002",
+    "Schuch 2011",
+    "Singh 1997"
+   ],
+   "real_n_studies_target": 51
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Dunn 2005",
+    "Knubben 2007",
+    "Singh 1997",
+    "Singh 2005",
+    "Sims 2009"
+   ],
+   "target_papers": [
+    "Belvederi Murri 2015",
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Doose 2015",
+    "Dunn 2005",
+    "Knubben 2007",
+    "Legrand 2016",
+    "Prakhinkit 2014",
+    "Sims 2009",
+    "Singh 2005"
+   ],
+   "new_papers": [
+    "Belvederi Murri 2015",
+    "Blumenthal 1999",
+    "Doose 2015",
+    "Legrand 2016",
+    "Prakhinkit 2014"
+   ],
+   "dropped_papers": [
+    "Singh 1997"
+   ],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fremont 1987",
+    "Epstein 1986",
+    "Hess-Homeier 1981",
+    "Klein 1985",
+    "Setaro 1985",
+    "Fetsch 1979",
+    "Gary 2010"
+   ],
+   "target_papers": [
+    "De Groot 2019",
+    "Epstein 1986",
+    "Fetsch 1979",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hess-Homeier 1981",
+    "Huang 2015",
+    "Karg 2020",
+    "Klein 1985",
+    "Setaro 1985"
+   ],
+   "new_papers": [
+    "De Groot 2019",
+    "Huang 2015",
+    "Karg 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "RQ2-completed_intervention",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fetsch 1979",
+    "Fremont 1987",
+    "Gary 2010",
+    "Klein 1985"
+   ],
+   "target_papers": [
+    "De Groot 2019",
+    "Fetsch 1979",
+    "Fremont 1987",
+    "Gary 2010",
+    "Huang 2015",
+    "Karg 2020",
+    "Klein 1985"
+   ],
+   "new_papers": [
+    "De Groot 2019",
+    "Huang 2015",
+    "Karg 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_physical",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Gary 2010"
+   ],
+   "target_papers": [
+    "Gary 2010",
+    "Huang 2015"
+   ],
+   "new_papers": [
+    "Huang 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_mental",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Gary 2010"
+   ],
+   "target_papers": [
+    "Gary 2010",
+    "Huang 2015"
+   ],
+   "new_papers": [
+    "Huang 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_other",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Gary 2010"
+   ],
+   "target_papers": [
+    "Huang 2015"
+   ],
+   "new_papers": [
+    "Huang 2015"
+   ],
+   "dropped_papers": [
+    "Gary 2010"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Brenes 2007"
+   ],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Brenes 2007",
+    "Khoshnab 2017"
+   ],
+   "new_papers": [
+    "Khoshnab 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ3-symptoms_follow_up",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999"
+   ],
+   "new_papers": [
+    "Blumenthal 1999"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ3-completed_intervention",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a"
+   ],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Hidalgo 2021",
+    "Khoshnab 2017"
+   ],
+   "new_papers": [
+    "Hidalgo 2021",
+    "Khoshnab 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ3-quality_of_life_mental",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Brenes 2007"
+   ],
+   "target_papers": [
+    "Brenes 2007"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1,
+   "hop_type": "reassessment_of_existing_evidence_no_new_papers"
+  },
+  {
+   "thread_id": "RQ3-quality_of_life_physical",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Brenes 2007"
+   ],
+   "target_papers": [
+    "Brenes 2007"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1,
+   "hop_type": "reassessment_of_existing_evidence_no_new_papers"
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a"
+   ],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Hidalgo 2021"
+   ],
+   "new_papers": [
+    "Hidalgo 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ4-symptoms_post_treatment",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Pinchasov 2000"
+   ],
+   "new_papers": [
+    "Pinchasov 2000"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ1-quality_of_life_mental",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Brenes 2007",
+    "Gary 2010",
+    "Huang 2015"
+   ],
+   "new_papers": [
+    "Brenes 2007",
+    "Gary 2010",
+    "Huang 2015"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ1-quality_of_life_physical",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Brenes 2007",
+    "Gary 2010",
+    "Huang 2015",
+    "Pilu 2007",
+    "Schuch 2015"
+   ],
+   "new_papers": [
+    "Brenes 2007",
+    "Gary 2010",
+    "Huang 2015",
+    "Pilu 2007",
+    "Schuch 2015"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "RQ1-quality_of_life_other",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Huang 2015"
+   ],
+   "new_papers": [
+    "Huang 2015"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ2-symptoms_follow_up",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fremont 1987",
+    "Gary 2010",
+    "Huang 2015",
+    "Klein 1985"
+   ],
+   "new_papers": [
+    "Fremont 1987",
+    "Gary 2010",
+    "Huang 2015",
+    "Klein 1985"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Karg 2020"
+   ],
+   "new_papers": [
+    "Karg 2020"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ5-control_placebo",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Taheri 2018"
+   ],
+   "new_papers": [
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Taheri 2018"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ5-control_no_treatment_waitlist",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bademli 2023",
+    "Barclay 2014",
+    "Brenes 2007",
+    "Cheung 2018",
+    "De Groot 2019",
+    "Doose 2015",
+    "Doyne 1987",
+    "Epstein 1986",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hess-Homeier 1981",
+    "Hoffman 2010",
+    "Huang 2015",
+    "Khoshnab 2017",
+    "La Rocque 2021",
+    "Legrand 2014",
+    "Legrand 2016",
+    "McNeil 1991",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Prakhinkit 2014",
+    "Roy 2018",
+    "Setaro 1985",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 2005"
+   ],
+   "new_papers": [
+    "Bademli 2023",
+    "Barclay 2014",
+    "Brenes 2007",
+    "Cheung 2018",
+    "De Groot 2019",
+    "Doose 2015",
+    "Doyne 1987",
+    "Epstein 1986",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hess-Homeier 1981",
+    "Hoffman 2010",
+    "Huang 2015",
+    "Khoshnab 2017",
+    "La Rocque 2021",
+    "Legrand 2014",
+    "Legrand 2016",
+    "McNeil 1991",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Prakhinkit 2014",
+    "Roy 2018",
+    "Setaro 1985",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 2005"
+   ],
+   "real_n_studies_target": 27
+  },
+  {
+   "thread_id": "RQ5-control_exercise_plus_treatment",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Abdollahi 2017",
+    "Belvederi Murri 2015",
+    "Blumenthal 1999",
+    "Bonnet 2005",
+    "De Groot 2019",
+    "Fremont 1987",
+    "Heinzel 2022",
+    "Khoshnab 2017",
+    "Kruisdijk 2018",
+    "Mota-Pereira 2011",
+    "Pilu 2007",
+    "Reuter 1984",
+    "Salehi 2016",
+    "Schuch 2015",
+    "Siqueira 2016",
+    "Taheri 2018",
+    "Veale 1992",
+    "Wang 2022",
+    "Yu 2023"
+   ],
+   "new_papers": [
+    "Abdollahi 2017",
+    "Belvederi Murri 2015",
+    "Blumenthal 1999",
+    "Bonnet 2005",
+    "De Groot 2019",
+    "Fremont 1987",
+    "Heinzel 2022",
+    "Khoshnab 2017",
+    "Kruisdijk 2018",
+    "Mota-Pereira 2011",
+    "Pilu 2007",
+    "Reuter 1984",
+    "Salehi 2016",
+    "Schuch 2015",
+    "Siqueira 2016",
+    "Taheri 2018",
+    "Veale 1992",
+    "Wang 2022",
+    "Yu 2023"
+   ],
+   "real_n_studies_target": 19
+  },
+  {
+   "thread_id": "RQ5-control_stretching_meditation",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Brush 2022",
+    "Chu 2008",
+    "Dunn 2005",
+    "Foley 2008",
+    "Heissel 2015",
+    "Ho 2014",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Legrand 2016",
+    "Olson 2017"
+   ],
+   "new_papers": [
+    "Brush 2022",
+    "Chu 2008",
+    "Dunn 2005",
+    "Foley 2008",
+    "Heissel 2015",
+    "Ho 2014",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Legrand 2016",
+    "Olson 2017"
+   ],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "RQ5-control_social_conversation",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Williams 2008"
+   ],
+   "new_papers": [
+    "Williams 2008"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Dunn 2005",
+    "Knubben 2007",
+    "Singh 1997",
+    "Singh 2005",
+    "Sims 2009"
+   ],
+   "new_papers": [
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Dunn 2005",
+    "Knubben 2007",
+    "Singh 1997",
+    "Singh 2005",
+    "Sims 2009"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ1-completed_intervention",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Chu 2008",
+    "Dunn 2005",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hoffman 2010",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Martinsen 1985",
+    "Mather 2002",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Pilu 2007",
+    "Schuch 2011",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 1997",
+    "Singh 2005",
+    "Veale 1992",
+    "Williams 2008"
+   ],
+   "new_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Chu 2008",
+    "Dunn 2005",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hoffman 2010",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Martinsen 1985",
+    "Mather 2002",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Pilu 2007",
+    "Schuch 2011",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 1997",
+    "Singh 2005",
+    "Veale 1992",
+    "Williams 2008"
+   ],
+   "real_n_studies_target": 29
+  },
+  {
+   "thread_id": "RQ1-symptoms_follow_up",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Fremont 1987",
+    "Gary 2010",
+    "Klein 1985",
+    "Krogh 2009",
+    "Mather 2002",
+    "Sims 2009",
+    "Singh 1997"
+   ],
+   "new_papers": [
+    "Blumenthal 1999",
+    "Fremont 1987",
+    "Gary 2010",
+    "Klein 1985",
+    "Krogh 2009",
+    "Mather 2002",
+    "Sims 2009",
+    "Singh 1997"
+   ],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Brenes 2007",
+    "Chu 2008",
+    "Doyne 1987",
+    "Dunn 2005",
+    "Epstein 1986",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hess-Homeier 1981",
+    "Hoffman 2010",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Martinsen 1985",
+    "Mather 2002",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Pilu 2007",
+    "Reuter 1984",
+    "Schuch 2011",
+    "Setaro 1985",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 1997",
+    "Singh 2005",
+    "Veale 1992",
+    "Williams 2008"
+   ],
+   "new_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Bonnet 2005",
+    "Brenes 2007",
+    "Chu 2008",
+    "Doyne 1987",
+    "Dunn 2005",
+    "Epstein 1986",
+    "Foley 2008",
+    "Fremont 1987",
+    "Gary 2010",
+    "Hemat-Far 2012",
+    "Hess-Homeier 1981",
+    "Hoffman 2010",
+    "Klein 1985",
+    "Knubben 2007",
+    "Krogh 2009",
+    "Martinsen 1985",
+    "Mather 2002",
+    "McNeil 1991",
+    "Mota-Pereira 2011",
+    "Mutrie 1988",
+    "Nabkasorn 2005",
+    "Orth 1979",
+    "Pilu 2007",
+    "Reuter 1984",
+    "Schuch 2011",
+    "Setaro 1985",
+    "Shahidi 2011",
+    "Sims 2009",
+    "Singh 1997",
+    "Singh 2005",
+    "Veale 1992",
+    "Williams 2008"
+   ],
+   "real_n_studies_target": 35
+  },
+  {
+   "thread_id": "RQ2-completed_intervention",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fetsch 1979",
+    "Fremont 1987",
+    "Gary 2010",
+    "Klein 1985"
+   ],
+   "new_papers": [
+    "Fetsch 1979",
+    "Fremont 1987",
+    "Gary 2010",
+    "Klein 1985"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_mental",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Gary 2010"
+   ],
+   "new_papers": [
+    "Gary 2010"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_other",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Gary 2010"
+   ],
+   "new_papers": [
+    "Gary 2010"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_physical",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Gary 2010"
+   ],
+   "new_papers": [
+    "Gary 2010"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fremont 1987",
+    "Epstein 1986",
+    "Hess-Homeier 1981",
+    "Klein 1985",
+    "Setaro 1985",
+    "Fetsch 1979",
+    "Gary 2010"
+   ],
+   "new_papers": [
+    "Fremont 1987",
+    "Epstein 1986",
+    "Hess-Homeier 1981",
+    "Klein 1985",
+    "Setaro 1985",
+    "Fetsch 1979",
+    "Gary 2010"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a"
+   ],
+   "new_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ3-completed_intervention",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a"
+   ],
+   "new_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "RQ3-quality_of_life_mental",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Brenes 2007"
+   ],
+   "new_papers": [
+    "Brenes 2007"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ3-quality_of_life_physical",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Brenes 2007"
+   ],
+   "new_papers": [
+    "Brenes 2007"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Brenes 2007"
+   ],
+   "new_papers": [
+    "Blumenthal 1999",
+    "Blumenthal 2007",
+    "Blumenthal 2012a",
+    "Brenes 2007"
+   ],
+   "real_n_studies_target": 4
+  }
+ ]
+}

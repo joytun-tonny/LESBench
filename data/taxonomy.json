@@ -1,0 +1,50 @@
+{
+ "description": "Mapping of item task types to the five task categories reported in the paper.",
+ "categories": {
+  "state_lookup": {
+   "label": "State Lookup",
+   "description": "What was the effect estimate or GRADE certainty at a given published version?",
+   "members": [
+    "temporal_mcq",
+    "scenario_short_answer",
+    "relative_time_mcq",
+    "relative_time_qa"
+   ]
+  },
+  "change_detection": {
+   "label": "Change Detection",
+   "description": "Did certainty or the conclusion change between versions, and in which direction / what order did events occur in?",
+   "members": [
+    "temporal_scenario_short_answer",
+    "event_sorting"
+   ]
+  },
+  "change_explanation": {
+   "label": "Change Explanation",
+   "description": "Why did certainty change (or not), citing the review's own stated grounds.",
+   "members": [
+    "open_ended",
+    "change_explanation",
+    "stability_explanation"
+   ]
+  },
+  "stale_claim_verification": {
+   "label": "Stale-Claim Verification",
+   "description": "Is a cited or stated finding still current, or has it been superseded / perturbed?",
+   "members": [
+    "context_misalignment",
+    "context_misalignment_mcq",
+    "perturbation_detection",
+    "perturbation_detection_mcq"
+   ]
+  },
+  "abstention": {
+   "label": "Abstention",
+   "description": "Is there enough evidence to answer at all, or should the system say it cannot determine the answer?",
+   "members": [
+    "insufficient_evidence_mcq",
+    "evidence_insufficiency_mcq"
+   ]
+  }
+ }
+}

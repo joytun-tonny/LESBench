@@ -1,0 +1,157 @@
+{
+ "description": "Trials listed under a different citation label in the prior and the updated version of an outcome's study list. The EIC context shows them as already included, not as new evidence.",
+ "pairs": [
+  {
+   "review_id": "review1",
+   "thread_id": "RQ1-cessation",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Hajek 2022",
+   "updated_label": "Hajek 2022c"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ1-adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Lee 2018",
+   "updated_label": "Lee 2018a"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ1-serious_adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Lee 2018",
+   "updated_label": "Lee 2018a"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ2-cessation",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Lucchiari 2020",
+   "updated_label": "Lucchiari 2022"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ2-adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "NCT03492463",
+   "updated_label": "Rose 2023"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ2-serious_adverse_events",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "NCT02417467",
+   "updated_label": "Eisenberg 2020"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ2-serious_adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "NCT03492463",
+   "updated_label": "Rose 2023"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-cessation",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "ISRCTN14140672",
+   "updated_label": "Dawkins 2020"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-cessation",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Lucchiari 2020",
+   "updated_label": "Lucchiari 2022"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-cessation",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Holliday 2019",
+   "updated_label": "Holliday 2019b"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-cessation",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "ESTxENDS Trial",
+   "updated_label": "Auer 2024a"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Carpenter 2017",
+   "updated_label": "Carpenter 2017a"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Holliday 2019",
+   "updated_label": "Holliday 2019b"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-serious_adverse_events",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "NCT02417467",
+   "updated_label": "Eisenberg 2020"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-serious_adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Carpenter 2017",
+   "updated_label": "Carpenter 2017b"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-serious_adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "Holliday 2019",
+   "updated_label": "Holliday 2019c"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-serious_adverse_events",
+   "prior_version": "pub8",
+   "updated_version": "pub9",
+   "prior_label": "ESTxENDS Trial",
+   "updated_label": "Auer 2024"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-serious_adverse_events",
+   "prior_version": "pub9",
+   "updated_version": "pub10",
+   "prior_label": "Carpenter 2017b",
+   "updated_label": "Carpenter 2017a"
+  },
+  {
+   "review_id": "review2",
+   "thread_id": "RQ1-transfusion_exposure",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "Fisher 1956",
+   "updated_label": "Topley 1956"
+  }
+ ]
+}

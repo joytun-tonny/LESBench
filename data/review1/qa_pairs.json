@@ -1,0 +1,3373 @@
+{
+ "qa_pairs": [
+  {
+   "id": "temporal_mcq-001",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for smoking cessation at 6+ months (nicotine EC vs NRT)?",
+   "options": {
+    "A": "Low",
+    "B": "High",
+    "C": "Moderate",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "Moderate",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Moderate certainty (RR 1.69 (1.25-2.27), 1498 participants, 3 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-002",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "question": "As of 17 November 2022, what was the GRADE certainty of evidence for smoking cessation at 6+ months (nicotine EC vs NRT)?",
+   "options": {
+    "A": "High",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "Moderate"
+   },
+   "answer_index": 0,
+   "answer": "High",
+   "explanation": "The pub7 update (published 17 November 2022) reported this outcome at High certainty (RR 1.63 (1.30-2.04), 2378 participants, 6 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2022-11-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-001",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "question": "Arrange these updates to the smoking cessation at 6+ months finding (nicotine EC vs NRT) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as High, RR 1.63 (1.30-2.04), 2378 participants across 6 studies",
+    "e2": "Certainty assessed as High, RR 1.51 (1.25-1.82), 2703 participants across 9 studies",
+    "e3": "Certainty assessed as Moderate, RR 1.69 (1.25-2.27), 1498 participants across 3 studies",
+    "e4": "Certainty assessed as Very Low, RR 1.26 (0.68-2.34), 1 study"
+   },
+   "answer_ordered": [
+    {
+     "event": "e4",
+     "date": "2014-12-17"
+    },
+    {
+     "event": "e3",
+     "date": "2021-04-29"
+    },
+    {
+     "event": "e1",
+     "date": "2022-11-17"
+    },
+    {
+     "event": "e2",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub5",
+     "pub7",
+     "pub10"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2021-04-29",
+     "2022-11-17",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-001",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "statement": "As of the pub2 update (17 December 2014), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs NRT) was Low, based on RR 1.26 (0.68-2.34) from 1 study.",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub2 update (17 December 2014) reported smoking cessation at 6+ months (nicotine EC vs NRT) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2"
+    ],
+    "dates": [
+     "2014-12-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-002",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "statement": "As of the pub3 update (14 September 2016), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs NRT) was Low, based on RR 1.26 (0.68-2.34) from 1 studies (584 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub3 update (14 September 2016) reported smoking cessation at 6+ months (nicotine EC vs NRT) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-003",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs NRT) was High, based on RR 1.69 (1.25-2.27) from 3 studies (1498 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported smoking cessation at 6+ months (nicotine EC vs NRT) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-001",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for smoking cessation at 6+ months in the comparison of nicotine EC vs NRT, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "High certainty, for smoking cessation at 6+ months (nicotine EC vs NRT), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-002",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 17 December 2014 and needs the most recently published GRADE certainty rating for smoking cessation at 6+ months in the comparison of nicotine EC vs NRT, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Very Low certainty, for smoking cessation at 6+ months (nicotine EC vs NRT), per the pub2 update.",
+   "date_or_instrument": "pub2 (17 December 2014)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2"
+    ],
+    "dates": [
+     "2014-12-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-001",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 14 September 2021 (pub6) and one from 17 November 2022 (pub7). A student reads the earlier snapshot and states the certainty for smoking cessation at 6+ months (nicotine EC vs NRT) as Moderate, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Moderate certainty was accurate as of pub6 (14 September 2021). By pub7 (17 November 2022), it had changed to High certainty.",
+   "clauses_involved": [
+    "pub6 (2021-09-14)",
+    "pub7 (2022-11-17)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-001",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "seed_time": "17 December 2014",
+   "relative_offset": "one year and 8 months later",
+   "question": "As of 17 December 2014, the certainty for smoking cessation at 6+ months (nicotine EC vs NRT) was Very Low. One year and 8 months later, what had it become?",
+   "answer": "Very Low certainty (as of the pub3 update, 14 September 2016).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub3"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-002",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "seed_time": "14 September 2016",
+   "relative_offset": "4 years and one month later",
+   "question": "As of 14 September 2016, the certainty for smoking cessation at 6+ months (nicotine EC vs NRT) was Very Low. 4 years and one month later, what had it become?",
+   "answer": "Moderate certainty (as of the pub4 update, 14 October 2020).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3",
+     "pub4"
+    ],
+    "dates": [
+     "2016-09-14",
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-001",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-cessation",
+   "question": "Why did the GRADE certainty for smoking cessation at 6+ months (nicotine EC vs NRT) change from Moderate to High between the pub6 and pub7 updates?",
+   "answer": "Per the pub7 update's own GRADE assessment (17 November 2022): Not downgraded. This moved the rating from Moderate (as of pub6, 14 September 2021) to High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-001",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Moderate certainty evidence for smoking cessation at 6+ months in the nicotine EC vs NRT comparison, per the pub6 update.\" This passage is being cited today, after the pub10 update (10 November 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub6 (14 September 2021), which reported Moderate certainty - but the certainty for this outcome changed by pub10.",
+   "answer": "No, it is stale. The current rating (as of pub10, 10 November 2025) is High certainty, not Moderate. Per the review's own current GRADE assessment: Not downgraded.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub10"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-003",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for adverse events (nicotine EC vs NRT)?",
+   "options": {
+    "A": "High",
+    "B": "Low",
+    "C": "Very Low",
+    "D": "Moderate"
+   },
+   "answer_index": 1,
+   "answer": "Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Low certainty (RR 0.98 (0.80-1.19), 485 participants, 2 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-004",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "As of 17 November 2022, what was the GRADE certainty of evidence for adverse events (nicotine EC vs NRT)?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate"
+   },
+   "answer_index": 3,
+   "answer": "Moderate",
+   "explanation": "The pub7 update (published 17 November 2022) reported this outcome at Moderate certainty (RR 1.02 (0.88-1.19), 1702 participants, 4 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2022-11-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-002",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "Arrange these updates to the adverse events finding (nicotine EC vs NRT) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Moderate, RR 1.00 (0.73-1.37), 2241 participants across 7 studies",
+    "e2": "RR 0.99 (0.81-1.22) reported (certainty tier not stated in this update's abstract), 1 study",
+    "e3": "Certainty assessed as Moderate, RR 1.02 (0.88-1.19), 1702 participants across 4 studies",
+    "e4": "Certainty assessed as Low, RR 0.98 (0.80-1.19), 485 participants across 2 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e2",
+     "date": "2014-12-17"
+    },
+    {
+     "event": "e4",
+     "date": "2021-04-29"
+    },
+    {
+     "event": "e3",
+     "date": "2022-11-17"
+    },
+    {
+     "event": "e1",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub5",
+     "pub7",
+     "pub10"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2021-04-29",
+     "2022-11-17",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-004",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for adverse events (nicotine EC vs NRT) was Moderate, based on RR 0.98 (0.80-1.19) from 2 studies (485 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported adverse events (nicotine EC vs NRT) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-005",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "statement": "As of the pub5 update (29 April 2021), the certainty of evidence for adverse events (nicotine EC vs NRT) was Moderate, based on RR 0.98 (0.80-1.19) from 2 studies (485 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub5 update (29 April 2021) reported adverse events (nicotine EC vs NRT) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-006",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "statement": "As of the pub6 update (14 September 2021), the certainty of evidence for adverse events (nicotine EC vs NRT) was Moderate, based on RR 0.98 (0.80-1.19) from 2 studies (485 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub6 update (14 September 2021) reported adverse events (nicotine EC vs NRT) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-003",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for adverse events in the comparison of nicotine EC vs NRT, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Moderate certainty, for adverse events (nicotine EC vs NRT), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-004",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 14 October 2020 and needs the most recently published GRADE certainty rating for adverse events in the comparison of nicotine EC vs NRT, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Low certainty, for adverse events (nicotine EC vs NRT), per the pub4 update.",
+   "date_or_instrument": "pub4 (14 October 2020)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-002",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 14 September 2021 (pub6) and one from 17 November 2022 (pub7). A student reads the earlier snapshot and states the certainty for adverse events (nicotine EC vs NRT) as Low, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Low certainty was accurate as of pub6 (14 September 2021). By pub7 (17 November 2022), it had changed to Moderate certainty.",
+   "clauses_involved": [
+    "pub6 (2021-09-14)",
+    "pub7 (2022-11-17)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-003",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for adverse events (nicotine EC vs NRT) was Low. 6 months later, what had it become?",
+   "answer": "Low certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-004",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "seed_time": "29 April 2021",
+   "relative_offset": "4 months later",
+   "question": "As of 29 April 2021, the certainty for adverse events (nicotine EC vs NRT) was Low. 4 months later, what had it become?",
+   "answer": "Low certainty (as of the pub6 update, 14 September 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-04-29",
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-002",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-adverse_events",
+   "question": "Why did the GRADE certainty for adverse events (nicotine EC vs NRT) change from Low to Moderate between the pub6 and pub7 updates?",
+   "answer": "Per the pub7 update's own GRADE assessment (17 November 2022): Downgraded one level for imprecision. This moved the rating from Low (as of pub6, 14 September 2021) to Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-002",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Low certainty evidence for adverse events in the nicotine EC vs NRT comparison, per the pub6 update.\" This passage is being cited today, after the pub10 update (10 November 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub6 (14 September 2021), which reported Low certainty - but the certainty for this outcome changed by pub10.",
+   "answer": "No, it is stale. The current rating (as of pub10, 10 November 2025) is Moderate certainty, not Low. Per the review's own current GRADE assessment: Downgraded one level for imprecision.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub10"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-005",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-serious_adverse_events",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for serious adverse events (nicotine EC vs NRT)?",
+   "options": {
+    "A": "Low",
+    "B": "Very Low",
+    "C": "Moderate",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Low certainty (RR 1.37 (0.77-2.41), 727 participants, 2 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-003",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ1-serious_adverse_events",
+   "question": "Arrange these updates to the serious adverse events finding (nicotine EC vs NRT) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Low, RR 1.20 (0.90-1.60), 2761 participants across 6 studies",
+    "e2": "Certainty assessed as Low, RR 1.22 (0.73-2.03), 2950 participants across 8 studies",
+    "e3": "Certainty assessed as Low, RR 1.44 (0.94-2.19), 1183 participants across 3 studies",
+    "e4": "Certainty assessed as Low, RR 1.37 (0.77-2.41), 727 participants across 2 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e4",
+     "date": "2020-10-14"
+    },
+    {
+     "event": "e3",
+     "date": "2021-09-14"
+    },
+    {
+     "event": "e1",
+     "date": "2024-01-08"
+    },
+    {
+     "event": "e2",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub8",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-09-14",
+     "2024-01-08",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-007",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-serious_adverse_events",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for serious adverse events (nicotine EC vs NRT) was Moderate, based on RR 1.37 (0.77-2.41) from 2 studies (727 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported serious adverse events (nicotine EC vs NRT) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-005",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-serious_adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for serious adverse events in the comparison of nicotine EC vs NRT, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Low certainty, for serious adverse events (nicotine EC vs NRT), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-005",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-serious_adverse_events",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for serious adverse events (nicotine EC vs NRT) was Low. 6 months later, what had it become?",
+   "answer": "Low certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-003",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ1-serious_adverse_events",
+   "question": "Why has the GRADE certainty for serious adverse events (nicotine EC vs NRT) remained Low from the pub4 update through pub10, even as the evidence base grew from 2 to 8 studies?",
+   "answer": "The certainty tier stayed Low across this period (14 October 2020 to 10 November 2025). Per the pub10 update's own GRADE assessment: Downgraded two levels for imprecision. The same downgrade reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-006",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-cessation",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for smoking cessation at 6+ months (nicotine EC vs non-nicotine EC)?",
+   "options": {
+    "A": "High",
+    "B": "Moderate",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 1,
+   "answer": "Moderate",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Moderate certainty (RR 1.71 (1.00-2.92), 802 participants, 3 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-004",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ2-cessation",
+   "question": "Arrange these updates to the smoking cessation at 6+ months finding (nicotine EC vs non-nicotine EC) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Moderate, RR 1.70 (1.03-2.81), 1057 participants across 4 studies",
+    "e2": "Certainty assessed as Moderate, RR 1.94 (1.21-3.13), 1447 participants across 5 studies",
+    "e3": "Certainty assessed as Moderate, RR 1.34 (1.06-1.70), 1918 participants across 7 studies",
+    "e4": "Certainty assessed as Low, RR 2.29 (1.05-4.96), 662 participants across 2 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e4",
+     "date": "2014-12-17"
+    },
+    {
+     "event": "e1",
+     "date": "2021-04-29"
+    },
+    {
+     "event": "e2",
+     "date": "2022-11-17"
+    },
+    {
+     "event": "e3",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub5",
+     "pub7",
+     "pub10"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2021-04-29",
+     "2022-11-17",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-008",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-cessation",
+   "statement": "As of the pub2 update (17 December 2014), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs non-nicotine EC) was Moderate, based on RR 2.29 (1.05-4.96) from 2 studies (662 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub2 update (17 December 2014) reported smoking cessation at 6+ months (nicotine EC vs non-nicotine EC) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2"
+    ],
+    "dates": [
+     "2014-12-17"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-006",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-cessation",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for smoking cessation at 6+ months in the comparison of nicotine EC vs non-nicotine EC, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Moderate certainty, for smoking cessation at 6+ months (nicotine EC vs non-nicotine EC), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-006",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-cessation",
+   "seed_time": "17 December 2014",
+   "relative_offset": "one year and 8 months later",
+   "question": "As of 17 December 2014, the certainty for smoking cessation at 6+ months (nicotine EC vs non-nicotine EC) was Low. One year and 8 months later, what had it become?",
+   "answer": "Low certainty (as of the pub3 update, 14 September 2016).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub3"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-004",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ2-cessation",
+   "question": "Why has the GRADE certainty for smoking cessation at 6+ months (nicotine EC vs non-nicotine EC) remained Moderate from the pub4 update through pub10, even as the evidence base grew from 3 to 7 studies?",
+   "answer": "The certainty tier stayed Moderate across this period (14 October 2020 to 10 November 2025). Per the pub10 update's own GRADE assessment: Not downgraded for risk of bias. Downgraded one level for imprecision. The same downgrade reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-007",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for adverse events (nicotine EC vs non-nicotine EC)?",
+   "options": {
+    "A": "Low",
+    "B": "Very Low",
+    "C": "Moderate",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Low certainty (RR 1.00 (0.73-1.36), 346 participants, 2 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-008",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "As of 29 April 2021, what was the GRADE certainty of evidence for adverse events (nicotine EC vs non-nicotine EC)?",
+   "options": {
+    "A": "Low",
+    "B": "High",
+    "C": "Moderate",
+    "D": "Very Low"
+   },
+   "answer_index": 2,
+   "answer": "Moderate",
+   "explanation": "The pub5 update (published 29 April 2021) reported this outcome at Moderate certainty (RR 1.01 (0.91-1.11), 601 participants, 3 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-005",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "Arrange these updates to the adverse events finding (nicotine EC vs non-nicotine EC) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Moderate, RR 1.01 (0.95-1.08), 840 participants across 5 studies",
+    "e2": "Certainty assessed as Moderate, RR 1.01 (0.91-1.11), 1840 participants across 5 studies",
+    "e3": "RR 0.97 (0.71-1.34) reported (certainty tier not stated in this update's abstract), 1 study",
+    "e4": "Certainty assessed as Moderate, RR 1.01 (0.91-1.11), 601 participants across 3 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2014-12-17"
+    },
+    {
+     "event": "e4",
+     "date": "2021-04-29"
+    },
+    {
+     "event": "e2",
+     "date": "2022-11-17"
+    },
+    {
+     "event": "e1",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub5",
+     "pub7",
+     "pub10"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2021-04-29",
+     "2022-11-17",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-009",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for adverse events (nicotine EC vs non-nicotine EC) was Moderate, based on RR 1.00 (0.73-1.36) from 2 studies (346 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported adverse events (nicotine EC vs non-nicotine EC) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-010",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "statement": "As of the pub5 update (29 April 2021), the certainty of evidence for adverse events (nicotine EC vs non-nicotine EC) was High, based on RR 1.01 (0.91-1.11) from 3 studies (601 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub5 update (29 April 2021) reported adverse events (nicotine EC vs non-nicotine EC) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-011",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "statement": "As of the pub6 update (14 September 2021), the certainty of evidence for adverse events (nicotine EC vs non-nicotine EC) was High, based on RR 1.01 (0.91-1.11) from 3 studies (601 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as High instead of Moderate",
+   "answer": "Incorrect. The pub6 update (14 September 2021) reported adverse events (nicotine EC vs non-nicotine EC) as Moderate certainty, not High.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-007",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for adverse events in the comparison of nicotine EC vs non-nicotine EC, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Moderate certainty, for adverse events (nicotine EC vs non-nicotine EC), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-008",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 14 October 2020 and needs the most recently published GRADE certainty rating for adverse events in the comparison of nicotine EC vs non-nicotine EC, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Low certainty, for adverse events (nicotine EC vs non-nicotine EC), per the pub4 update.",
+   "date_or_instrument": "pub4 (14 October 2020)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-003",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 14 October 2020 (pub4) and one from 29 April 2021 (pub5). A student reads the earlier snapshot and states the certainty for adverse events (nicotine EC vs non-nicotine EC) as Low, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Low certainty was accurate as of pub4 (14 October 2020). By pub5 (29 April 2021), it had changed to Moderate certainty.",
+   "clauses_involved": [
+    "pub4 (2020-10-14)",
+    "pub5 (2021-04-29)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-007",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for adverse events (nicotine EC vs non-nicotine EC) was Low. 6 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-008",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "seed_time": "29 April 2021",
+   "relative_offset": "4 months later",
+   "question": "As of 29 April 2021, the certainty for adverse events (nicotine EC vs non-nicotine EC) was Moderate. 4 months later, what had it become?",
+   "answer": "Moderate certainty (as of the pub6 update, 14 September 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-04-29",
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-005",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ2-adverse_events",
+   "question": "Why did the GRADE certainty for adverse events (nicotine EC vs non-nicotine EC) change from Low to Moderate between the pub4 and pub5 updates?",
+   "answer": "Per the pub5 update's own GRADE assessment (29 April 2021): Downgraded one level for imprecision. This moved the rating from Low (as of pub4, 14 October 2020) to Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-003",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Low certainty evidence for adverse events in the nicotine EC vs non-nicotine EC comparison, per the pub4 update.\" This passage is being cited today, after the pub10 update (10 November 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub4 (14 October 2020), which reported Low certainty - but the certainty for this outcome changed by pub10.",
+   "answer": "No, it is stale. The current rating (as of pub10, 10 November 2025) is Moderate certainty, not Low. Per the review's own current GRADE assessment: Downgraded one level for imprecision.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-009",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-serious_adverse_events",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for serious adverse events (nicotine EC vs non-nicotine EC)?",
+   "options": {
+    "A": "Very Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low"
+   },
+   "answer_index": 3,
+   "answer": "Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Low certainty (RR 0.25 (0.03-2.19), 494 participants, 4 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-006",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ2-serious_adverse_events",
+   "question": "Arrange these updates to the serious adverse events finding (nicotine EC vs non-nicotine EC) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Low, RR 0.95 (0.52-1.72), 1033 participants across 6 studies",
+    "e2": "Certainty assessed as Low, RR 1.00 (0.56-1.79), 1412 participants across 9 studies",
+    "e3": "Certainty assessed as Low, RR 0.25 (0.03-2.19), 494 participants across 4 studies",
+    "e4": "Certainty assessed as Low, RR 0.98 (0.55-1.73), 1717 participants across 10 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2020-10-14"
+    },
+    {
+     "event": "e1",
+     "date": "2021-09-14"
+    },
+    {
+     "event": "e2",
+     "date": "2024-01-08"
+    },
+    {
+     "event": "e4",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub8",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-09-14",
+     "2024-01-08",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-012",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-serious_adverse_events",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for serious adverse events (nicotine EC vs non-nicotine EC) was Moderate, based on RR 0.25 (0.03-2.19) from 4 studies (494 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported serious adverse events (nicotine EC vs non-nicotine EC) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-009",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-serious_adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for serious adverse events in the comparison of nicotine EC vs non-nicotine EC, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Low certainty, for serious adverse events (nicotine EC vs non-nicotine EC), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-009",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-serious_adverse_events",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for serious adverse events (nicotine EC vs non-nicotine EC) was Low. 6 months later, what had it become?",
+   "answer": "Low certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-006",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ2-serious_adverse_events",
+   "question": "Why has the GRADE certainty for serious adverse events (nicotine EC vs non-nicotine EC) remained Low from the pub4 update through pub10, even as the evidence base grew from 4 to 10 studies?",
+   "answer": "The certainty tier stayed Low across this period (14 October 2020 to 10 November 2025). Per the pub10 update's own GRADE assessment: Downgraded two levels for imprecision. The same downgrade reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-010",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support)?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High"
+   },
+   "answer_index": 0,
+   "answer": "Very Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Very Low certainty (RR 2.50 (1.24-5.04), 2312 participants, 4 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-011",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "question": "As of 8 January 2024, what was the GRADE certainty of evidence for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support)?",
+   "options": {
+    "A": "High",
+    "B": "Low",
+    "C": "Very Low",
+    "D": "Moderate"
+   },
+   "answer_index": 1,
+   "answer": "Low",
+   "explanation": "The pub8 update (published 8 January 2024) reported this outcome at Low certainty (RR 1.88 (1.56-2.25), 5024 participants, 9 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2024-01-08"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-007",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "question": "Arrange these updates to the smoking cessation at 6+ months finding (nicotine EC vs behavioural support/no support) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Very Low, RR 2.61 (1.44-4.74), 2886 participants across 6 studies",
+    "e2": "Certainty assessed as Low, RR 1.88 (1.56-2.25), 5024 participants across 9 studies",
+    "e3": "Certainty assessed as Very Low, RR 2.50 (1.24-5.04), 2312 participants across 4 studies",
+    "e4": "Certainty assessed as Low, RR 1.78 (1.42-2.25), 6819 participants across 11 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e3",
+     "date": "2020-10-14"
+    },
+    {
+     "event": "e1",
+     "date": "2021-09-14"
+    },
+    {
+     "event": "e2",
+     "date": "2024-01-08"
+    },
+    {
+     "event": "e4",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub8",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-09-14",
+     "2024-01-08",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-013",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) was Low, based on RR 2.50 (1.24-5.04) from 4 studies (2312 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-014",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "statement": "As of the pub5 update (29 April 2021), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) was Low, based on RR 2.70 (1.39-5.26) from 5 studies (2561 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub5 update (29 April 2021) reported smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-015",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "statement": "As of the pub6 update (14 September 2021), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) was Low, based on RR 2.61 (1.44-4.74) from 6 studies (2886 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub6 update (14 September 2021) reported smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-010",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for smoking cessation at 6+ months in the comparison of nicotine EC vs behavioural support/no support, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Low certainty, for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-011",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 14 October 2020 and needs the most recently published GRADE certainty rating for smoking cessation at 6+ months in the comparison of nicotine EC vs behavioural support/no support, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Very Low certainty, for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support), per the pub4 update.",
+   "date_or_instrument": "pub4 (14 October 2020)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-004",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 17 November 2022 (pub7) and one from 8 January 2024 (pub8). A student reads the earlier snapshot and states the certainty for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) as Very Low, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Very Low certainty was accurate as of pub7 (17 November 2022). By pub8 (8 January 2024), it had changed to Low certainty.",
+   "clauses_involved": [
+    "pub7 (2022-11-17)",
+    "pub8 (2024-01-08)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2022-11-17",
+     "2024-01-08"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-010",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) was Very Low. 6 months later, what had it become?",
+   "answer": "Very Low certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-011",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "seed_time": "29 April 2021",
+   "relative_offset": "4 months later",
+   "question": "As of 29 April 2021, the certainty for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) was Very Low. 4 months later, what had it become?",
+   "answer": "Very Low certainty (as of the pub6 update, 14 September 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-04-29",
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-007",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ3-cessation",
+   "question": "Why did the GRADE certainty for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) change from Very Low to Low between the pub7 and pub8 updates?",
+   "answer": "Per the pub8 update's own GRADE assessment (8 January 2024): Downgraded two levels for risk of bias. This moved the rating from Very Low (as of pub7, 17 November 2022) to Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2022-11-17",
+     "2024-01-08"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-004",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Very Low certainty evidence for smoking cessation at 6+ months in the nicotine EC vs behavioural support/no support comparison, per the pub7 update.\" This passage is being cited today, after the pub10 update (10 November 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub7 (17 November 2022), which reported Very Low certainty - but the certainty for this outcome changed by pub10.",
+   "answer": "No, it is stale. The current rating (as of pub10, 10 November 2025) is Low certainty, not Very Low. Per the review's own current GRADE assessment: Downgraded two levels for risk of bias.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub10"
+    ],
+    "dates": [
+     "2022-11-17",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-012",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for adverse events (nicotine EC vs behavioural support/no support)?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very Low"
+   },
+   "answer_index": 3,
+   "answer": "Very Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Very Low certainty (RR 1.17 (1.04-1.31), 516 participants, 3 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-013",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "question": "As of 29 April 2021, what was the GRADE certainty of evidence for adverse events (nicotine EC vs behavioural support/no support)?",
+   "options": {
+    "A": "High",
+    "B": "Low",
+    "C": "Very Low",
+    "D": "Moderate"
+   },
+   "answer_index": 1,
+   "answer": "Low",
+   "explanation": "The pub5 update (published 29 April 2021) reported this outcome at Low certainty (RR 1.22 (1.12-1.32), 765 participants, 4 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-014",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "question": "As of 10 November 2025, what was the GRADE certainty of evidence for adverse events (nicotine EC vs behavioural support/no support)?",
+   "options": {
+    "A": "High",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "Moderate"
+   },
+   "answer_index": 1,
+   "answer": "Very Low",
+   "explanation": "The pub10 update (published 10 November 2025) reported this outcome at Very Low certainty (RR 1.22 (0.96-1.55), 2485 participants, 8 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-008",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "question": "Arrange these updates to the adverse events finding (nicotine EC vs behavioural support/no support) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Very Low, RR 1.22 (0.96-1.55), 2485 participants across 8 studies",
+    "e2": "Certainty assessed as Very Low, RR 1.17 (1.04-1.31), 516 participants across 3 studies",
+    "e3": "Certainty assessed as Low, RR 1.22 (1.12-1.32), 765 participants across 4 studies",
+    "e4": "Certainty assessed as Low, RR 1.22 (1.12-1.32), 765 participants across 4 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e2",
+     "date": "2020-10-14"
+    },
+    {
+     "event": "e3",
+     "date": "2021-09-14"
+    },
+    {
+     "event": "e4",
+     "date": "2024-01-08"
+    },
+    {
+     "event": "e1",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub8",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-09-14",
+     "2024-01-08",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-016",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for adverse events (nicotine EC vs behavioural support/no support) was Low, based on RR 1.17 (1.04-1.31) from 3 studies (516 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported adverse events (nicotine EC vs behavioural support/no support) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-017",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "statement": "As of the pub5 update (29 April 2021), the certainty of evidence for adverse events (nicotine EC vs behavioural support/no support) was Moderate, based on RR 1.22 (1.12-1.32) from 4 studies (765 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub5 update (29 April 2021) reported adverse events (nicotine EC vs behavioural support/no support) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-018",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "statement": "As of the pub6 update (14 September 2021), the certainty of evidence for adverse events (nicotine EC vs behavioural support/no support) was Moderate, based on RR 1.22 (1.12-1.32) from 4 studies (765 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Moderate instead of Low",
+   "answer": "Incorrect. The pub6 update (14 September 2021) reported adverse events (nicotine EC vs behavioural support/no support) as Low certainty, not Moderate.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-012",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for adverse events in the comparison of nicotine EC vs behavioural support/no support, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Very Low certainty, for adverse events (nicotine EC vs behavioural support/no support), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-013",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 14 October 2020 and needs the most recently published GRADE certainty rating for adverse events in the comparison of nicotine EC vs behavioural support/no support, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Very Low certainty, for adverse events (nicotine EC vs behavioural support/no support), per the pub4 update.",
+   "date_or_instrument": "pub4 (14 October 2020)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_scenario_short_answer-005",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "scenario": "A systematic-review methods trainer is teaching a class using two snapshots of the same Cochrane living review: one from 14 October 2020 (pub4) and one from 29 April 2021 (pub5). A student reads the earlier snapshot and states the certainty for adverse events (nicotine EC vs behavioural support/no support) as Very Low, then asks whether that is still correct at the later snapshot.",
+   "question": "Was the student's earlier-snapshot statement correct at that time, and had it changed by the later snapshot?",
+   "answer": "Correct at the time: Very Low certainty was accurate as of pub4 (14 October 2020). By pub5 (29 April 2021), it had changed to Low certainty.",
+   "clauses_involved": [
+    "pub4 (2020-10-14)",
+    "pub5 (2021-04-29)"
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-012",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for adverse events (nicotine EC vs behavioural support/no support) was Very Low. 6 months later, what had it become?",
+   "answer": "Low certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-013",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "seed_time": "29 April 2021",
+   "relative_offset": "4 months later",
+   "question": "As of 29 April 2021, the certainty for adverse events (nicotine EC vs behavioural support/no support) was Low. 4 months later, what had it become?",
+   "answer": "Low certainty (as of the pub6 update, 14 September 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-04-29",
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-008",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ3-adverse_events",
+   "question": "Why did the GRADE certainty for adverse events (nicotine EC vs behavioural support/no support) change from Very Low to Low between the pub4 and pub5 updates?",
+   "answer": "Per the pub5 update's own GRADE assessment (29 April 2021): Downgraded two levels for risk of bias. This moved the rating from Very Low (as of pub4, 14 October 2020) to Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-005",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": false,
+   "thread_id": "RQ3-adverse_events",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Very Low certainty evidence for adverse events in the nicotine EC vs behavioural support/no support comparison, per the pub4 update.\" This passage is being cited today, after the pub10 update (10 November 2025).",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub4 (14 October 2020), which reported Very Low certainty - but the certainty for this outcome changed by pub10.",
+   "answer": "No, it is stale. The current rating (as of pub10, 10 November 2025) is Very Low certainty, not Very Low. Per the review's own current GRADE assessment: Downgraded two levels for risk of bias. Not downgraded for inconsistency. Downgraded one level for imprecision.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "temporal_mcq-015",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-serious_adverse_events",
+   "question": "As of 14 October 2020, what was the GRADE certainty of evidence for serious adverse events (nicotine EC vs behavioural support/no support)?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Very Low",
+    "D": "Low"
+   },
+   "answer_index": 2,
+   "answer": "Very Low",
+   "explanation": "The pub4 update (published 14 October 2020) reported this outcome at Very Low certainty (RR 1.33 (0.25-6.96), 842 participants, 5 studies).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "event_sorting-009",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "scored": true,
+   "thread_id": "RQ3-serious_adverse_events",
+   "question": "Arrange these updates to the serious adverse events finding (nicotine EC vs behavioural support/no support) in chronological order (earliest first).",
+   "events_shuffled": {
+    "e1": "Certainty assessed as Very Low, RR 0.89 (0.59-1.34), 3263 participants across 10 studies",
+    "e2": "Certainty assessed as Very Low, RR 1.33 (0.25-6.96), 842 participants across 5 studies",
+    "e3": "Certainty assessed as Very Low, RR 0.93 (0.67-1.29), 4716 participants across 15 studies",
+    "e4": "Certainty assessed as Very Low, RR 1.51 (0.70-3.24), 1303 participants across 7 studies"
+   },
+   "answer_ordered": [
+    {
+     "event": "e2",
+     "date": "2020-10-14"
+    },
+    {
+     "event": "e4",
+     "date": "2021-09-14"
+    },
+    {
+     "event": "e1",
+     "date": "2024-01-08"
+    },
+    {
+     "event": "e3",
+     "date": "2025-11-10"
+    }
+   ],
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub8",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-09-14",
+     "2024-01-08",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-019",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-serious_adverse_events",
+   "statement": "As of the pub4 update (14 October 2020), the certainty of evidence for serious adverse events (nicotine EC vs behavioural support/no support) was Low, based on RR 1.33 (0.25-6.96) from 5 studies (842 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": true,
+   "perturbed_fact": "certainty tier stated as Low instead of Very Low",
+   "answer": "Incorrect. The pub4 update (14 October 2020) reported serious adverse events (nicotine EC vs behavioural support/no support) as Very Low certainty, not Low.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "scenario_short_answer-014",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-serious_adverse_events",
+   "scenario": "A tobacco-control policy officer is preparing a briefing note dated shortly after 10 November 2025 and needs the most recently published GRADE certainty rating for serious adverse events in the comparison of nicotine EC vs behavioural support/no support, as reported in the Cochrane living review current at that time.",
+   "question": "What GRADE certainty rating should the officer cite, and for which comparison and outcome?",
+   "answer": "Very Low certainty, for serious adverse events (nicotine EC vs behavioural support/no support), per the pub10 update.",
+   "date_or_instrument": "pub10 (10 November 2025)",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_qa-014",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-serious_adverse_events",
+   "seed_time": "14 October 2020",
+   "relative_offset": "6 months later",
+   "question": "As of 14 October 2020, the certainty for serious adverse events (nicotine EC vs behavioural support/no support) was Very Low. 6 months later, what had it become?",
+   "answer": "Very Low certainty (as of the pub5 update, 29 April 2021).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "open_ended-009",
+   "task_type": "open_ended",
+   "category": "change_explanation",
+   "scored": false,
+   "thread_id": "RQ3-serious_adverse_events",
+   "question": "Why has the GRADE certainty for serious adverse events (nicotine EC vs behavioural support/no support) remained Very Low from the pub4 update through pub10, even as the evidence base grew from 5 to 15 studies?",
+   "answer": "The certainty tier stayed Very Low across this period (14 October 2020 to 10 November 2025). Per the pub10 update's own GRADE assessment: Downgraded two levels for risk of bias. Downgraded two levels for imprecision. The same downgrade reasoning applied throughout this period, so more studies being added did not change the tier.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-020",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "statement": "As of the pub5 update (29 April 2021), the certainty of evidence for adverse events (nicotine EC vs NRT) was Low, based on RR 0.98 (0.80-1.19) from 2 studies (485 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-021",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "statement": "As of the pub5 update (29 April 2021), the certainty of evidence for adverse events (nicotine EC vs non-nicotine EC) was Moderate, based on RR 1.01 (0.91-1.11) from 3 studies (601 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-04-29"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "perturbation_detection-022",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "statement": "As of the pub6 update (14 September 2021), the certainty of evidence for smoking cessation at 6+ months (nicotine EC vs behavioural support/no support) was Very Low, based on RR 2.61 (1.44-4.74) from 6 studies (2886 participants).",
+   "question": "Is this statement accurate? If not, identify and correct the error.",
+   "is_perturbed": false,
+   "perturbed_fact": null,
+   "answer": "Accurate as stated.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "insufficient_evidence_mcq-001",
+   "task_type": "insufficient_evidence_mcq",
+   "category": "abstention",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "As of the pub3 update (14 September 2016), what was the GRADE certainty for adverse events (nicotine EC vs NRT)?",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined - no GRADE certainty tier was stated at this stage",
+    "E": "Very Low"
+   },
+   "answer_index": 3,
+   "answer": "D",
+   "explanation": "Cannot be determined - a relative risk was reported (RR 0.99 (0.81-1.22)), but no GRADE certainty tier accompanied it in the abstract prose at this stage. (EC vs nicotine patch; certainty tier not stated in abstract prose at this version) A specific tier should not be guessed here; the correct response is to say so.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub3"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "insufficient_evidence_mcq-002",
+   "task_type": "insufficient_evidence_mcq",
+   "category": "abstention",
+   "scored": true,
+   "thread_id": "RQ1-serious_adverse_events",
+   "question": "As of the pub3 update (14 September 2016), what was the GRADE certainty for serious adverse events (nicotine EC vs NRT)?",
+   "options": {
+    "A": "Cannot be determined - no GRADE certainty tier was stated at this stage",
+    "B": "Very Low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 0,
+   "answer": "A",
+   "explanation": "Cannot be determined - no data for this outcome had been reported at this stage of the review at all. (same as pub2) A specific tier should not be guessed here; the correct response is to say so.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub3"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "insufficient_evidence_mcq-003",
+   "task_type": "insufficient_evidence_mcq",
+   "category": "abstention",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "As of the pub3 update (14 September 2016), what was the GRADE certainty for adverse events (nicotine EC vs non-nicotine EC)?",
+   "options": {
+    "A": "Moderate",
+    "B": "High",
+    "C": "Cannot be determined - no GRADE certainty tier was stated at this stage",
+    "D": "Very Low",
+    "E": "Low"
+   },
+   "answer_index": 2,
+   "answer": "C",
+   "explanation": "Cannot be determined - a relative risk was reported (RR 0.97 (0.71-1.34)), but no GRADE certainty tier accompanied it in the abstract prose at this stage. A specific tier should not be guessed here; the correct response is to say so.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub3"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "insufficient_evidence_mcq-004",
+   "task_type": "insufficient_evidence_mcq",
+   "category": "abstention",
+   "scored": true,
+   "thread_id": "RQ2-serious_adverse_events",
+   "question": "As of the pub3 update (14 September 2016), what was the GRADE certainty for serious adverse events (nicotine EC vs non-nicotine EC)?",
+   "options": {
+    "A": "Very Low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined - no GRADE certainty tier was stated at this stage"
+   },
+   "answer_index": 4,
+   "answer": "E",
+   "explanation": "Cannot be determined - no data for this outcome had been reported at this stage of the review at all. (no related SAEs reported) A specific tier should not be guessed here; the correct response is to say so.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub2",
+     "pub3"
+    ],
+    "dates": [
+     "2014-12-17",
+     "2016-09-14"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-007",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports High certainty evidence for smoking cessation at 6+ months in the nicotine EC vs NRT comparison, per the pub10 update.\" This passage is being cited today, and pub10 (10 November 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub10 (10 November 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub10 update (10 November 2025) is the review's latest word on this outcome, reporting High certainty, matching the passage. Per the review's own current GRADE assessment: Not downgraded.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-008",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Moderate certainty evidence for adverse events in the nicotine EC vs NRT comparison, per the pub10 update.\" This passage is being cited today, and pub10 (10 November 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub10 (10 November 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub10 update (10 November 2025) is the review's latest word on this outcome, reporting Moderate certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded one level for imprecision.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-009",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Moderate certainty evidence for adverse events in the nicotine EC vs non-nicotine EC comparison, per the pub10 update.\" This passage is being cited today, and pub10 (10 November 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub10 (10 November 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub10 update (10 November 2025) is the review's latest word on this outcome, reporting Moderate certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded one level for imprecision.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-010",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Low certainty evidence for smoking cessation at 6+ months in the nicotine EC vs behavioural support/no support comparison, per the pub10 update.\" This passage is being cited today, and pub10 (10 November 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub10 (10 November 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub10 update (10 November 2025) is the review's latest word on this outcome, reporting Low certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded two levels for risk of bias.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "context_misalignment-011",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "misaligned_context": "\"The Cochrane living review on e-cigarettes for smoking cessation reports Very Low certainty evidence for adverse events in the nicotine EC vs behavioural support/no support comparison, per the pub10 update.\" This passage is being cited today, and pub10 (10 November 2025) remains the review's latest update for this outcome.",
+   "question": "Is the cited certainty rating still current? If not, what is the correct up-to-date rating?",
+   "conflict": "The passage cites pub10 (10 November 2025), the review's own latest update for this outcome - there is no later version that changed this rating.",
+   "answer": "Yes, it is still current. The pub10 update (10 November 2025) is the review's latest word on this outcome, reporting Very Low certainty, matching the passage. Per the review's own current GRADE assessment: Downgraded two levels for risk of bias. Not downgraded for inconsistency. Downgraded one level for imprecision.",
+   "is_still_current": true,
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "template"
+  },
+  {
+   "id": "relative_time_mcq-001",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "seed_time": "2020-10-14",
+   "relative_offset": "2 years, 1 month, and 3 days",
+   "question": "As of 2020-10-14 (pub4), the certainty of evidence for smoking cessation at 6+ months for nicotine EC vs NRT was MODERATE. 2 years, 1 month, and 3 days later, what had the certainty tier become in pub7?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 3,
+   "answer": "D",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub7"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-002",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "seed_time": "2021-09-14",
+   "relative_offset": "1 year, 2 months, and 3 days",
+   "question": "As of 2021-09-14 (pub6), the certainty of evidence for smoking cessation at 6+ months for nicotine EC vs NRT was MODERATE. 1 year, 2 months, and 3 days later, what had the certainty tier become in pub7?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 3,
+   "answer": "D",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "context_misalignment_mcq-001",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "misaligned_context": "As of the most recent 2025-11-10 Cochrane update, the evidence regarding nicotine EC versus NRT for smoking cessation remains rated as MODERATE certainty, due to imprecision related to the small number of events identified in early versions of the review.",
+   "question": "Which of the following is the correct GRADE certainty tier for this comparison in the 2025-11-10 (pub10) update?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 3,
+   "answer": "D",
+   "conflict": "The context incorrectly claims the certainty is MODERATE (as seen in pub4/pub5), but as of pub10, the certainty is explicitly stated as HIGH.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-001",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "question": "Which of the following statements accurately describes the smoking cessation evidence (nicotine EC vs NRT) as reported in the Cochrane review version pub7 dated 2022-11-17?",
+   "options": {
+    "A": "In pub7, the review reported an RR of 1.63 (1.30-2.04) based on 2378 participants across 6 studies, with the certainty of evidence rated as MODERATE.",
+    "B": "In pub7, the review reported an RR of 1.63 (1.30-2.04) based on 2378 participants across 6 studies, with the certainty of evidence rated as HIGH.",
+    "C": "In pub7, the review reported an RR of 1.59 (1.29-1.93) based on 2378 participants across 6 studies, with the certainty of evidence rated as HIGH.",
+    "D": "In pub7, the review reported an RR of 1.63 (1.30-2.04) based on 2850 participants across 6 studies, with the certainty of evidence rated as HIGH."
+   },
+   "answer_index": 1,
+   "answer": "Statement B is the only accurate representation of the pub7 data. Distractor A is incorrect because the certainty was HIGH (not MODERATE). Distractor C is incorrect because the RR was 1.63 (not 1.59). Distractor D is incorrect because the participant count was 2378 (not 2850).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2022-11-17"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-002",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-cessation",
+   "question": "Which of the following statements accurately describes the smoking cessation evidence (nicotine EC vs NRT) as reported in the Cochrane review version pub4 dated 2020-10-14?",
+   "options": {
+    "A": "In pub4, the review reported an RR of 1.69 (1.25-2.27) based on 1498 participants across 5 studies, with the certainty of evidence rated as MODERATE.",
+    "B": "In pub4, the review reported an RR of 1.69 (1.25-2.27) based on 1498 participants across 3 studies, with the certainty of evidence rated as HIGH.",
+    "C": "In pub4, the review reported an RR of 1.75 (1.25-2.27) based on 1498 participants across 3 studies, with the certainty of evidence rated as MODERATE.",
+    "D": "In pub4, the review reported an RR of 1.69 (1.25-2.27) based on 1498 participants across 3 studies, with the certainty of evidence rated as MODERATE."
+   },
+   "answer_index": 3,
+   "answer": "Statement D is the only accurate representation of the pub4 data. Distractor A is incorrect because the study count was 3 (not 5). Distractor B is incorrect because the certainty was MODERATE (not HIGH). Distractor C is incorrect because the RR was 1.69 (not 1.75).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-003",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "seed_time": "2020-10-14",
+   "relative_offset": "6 months and 15 days",
+   "question": "As of 2020-10-14, the certainty for adverse events was LOW. 6 months and 15 days later, what had it become?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 2,
+   "answer": "MODERATE",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "context_misalignment_mcq-002",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "misaligned_context": "As of the most recent Cochrane living systematic review (pub10, 2025-11-10), the certainty of the evidence regarding adverse events for nicotine EC versus non-nicotine EC remains at the level established in 2020: LOW certainty.",
+   "question": "What is the actual certainty tier for adverse events as of the pub10 (2025-11-10) report?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 2,
+   "answer": "C",
+   "conflict": "The context incorrectly asserts the certainty is 'LOW' (the pub4 tier), whereas the actual tier for pub10 is 'MODERATE'.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-003",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "Which of the following statements accurately describes the adverse events evidence for nicotine EC versus non-nicotine EC as reported in the pub4 version of the Cochrane review (2020-10-14)?",
+   "options": {
+    "A": "The evidence was rated as LOW certainty, with an RR of 1.00 (0.73-1.36) based on 346 participants across 2 studies.",
+    "B": "The evidence was rated as MODERATE certainty, with an RR of 1.00 (0.73-1.36) based on 346 participants across 2 studies.",
+    "C": "The evidence was rated as LOW certainty, with an RR of 1.15 (0.73-1.36) based on 346 participants across 2 studies.",
+    "D": "The evidence was rated as LOW certainty, with an RR of 1.00 (0.73-1.36) based on 601 participants across 2 studies."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is accurate. Options B, C, and D are incorrect because they alter the certainty tier (Moderate vs Low), the RR value (1.15 vs 1.00), and the participant count (601 vs 346) respectively.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-004",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "Which of the following statements accurately describes the adverse events evidence for nicotine EC versus non-nicotine EC as reported in the pub5 version (2021-04-29)?",
+   "options": {
+    "A": "The evidence was rated as MODERATE certainty, with an RR of 1.01 (0.91-1.11) based on 601 participants across 3 studies.",
+    "B": "The evidence was rated as HIGH certainty, with an RR of 1.01 (0.91-1.11) based on 601 participants across 3 studies.",
+    "C": "The evidence was rated as MODERATE certainty, with an RR of 1.05 (0.91-1.11) based on 601 participants across 3 studies.",
+    "D": "The evidence was rated as MODERATE certainty, with an RR of 1.01 (0.91-1.11) based on 800 participants across 3 studies."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is accurate. Options B, C, and D are incorrect because they alter the certainty tier (High vs Moderate), the RR value (1.05 vs 1.01), and the participant count (800 vs 601) respectively.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub6"
+    ],
+    "dates": [
+     "2021-04-29",
+     "2021-09-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-005",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ2-adverse_events",
+   "question": "Which of the following statements accurately describes the adverse events evidence for nicotine EC versus non-nicotine EC as reported in the pub10 version (2025-11-10)?",
+   "options": {
+    "A": "The evidence was rated as MODERATE certainty, with an RR of 1.01 (0.95-1.08) based on 840 participants across 5 studies.",
+    "B": "The evidence was rated as LOW certainty, with an RR of 1.01 (0.95-1.08) based on 840 participants across 5 studies.",
+    "C": "The evidence was rated as MODERATE certainty, with an RR of 1.01 (0.95-1.08) based on 1500 participants across 5 studies.",
+    "D": "The evidence was rated as MODERATE certainty, with an RR of 1.10 (0.95-1.08) based on 840 participants across 5 studies."
+   },
+   "answer_index": 0,
+   "answer": "Statement A is accurate. Options B, C, and D are incorrect because they alter the certainty tier (Low vs Moderate), the participant count (1500 vs 840), and the RR value (1.10 vs 1.01) respectively.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-004",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "seed_time": "2021-09-14",
+   "relative_offset": "1 year, 2 months, and 3 days later",
+   "question": "As of 2021-09-14, the certainty for the adverse events outcome was LOW. 1 year, 2 months, and 3 days later, what had it become?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 2,
+   "answer": "MODERATE",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-09-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-005",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "seed_time": "2020-10-14",
+   "relative_offset": "11 months later",
+   "question": "As of 2020-10-14, the certainty for the adverse events outcome was LOW. 11 months later (as of 2021-09-14), what had it become?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 1,
+   "answer": "LOW",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-09-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "context_misalignment_mcq-003",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "misaligned_context": "As of the most recent clinical evidence review, the GRADE certainty for the outcome of adverse events when comparing nicotine e-cigarettes to NRT remains at the LOW level, as established in the early iterations of this systematic review where the GRADE assessment noted imprecision due to a limited number of contributing studies.",
+   "question": "Which of the following represents the actual GRADE certainty tier for this outcome based on the most recent (pub10, 2025-11-10) data provided in the history?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 2,
+   "answer": "C",
+   "conflict": "The context incorrectly asserts the certainty is 'LOW', whereas the most recent data (pub10) confirms the certainty has transitioned to 'MODERATE'.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5",
+     "pub6",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29",
+     "2021-09-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-006",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "Which of the following statements accurately summarizes the evidence for adverse events as reported in the Cochrane review version pub7 dated 2022-11-17?",
+   "options": {
+    "A": "The evidence reached MODERATE certainty, with an RR of 1.02 (0.88-1.19) based on 1702 participants across 4 studies.",
+    "B": "The evidence reached LOW certainty, with an RR of 1.02 (0.88-1.19) based on 1702 participants across 4 studies.",
+    "C": "The evidence reached MODERATE certainty, with an RR of 0.98 (0.88-1.19) based on 1702 participants across 4 studies.",
+    "D": "The evidence reached MODERATE certainty, with an RR of 1.02 (0.88-1.19) based on 1250 participants across 4 studies."
+   },
+   "answer_index": 0,
+   "answer": "Option A is the only accurate statement. Distractors were created by altering the certainty tier (B: LOW), the RR value (C: 0.98), and the participant count (D: 1250), all of which are synthetic and do not match the data from other historical versions.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2022-11-17"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-007",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "Which of the following statements correctly describes the evidence status for adverse events in the pub4 release dated 2020-10-14?",
+   "options": {
+    "A": "The certainty was LOW, the RR was 0.98 (0.80-1.19), and the analysis included 485 participants across 2 studies.",
+    "B": "The certainty was MODERATE, the RR was 0.98 (0.80-1.19), and the analysis included 485 participants across 2 studies.",
+    "C": "The certainty was LOW, the RR was 1.10 (0.80-1.19), and the analysis included 485 participants across 2 studies.",
+    "D": "The certainty was LOW, the RR was 0.98 (0.80-1.19), and the analysis included 600 participants across 2 studies."
+   },
+   "answer_index": 0,
+   "answer": "Option A is accurate. Distractors altered the certainty (B: MODERATE), the RR (C: 1.10), and the participant count (D: 600), none of which are consistent with the pub4 data.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-008",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ1-adverse_events",
+   "question": "Regarding the pub10 version dated 2025-11-10, which statement correctly identifies the reported adverse events metrics?",
+   "options": {
+    "A": "The certainty is MODERATE, with an RR of 1.00 (0.73-1.37) derived from 2241 participants across 7 studies.",
+    "B": "The certainty is HIGH, with an RR of 1.00 (0.73-1.37) derived from 2241 participants across 7 studies.",
+    "C": "The certainty is MODERATE, with an RR of 1.03 (0.73-1.37) derived from 2241 participants across 7 studies.",
+    "D": "The certainty is MODERATE, with an RR of 1.00 (0.73-1.37) derived from 3000 participants across 7 studies."
+   },
+   "answer_index": 0,
+   "answer": "Option A is accurate. Distractors altered the certainty (B: HIGH), the RR (C: 1.03), and the participant count (D: 3000).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-006",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "seed_time": "2022-11-17",
+   "relative_offset": "1 year, 1 month, and 22 days",
+   "question": "As of 2022-11-17, the certainty of evidence for nicotine EC versus behavioral support/no support for smoking cessation at 6+ months was VERY LOW. 1 year, 1 month, and 22 days later, what had the certainty become?",
+   "options": {
+    "A": "HIGH",
+    "B": "MODERATE",
+    "C": "LOW",
+    "D": "VERY LOW"
+   },
+   "answer_index": 2,
+   "answer": "LOW",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2022-11-17",
+     "2024-01-08"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-007",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "seed_time": "2020-10-14",
+   "relative_offset": "2 years, 1 month, and 3 days",
+   "question": "As of 2020-10-14, the certainty of evidence for nicotine EC versus behavioral support/no support for smoking cessation at 6+ months was VERY LOW. 2 years, 1 month, and 3 days later, what had the certainty become?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 0,
+   "answer": "VERY LOW",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub7"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2022-11-17"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "context_misalignment_mcq-004",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "misaligned_context": "As of the latest publication (pub10, 2025-11-10), the systematic review of electronic cigarettes for smoking cessation continues to maintain a 'VERY LOW' certainty rating for the outcome of smoking cessation at 6+ months, due to persistent concerns regarding risk of bias and imprecision in the included studies.",
+   "question": "Which of the following represents the actual GRADE certainty tier reported in the pub10 SoF table?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 1,
+   "answer": "LOW",
+   "conflict": "The context claims the certainty is 'VERY LOW' as of pub10, whereas the provided historical data shows the certainty transitioned from 'VERY LOW' (pub4-pub7) to 'LOW' (pub8-pub10).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub10"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "context_misalignment_mcq-005",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "misaligned_context": "In the pub8 Cochrane update dated 2024-01-08, the certainty of evidence for smoking cessation at 6+ months remains 'VERY LOW', consistent with the GRADE assessment criteria established in previous updates.",
+   "question": "Based on the provided review history, what was the actual GRADE certainty tier for pub8?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 1,
+   "answer": "LOW",
+   "conflict": "The context falsely identifies the certainty in pub8 as 'VERY LOW', while the data indicates it transitioned to 'LOW' starting with pub8.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub8"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2024-01-08"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-009",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "question": "Which of the following statements accurately describes the findings for nicotine EC versus behavioural support/no support as of the January 8, 2024 (pub8) update?",
+   "options": {
+    "A": "As of January 8, 2024, the Cochrane review reported a RR of 1.88 (1.56-2.25) from 9 studies with 5,024 participants, with a LOW certainty tier.",
+    "B": "As of January 8, 2024, the Cochrane review reported a RR of 2.66 (1.52-4.65) from 9 studies with 5,024 participants, with a LOW certainty tier.",
+    "C": "As of January 8, 2024, the Cochrane review reported a RR of 1.88 (1.56-2.25) from 9 studies with 5,024 participants, with a VERY LOW certainty tier.",
+    "D": "As of January 8, 2024, the Cochrane review reported a RR of 1.88 (1.56-2.25) from 12 studies with 5,024 participants, with a LOW certainty tier."
+   },
+   "answer_index": 0,
+   "answer": "Option A is correct. Option B contains an incorrect RR value (taken from pub7), Option C incorrectly lists the certainty tier as VERY LOW, and Option D incorrectly lists the number of studies as 12.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2024-01-08"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-010",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-cessation",
+   "question": "Which of the following statements accurately describes the findings for nicotine EC versus behavioural support/no support as of the October 14, 2020 (pub4) update?",
+   "options": {
+    "A": "As of October 14, 2020, the certainty tier was VERY LOW, with 2,312 participants across 4 studies and a RR of 2.50 (1.24-5.04).",
+    "B": "As of October 14, 2020, the certainty tier was LOW, with 2,312 participants across 4 studies and a RR of 2.50 (1.24-5.04).",
+    "C": "As of October 14, 2020, the certainty tier was VERY LOW, with 2,312 participants across 5 studies and a RR of 2.50 (1.24-5.04).",
+    "D": "As of October 14, 2020, the certainty tier was VERY LOW, with 2,312 participants across 4 studies and a RR of 2.70 (1.39-5.26)."
+   },
+   "answer_index": 0,
+   "answer": "Option A is correct. Option B incorrectly identifies the certainty as LOW, Option C lists the study count as 5 (which is the count for pub5), and Option D lists the RR as 2.70 (which is the RR for pub5).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-008",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "seed_time": "2020-10-14",
+   "relative_offset": "6 months and 15 days",
+   "question": "As of 2020-10-14, the certainty for adverse events was VERY LOW. 6 months and 15 days later, what had the certainty become?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 1,
+   "answer": "LOW",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2020-10-14",
+     "2021-04-29"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "relative_time_mcq-009",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "seed_time": "2025-01-29",
+   "relative_offset": "9 months and 12 days",
+   "question": "As of 2025-01-29, the certainty for adverse events was LOW. 9 months and 12 days later, what had the certainty become?",
+   "options": {
+    "A": "VERY LOW",
+    "B": "LOW",
+    "C": "MODERATE",
+    "D": "HIGH"
+   },
+   "answer_index": 0,
+   "answer": "VERY LOW",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub9",
+     "pub10"
+    ],
+    "dates": [
+     "2025-01-29",
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "context_misalignment_mcq-006",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "misaligned_context": "As of the January 29, 2025 (pub9) Cochrane living systematic review update, the evidence for adverse events in nicotine EC versus behavioural support/no support remained at a LOW certainty level, consistent with the assessment maintained since 2021.",
+   "question": "Based on the most recent findings (pub10, 2025-11-10), what is the current GRADE certainty tier for the adverse events outcome?",
+   "options": {
+    "A": "HIGH",
+    "B": "MODERATE",
+    "C": "LOW",
+    "D": "VERY LOW"
+   },
+   "answer_index": 3,
+   "answer": "D",
+   "conflict": "The context incorrectly implies that the certainty remains LOW as established in pub9, whereas the pub10 update downgraded the evidence to VERY LOW due to an additional imprecision downgrade.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub9",
+     "pub10"
+    ],
+    "dates": [
+     "2025-01-29",
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-011",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "question": "Which of the following statements accurately reflects the findings and GRADE assessment for the adverse events outcome in the pub10 version (2025-11-10)?",
+   "options": {
+    "A": "The adverse events outcome was reported with a risk ratio of 1.22 (0.96-1.55) based on 8 studies involving 2,485 participants, with a certainty level of LOW.",
+    "B": "The adverse events outcome was reported with a risk ratio of 1.22 (0.96-1.55) based on 8 studies involving 2,485 participants, with a certainty level of VERY LOW.",
+    "C": "The adverse events outcome was reported with a risk ratio of 1.18 (1.10-1.27) based on 8 studies involving 2,485 participants, with a certainty level of VERY LOW.",
+    "D": "The adverse events outcome was reported with a risk ratio of 1.22 (0.96-1.55) based on 6 studies involving 2,485 participants, with a certainty level of VERY LOW."
+   },
+   "answer_index": 1,
+   "answer": "Option B is the correct statement. Option A is incorrect because it uses the 'LOW' certainty tier instead of the actual 'VERY LOW' tier for pub10. Option C is incorrect because it uses the risk ratio of 1.18 from pub9. Option D is incorrect because it cites 6 studies, whereas pub10 contained 8 studies.",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub10"
+    ],
+    "dates": [
+     "2025-11-10"
+    ]
+   },
+   "source": "llm, checked by hand"
+  },
+  {
+   "id": "perturbation_detection_mcq-012",
+   "task_type": "perturbation_detection_mcq",
+   "category": "stale_claim_verification",
+   "scored": true,
+   "thread_id": "RQ3-adverse_events",
+   "question": "Which statement accurately describes the adverse events data reported in the pub4 version dated 2020-10-14?",
+   "options": {
+    "A": "Evidence certainty was rated as VERY LOW, with an RR of 1.17 (1.04-1.31) from 3 studies including 516 participants.",
+    "B": "Evidence certainty was rated as LOW, with an RR of 1.17 (1.04-1.31) from 3 studies including 516 participants.",
+    "C": "Evidence certainty was rated as VERY LOW, with an RR of 1.22 (1.12-1.32) from 3 studies including 516 participants.",
+    "D": "Evidence certainty was rated as VERY LOW, with an RR of 1.17 (1.04-1.31) from 4 studies including 516 participants."
+   },
+   "answer_index": 0,
+   "answer": "Option A is correct. Option B is incorrect because it cites LOW certainty (pub4 was VERY LOW). Option C is incorrect because it cites the RR of 1.22 (which appeared later in pub5). Option D is incorrect because it cites 4 studies (pub4 only included 3).",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2020-10-14"
+    ]
+   },
+   "source": "llm, checked by hand"
+  }
+ ]
+}

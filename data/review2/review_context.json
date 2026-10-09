@@ -1,0 +1,16 @@
+{
+ "population": "Hospital inpatients or outpatients with anaemia and a potential need for red blood cell (RBC) transfusion",
+ "intervention": "Restrictive transfusion threshold strategy (haemoglobin ~7-8 g/dL)",
+ "comparison_labels": {
+  "RQ1": "Restrictive vs liberal transfusion threshold",
+  "RQ2": "Restrictive vs liberal transfusion threshold"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {
+  "pooled adults+children": "adults and children (pooled)",
+  "adults only (SoF table 1, post-split)": "adults",
+  "adults only": "adults",
+  "children only (SoF table 2, new at pub6)": "children"
+ },
+ "prior_row_outcome_label_overrides": {}
+}

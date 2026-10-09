@@ -1,0 +1,873 @@
+{
+ "review": "Electronic cigarettes for smoking cessation",
+ "cochrane_id": "CD010216",
+ "pub_version_dates": {
+  "pub2": "2014-12-17",
+  "pub3": "2016-09-14",
+  "pub4": "2020-10-14",
+  "pub5": "2021-04-29",
+  "pub6": "2021-09-14",
+  "pub7": "2022-11-17",
+  "pub8": "2024-01-08",
+  "pub9": "2025-01-29",
+  "pub10": "2025-11-10"
+ },
+ "version_dois": {
+  "pub2": "10.1002/14651858.CD010216.pub2",
+  "pub3": "10.1002/14651858.CD010216.pub3",
+  "pub4": "10.1002/14651858.CD010216.pub4",
+  "pub5": "10.1002/14651858.CD010216.pub5",
+  "pub6": "10.1002/14651858.CD010216.pub6",
+  "pub7": "10.1002/14651858.CD010216.pub7",
+  "pub8": "10.1002/14651858.CD010216.pub8",
+  "pub9": "10.1002/14651858.CD010216.pub9",
+  "pub10": "10.1002/14651858.CD010216.pub10"
+ },
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "RQ1-cessation",
+   "rq": "RQ1",
+   "outcome": "Smoking cessation, 6+ months",
+   "confirmed_transitions": [
+    "VERY LOW (pub2-pub3, as EC-vs-patch) -> MODERATE (pub4-pub6) -> HIGH (pub7-pub10)"
+   ],
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "pre_rq_structure": true,
+     "rr": "1.26 (0.68-2.34)",
+     "participants": null,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "pre_rq_structure": true,
+     "rr": "1.26 (0.68-2.34)",
+     "participants": 584,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "1.69 (1.25-2.27)",
+     "participants": 1498,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "1.69 (1.25-2.27)",
+     "participants": 1498,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "1.53 (1.21-1.93)",
+     "participants": 1924,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.63 (1.30-2.04)",
+     "participants": 2378,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.59 (1.29-1.93)",
+     "participants": 2544,
+     "n_studies": 7,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.59 (1.30-1.93)",
+     "participants": 2544,
+     "n_studies": 7,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.51 (1.25-1.82)",
+     "participants": 2703,
+     "n_studies": 9,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-adverse_events",
+   "rq": "RQ1",
+   "outcome": "Adverse events",
+   "confirmed_transitions": [
+    "LOW (pub4-pub6) -> MODERATE (pub7-pub10)"
+   ],
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "pre_rq_structure": true,
+     "rr": "0.99 (0.81-1.22)",
+     "participants": null,
+     "n_studies": 1,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "pre_rq_structure": true,
+     "rr": "0.99 (0.81-1.22)",
+     "participants": 456,
+     "n_studies": 1,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "0.98 (0.80-1.19)",
+     "participants": 485,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "0.98 (0.80-1.19)",
+     "participants": 485,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "0.98 (0.80-1.19)",
+     "participants": 485,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.02 (0.88-1.19)",
+     "participants": 1702,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.03 (0.91-1.17)",
+     "participants": 2052,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.03 (0.91-1.17)",
+     "participants": 2052,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.00 (0.73-1.37)",
+     "participants": 2241,
+     "n_studies": 7,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-serious_adverse_events",
+   "rq": "RQ1",
+   "outcome": "Serious adverse events",
+   "confirmed_transitions": [
+    "No tier change - LOW confirmed at every version, pub4 through pub10 (the pub6/pub7 gap was closed in the Phase 1b full-PDF pass; both are confirmed LOW, not just plausible)"
+   ],
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "pre_rq_structure": true,
+     "rr": null,
+     "participants": null,
+     "n_studies": 0,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "pre_rq_structure": true,
+     "rr": null,
+     "participants": null,
+     "n_studies": 0,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "1.37 (0.77-2.41)",
+     "participants": 727,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "1.37 (0.77-2.41)",
+     "participants": 727,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "1.44 (0.94-2.19)",
+     "participants": 1183,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.12 (0.82-1.52)",
+     "participants": 2411,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.20 (0.90-1.60)",
+     "participants": 2761,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.20 (0.90-1.60)",
+     "participants": 2761,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.22 (0.73-2.03)",
+     "participants": 2950,
+     "n_studies": 8,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-cessation",
+   "rq": "RQ2",
+   "outcome": "Smoking cessation, 6+ months",
+   "confirmed_transitions": [
+    "LOW (pub2-pub3, as EC-vs-placebo-EC) -> MODERATE (pub4-pub10)"
+   ],
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "pre_rq_structure": true,
+     "rr": "2.29 (1.05-4.96)",
+     "participants": 662,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "pre_rq_structure": true,
+     "rr": "2.29 (1.05-4.96)",
+     "participants": 662,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "1.71 (1.00-2.92)",
+     "participants": 802,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "1.70 (1.03-2.81)",
+     "participants": 1057,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "1.94 (1.21-3.13)",
+     "participants": 1447,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.94 (1.21-3.13)",
+     "participants": 1447,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.46 (1.09-1.96)",
+     "participants": 1613,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.46 (1.09-1.96)",
+     "participants": 1613,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.34 (1.06-1.70)",
+     "participants": 1918,
+     "n_studies": 7,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "rq": "RQ2",
+   "outcome": "Adverse events",
+   "confirmed_transitions": [
+    "LOW (pub4) -> MODERATE (pub5-pub10), exact date 2021-04-29"
+   ],
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "pre_rq_structure": true,
+     "rr": "0.97 (0.71-1.34)",
+     "participants": null,
+     "n_studies": 1,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "pre_rq_structure": true,
+     "rr": "0.97 (0.71-1.34)",
+     "participants": 298,
+     "n_studies": 1,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "1.00 (0.73-1.36)",
+     "participants": 346,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "1.01 (0.91-1.11)",
+     "participants": 601,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "1.01 (0.91-1.11)",
+     "participants": 601,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.01 (0.91-1.11)",
+     "participants": 1840,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.01 (0.91-1.11)",
+     "participants": 1840,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.01 (0.91-1.11)",
+     "participants": 840,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.01 (0.95-1.08)",
+     "participants": 840,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ2-serious_adverse_events",
+   "rq": "RQ2",
+   "outcome": "Serious adverse events",
+   "confirmed_transitions": [
+    "No tier change - LOW confirmed at every version, pub4 through pub10 (the pub4-pub7 gap was closed in the Phase 1b full-PDF pass; all four are confirmed LOW, not just plausible)"
+   ],
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "pre_rq_structure": true,
+     "rr": null,
+     "participants": null,
+     "n_studies": 0,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "pre_rq_structure": true,
+     "rr": null,
+     "participants": null,
+     "n_studies": 0,
+     "certainty": null,
+     "certainty_stated": false
+    },
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "0.25 (0.03-2.19)",
+     "participants": 494,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "0.60 (0.15-2.44)",
+     "participants": 494,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "0.95 (0.52-1.72)",
+     "participants": 1033,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.00 (0.56-1.79)",
+     "participants": 1272,
+     "n_studies": 8,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.00 (0.56-1.79)",
+     "participants": 1412,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.00 (0.56-1.79)",
+     "participants": 1412,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "0.98 (0.55-1.73)",
+     "participants": 1717,
+     "n_studies": 10,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "rq": "RQ3",
+   "outcome": "Smoking cessation, 6+ months",
+   "confirmed_transitions": [
+    "Did not exist before pub4 -> VERY LOW (pub4-pub7) -> LOW (pub8-pub10), exact transition date 2024-01-08"
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "2.50 (1.24-5.04)",
+     "participants": 2312,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "2.70 (1.39-5.26)",
+     "participants": 2561,
+     "n_studies": 5,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "2.61 (1.44-4.74)",
+     "participants": 2886,
+     "n_studies": 6,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "2.66 (1.52-4.65)",
+     "participants": 3126,
+     "n_studies": 7,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.88 (1.56-2.25)",
+     "participants": 5024,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.96 (1.66-2.32)",
+     "participants": 6819,
+     "n_studies": 11,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.78 (1.42-2.25)",
+     "participants": 6819,
+     "n_studies": 11,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ3-adverse_events",
+   "rq": "RQ3",
+   "outcome": "Adverse events",
+   "confirmed_transitions": [
+    "VERY LOW (pub4, 2020-10-14) -> LOW (pub5-pub9, four studies unchanged for four straight versions, 2021-2025) -> VERY LOW (pub10, 2025-11-10). The pub4 point was closed in the Phase 1b full-PDF pass (previously certainty_stated:false) and reveals this thread actually made a round trip, not a single one-way change as first reported."
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "1.17 (1.04-1.31)",
+     "participants": 516,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "1.22 (1.12-1.32)",
+     "participants": 765,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "1.22 (1.12-1.32)",
+     "participants": 765,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.22 (1.12-1.32)",
+     "participants": 765,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "1.22 (1.12-1.32)",
+     "participants": 765,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "1.18 (1.10-1.27)",
+     "participants": 2351,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "1.22 (0.96-1.55)",
+     "participants": 2485,
+     "n_studies": 8,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Not downgraded for inconsistency. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ3-serious_adverse_events",
+   "rq": "RQ3",
+   "outcome": "Serious adverse events",
+   "confirmed_transitions": [
+    "No tier change - VERY LOW confirmed at every version, pub4 through pub10 (the pub4 and pub6-pub7 gaps were closed in the Phase 1b full-PDF pass; all are confirmed VERY LOW, not just plausible)"
+   ],
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2020-10-14",
+     "rr": "1.33 (0.25-6.96)",
+     "participants": 842,
+     "n_studies": 5,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-04-29",
+     "rr": "1.17 (0.33-4.09)",
+     "participants": 1011,
+     "n_studies": 6,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-09-14",
+     "rr": "1.51 (0.70-3.24)",
+     "participants": 1303,
+     "n_studies": 7,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2022-11-17",
+     "rr": "1.03 (0.54-1.97)",
+     "participants": 1993,
+     "n_studies": 9,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub8",
+     "date": "2024-01-08",
+     "rr": "0.89 (0.59-1.34)",
+     "participants": 3263,
+     "n_studies": 10,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub9",
+     "date": "2025-01-29",
+     "rr": "0.93 (0.68-1.28)",
+     "participants": 4561,
+     "n_studies": 12,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub10",
+     "date": "2025-11-10",
+     "rr": "0.93 (0.67-1.29)",
+     "participants": 4716,
+     "n_studies": 15,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+    }
+   ]
+  }
+ ]
+}

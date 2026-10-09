@@ -1,0 +1,4788 @@
+{
+ "models": {
+  "gpt-5-mini": {
+   "cutoff": "2024-05-31",
+   "kind": "stated",
+   "recorded_as": "cutoff 31 May 2024, confirmed safe"
+  },
+  "deepseek-v3.1": {
+   "cutoff": "2025-03-31",
+   "kind": "stated",
+   "recorded_as": "cutoff 31 Mar 2025, confirmed safe"
+  },
+  "claude-haiku-4.5": {
+   "cutoff": "2025-07-31",
+   "uncertain_from": "2025-07-01",
+   "kind": "approximate",
+   "recorded_as": "cutoff ~Jul 2025; the whole of July 2025 is treated as UNCERTAIN"
+  },
+  "qwen3-235b-2507": {
+   "cutoff": "2025-07-21",
+   "uncertain_from": "2024-07-21",
+   "kind": "upper bound",
+   "recorded_as": "released 21 Jul 2025, no official cutoff; the release date is only an upper bound, so information published in the 12 months before release is treated as UNCERTAIN (an audit assumption, not a known fact)"
+  }
+ },
+ "items": [
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_scenario_short_answer-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_scenario_short_answer-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_scenario_short_answer-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "UNCERTAIN"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_scenario_short_answer-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_scenario_short_answer-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "temporal_mcq-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "event_sorting-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "scenario_short_answer-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_qa-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "open_ended-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection-022",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "insufficient_evidence_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "insufficient_evidence_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "insufficient_evidence_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "insufficient_evidence_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "relative_time_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "context_misalignment_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review1",
+   "item_id": "perturbation_detection_mcq-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "event_sorting-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "event_sorting-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_scenario_short_answer-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "event_sorting-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "event_sorting-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_scenario_short_answer-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "event_sorting-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "event_sorting-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_scenario_short_answer-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_scenario_short_answer-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_scenario_short_answer-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_qa-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "open_ended-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "relative_time_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection_mcq-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-022",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-023",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "temporal_mcq-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-024",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "scenario_short_answer-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-025",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-026",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-027",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "perturbation_detection-028",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review2",
+   "item_id": "context_misalignment-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-001",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-002",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-003",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-004",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-005",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-006",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-022",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-022",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-022",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-023",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-024",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-023",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-024",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-023",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-024",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-007",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-025",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-026",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-025",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-026",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-025",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-026",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-008",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-027",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-028",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-027",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-028",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-027",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-028",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-009",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection_mcq-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-029",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-030",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-029",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-030",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-029",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-030",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_scenario_short_answer-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_qa-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "open_ended-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-011",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "relative_time_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment_mcq-010",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-031",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-031",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-031",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-032",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-032",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-032",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-033",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-033",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-033",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-034",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-034",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-034",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-035",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-035",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-035",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "temporal_mcq-036",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-036",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "scenario_short_answer-036",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-037",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-038",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-039",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-040",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-041",
+   "public_before_cutoff": {
+    "gpt-5-mini": "YES",
+    "deepseek-v3.1": "YES",
+    "claude-haiku-4.5": "YES",
+    "qwen3-235b-2507": "YES"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-042",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "perturbation_detection-043",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-012",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-013",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-014",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-015",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-016",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-017",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-018",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-019",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-020",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  },
+  {
+   "review_id": "review3",
+   "item_id": "context_misalignment-021",
+   "public_before_cutoff": {
+    "gpt-5-mini": "NO",
+    "deepseek-v3.1": "NO",
+    "claude-haiku-4.5": "NO",
+    "qwen3-235b-2507": "NO"
+   }
+  }
+ ]
+}

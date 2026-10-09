@@ -1,0 +1,20 @@
+{
+ "population": "Adults (18 years and over) with a diagnosis of depression",
+ "intervention": "Exercise (defined according to American College of Sports Medicine criteria)",
+ "comparison_labels": {
+  "RQ1": "Exercise vs control (placebo/no intervention)",
+  "RQ2": "Exercise vs psychological therapies",
+  "RQ3": "Exercise vs pharmacological treatment (antidepressants)",
+  "RQ4": "Exercise vs bright light therapy",
+  "RQ5": "Exercise vs type of control (subgroup analyses)"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {
+  "RQ2-quality_of_life_physical@pub6": "Quality of life",
+  "RQ2-quality_of_life_mental@pub6": "Quality of life",
+  "RQ2-quality_of_life_other@pub6": "Quality of life",
+  "RQ3-quality_of_life_mental@pub6": "Quality of life",
+  "RQ3-quality_of_life_physical@pub6": "Quality of life"
+ }
+}

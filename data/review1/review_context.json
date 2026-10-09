@@ -1,0 +1,18 @@
+{
+ "population": "Adults who smoke tobacco",
+ "intervention": "Electronic cigarettes (with or without nicotine)",
+ "comparison_labels": {
+  "RQ1": "Nicotine EC vs NRT",
+  "RQ2": "Nicotine EC vs non-nicotine EC",
+  "RQ3": "Nicotine EC vs behavioural support / no support",
+  "RQ4": "Nicotine EC vs varenicline",
+  "RQ5": "Nicotine EC vs very low nicotine content cigarettes",
+  "RQ6": "Within-EC comparisons (dose, flavour, device, wattage, salt vs freebase)"
+ },
+ "pre_rq_comparison_labels": {
+  "RQ1": "EC vs nicotine patch",
+  "RQ2": "EC vs placebo/non-nicotine EC"
+ },
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}
