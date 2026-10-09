@@ -121,4 +121,4 @@ resource for evaluating language models and must not be used to make clinical de
 ## Citation
 
 Anonymous. 2026. LESBench: Can language models reliably update evidence certainty in living
-evidence synthesis? Under review.
+evidence synthesis?
