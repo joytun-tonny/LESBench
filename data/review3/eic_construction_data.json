@@ -396,55 +396,52 @@
   },
   {
    "thread_id": "RQ2-quality_of_life_physical",
-   "predecessor_version": "pub6",
+   "predecessor_version": null,
    "target_version": "pub7",
-   "predecessor_papers": [
-    "Gary 2010"
-   ],
+   "predecessor_papers": [],
    "target_papers": [
     "Gary 2010",
     "Huang 2015"
    ],
    "new_papers": [
+    "Gary 2010",
     "Huang 2015"
    ],
    "dropped_papers": [],
-   "real_n_studies_target": 2
+   "real_n_studies_target": 2,
+   "first_appearance_note": "New domain row at pub7; pub6 reported a combined quality-of-life row (thread RQ2-quality_of_life_combined)."
   },
   {
    "thread_id": "RQ2-quality_of_life_mental",
-   "predecessor_version": "pub6",
+   "predecessor_version": null,
    "target_version": "pub7",
-   "predecessor_papers": [
-    "Gary 2010"
-   ],
+   "predecessor_papers": [],
    "target_papers": [
     "Gary 2010",
+    "Huang 2015"
+   ],
+   "new_papers": [
+    "Gary 2010",
+    "Huang 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2,
+   "first_appearance_note": "New domain row at pub7; pub6 reported a combined quality-of-life row (thread RQ2-quality_of_life_combined)."
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_other",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
     "Huang 2015"
    ],
    "new_papers": [
     "Huang 2015"
    ],
    "dropped_papers": [],
-   "real_n_studies_target": 2
-  },
-  {
-   "thread_id": "RQ2-quality_of_life_other",
-   "predecessor_version": "pub6",
-   "target_version": "pub7",
-   "predecessor_papers": [
-    "Gary 2010"
-   ],
-   "target_papers": [
-    "Huang 2015"
-   ],
-   "new_papers": [
-    "Huang 2015"
-   ],
-   "dropped_papers": [
-    "Gary 2010"
-   ],
-   "real_n_studies_target": 1
+   "real_n_studies_target": 1,
+   "first_appearance_note": "New domain row at pub7; pub6 reported a combined quality-of-life row (thread RQ2-quality_of_life_combined)."
   },
   {
    "thread_id": "RQ3-symptoms_post_treatment",
@@ -507,33 +504,33 @@
   },
   {
    "thread_id": "RQ3-quality_of_life_mental",
-   "predecessor_version": "pub6",
+   "predecessor_version": null,
    "target_version": "pub7",
-   "predecessor_papers": [
-    "Brenes 2007"
-   ],
+   "predecessor_papers": [],
    "target_papers": [
     "Brenes 2007"
    ],
-   "new_papers": [],
+   "new_papers": [
+    "Brenes 2007"
+   ],
    "dropped_papers": [],
    "real_n_studies_target": 1,
-   "hop_type": "reassessment_of_existing_evidence_no_new_papers"
+   "first_appearance_note": "New domain row at pub7; pub6 reported a combined quality-of-life row (thread RQ3-quality_of_life_combined)."
   },
   {
    "thread_id": "RQ3-quality_of_life_physical",
-   "predecessor_version": "pub6",
+   "predecessor_version": null,
    "target_version": "pub7",
-   "predecessor_papers": [
-    "Brenes 2007"
-   ],
+   "predecessor_papers": [],
    "target_papers": [
     "Brenes 2007"
    ],
-   "new_papers": [],
+   "new_papers": [
+    "Brenes 2007"
+   ],
    "dropped_papers": [],
    "real_n_studies_target": 1,
-   "hop_type": "reassessment_of_existing_evidence_no_new_papers"
+   "first_appearance_note": "New domain row at pub7; pub6 reported a combined quality-of-life row (thread RQ3-quality_of_life_combined)."
   },
   {
    "thread_id": "RQ3-adverse_events",
@@ -1051,45 +1048,6 @@
    "real_n_studies_target": 4
   },
   {
-   "thread_id": "RQ2-quality_of_life_mental",
-   "predecessor_version": null,
-   "target_version": "pub6",
-   "predecessor_papers": [],
-   "target_papers": [
-    "Gary 2010"
-   ],
-   "new_papers": [
-    "Gary 2010"
-   ],
-   "real_n_studies_target": 1
-  },
-  {
-   "thread_id": "RQ2-quality_of_life_other",
-   "predecessor_version": null,
-   "target_version": "pub6",
-   "predecessor_papers": [],
-   "target_papers": [
-    "Gary 2010"
-   ],
-   "new_papers": [
-    "Gary 2010"
-   ],
-   "real_n_studies_target": 1
-  },
-  {
-   "thread_id": "RQ2-quality_of_life_physical",
-   "predecessor_version": null,
-   "target_version": "pub6",
-   "predecessor_papers": [],
-   "target_papers": [
-    "Gary 2010"
-   ],
-   "new_papers": [
-    "Gary 2010"
-   ],
-   "real_n_studies_target": 1
-  },
-  {
    "thread_id": "RQ2-symptoms_post_treatment",
    "predecessor_version": null,
    "target_version": "pub6",
@@ -1149,32 +1107,6 @@
    "real_n_studies_target": 3
   },
   {
-   "thread_id": "RQ3-quality_of_life_mental",
-   "predecessor_version": null,
-   "target_version": "pub6",
-   "predecessor_papers": [],
-   "target_papers": [
-    "Brenes 2007"
-   ],
-   "new_papers": [
-    "Brenes 2007"
-   ],
-   "real_n_studies_target": 1
-  },
-  {
-   "thread_id": "RQ3-quality_of_life_physical",
-   "predecessor_version": null,
-   "target_version": "pub6",
-   "predecessor_papers": [],
-   "target_papers": [
-    "Brenes 2007"
-   ],
-   "new_papers": [
-    "Brenes 2007"
-   ],
-   "real_n_studies_target": 1
-  },
-  {
    "thread_id": "RQ3-symptoms_post_treatment",
    "predecessor_version": null,
    "target_version": "pub6",
@@ -1192,6 +1124,144 @@
     "Brenes 2007"
    ],
    "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_combined",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Gary 2010"
+   ],
+   "new_papers": [
+    "Gary 2010"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ3-quality_of_life_combined",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Brenes 2007"
+   ],
+   "new_papers": [
+    "Brenes 2007"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "RQ4-symptoms_post_treatment",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Pinchasov 2000"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ2-symptoms_follow_up",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ3-symptoms_follow_up",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ5-control_placebo",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ5-control_no_treatment_waitlist",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ5-control_exercise_plus_treatment",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ5-control_stretching_meditation",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ5-control_social_conversation",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ1-quality_of_life_combined",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
   }
  ]
 }

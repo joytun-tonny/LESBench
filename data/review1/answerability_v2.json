@@ -1,0 +1,2713 @@
+{
+ "review_id": "review1",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:RQ1-cessation:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ1-cessation:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-cessation:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-cessation:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-cessation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Russell 2021"
+   ]
+  },
+  "scenario_short_answer:RQ1-cessation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-cessation:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-cessation:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-cessation:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-cessation:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ1-cessation:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-cessation:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ1-cessation:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-cessation:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Russell 2021"
+   ]
+  },
+  "change_explanation:RQ1-cessation:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Russell 2021"
+   ]
+  },
+  "relative_time_mcq:RQ1-cessation:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-cessation:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ1-cessation:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-cessation:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ1-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:RQ1-cessation:pub2-pub5-pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub2,pub5,pub8"
+   ]
+  },
+  "perturbation_detection:RQ1-cessation:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-cessation:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Russell 2021"
+   ]
+  },
+  "perturbation_detection:RQ1-cessation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-cessation:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ1-adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ1-adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ1-adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ1-adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-serious_adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ1-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-serious_adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-serious_adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-serious_adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-serious_adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-serious_adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-serious_adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ1-serious_adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-serious_adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ1-serious_adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-serious_adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ1-serious_adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-serious_adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ1-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:RQ1-serious_adverse_events:pub4-pub6-pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4,pub6,pub9"
+   ]
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-serious_adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-cessation:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ2-cessation:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-cessation:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-cessation:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-cessation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-cessation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-cessation:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-cessation:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-cessation:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-cessation:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-cessation:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ2-cessation:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-cessation:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ2-cessation:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-cessation:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ2-cessation:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-cessation:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ2-cessation:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:RQ2-cessation:pub2-pub5-pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub2,pub5,pub8"
+   ]
+  },
+  "perturbation_detection:RQ2-cessation:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ2-cessation:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-cessation:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ2-adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "relative_time_mcq:RQ2-adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ2-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ2-adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ2-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "change_explanation:RQ2-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "perturbation_detection:RQ2-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ2-adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "temporal_mcq:RQ2-serious_adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no text for: NCT02417467"
+   ]
+  },
+  "scenario_short_answer:RQ2-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-serious_adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-serious_adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-serious_adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-serious_adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-serious_adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-serious_adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ2-serious_adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ2-serious_adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-serious_adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ2-serious_adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-serious_adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ2-serious_adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ2-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "change_explanation:RQ2-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "event_sorting:RQ2-serious_adverse_events:pub4-pub6-pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4,pub6,pub9",
+    "no text for: NCT03625986"
+   ]
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no text for: NCT02417467"
+   ]
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-serious_adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT03625986"
+   ]
+  },
+  "temporal_mcq:RQ3-cessation:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ3-cessation:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-cessation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "scenario_short_answer:RQ3-cessation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-cessation:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-cessation:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Xu 2023"
+   ]
+  },
+  "temporal_mcq:RQ3-cessation:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-cessation:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-cessation:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-cessation:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ3-cessation:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-cessation:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-cessation:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "change_explanation:RQ3-cessation:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "relative_time_mcq:RQ3-cessation:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-cessation:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-cessation:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-cessation:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ3-cessation:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Xu 2023"
+   ]
+  },
+  "change_explanation:RQ3-cessation:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Xu 2023"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ3-cessation:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-cessation:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ3-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:RQ3-cessation:pub4-pub6-pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4,pub6,pub9"
+   ]
+  },
+  "perturbation_detection:RQ3-cessation:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ3-cessation:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-cessation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "perturbation_detection:RQ3-cessation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-cessation:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-cessation:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Xu 2023"
+   ]
+  },
+  "perturbation_detection:RQ3-cessation:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-cessation:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ3-adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ3-adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ3-adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ3-adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ3-adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "change_explanation:RQ3-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "event_sorting:RQ3-adverse_events:pub4-pub6-pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4,pub6,pub9",
+    "no text for: NCT05278065"
+   ]
+  },
+  "perturbation_detection:RQ3-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ3-adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "temporal_mcq:RQ3-serious_adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no text for: NCT02417467"
+   ]
+  },
+  "scenario_short_answer:RQ3-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-serious_adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "scenario_short_answer:RQ3-serious_adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-serious_adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-serious_adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-serious_adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-serious_adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "relative_time_mcq:RQ3-serious_adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-serious_adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "relative_time_qa:RQ3-serious_adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-serious_adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub7-pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ3-serious_adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub8-pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-serious_adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub9-pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ3-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "change_explanation:RQ3-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "event_sorting:RQ3-serious_adverse_events:pub4-pub6-pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4,pub6,pub9",
+    "no text for: NCT05278065"
+   ]
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no text for: NCT02417467"
+   ]
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Begh 2021"
+   ]
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub8": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub9": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub10": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-serious_adverse_events:pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-cessation:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7"
+   ]
+  },
+  "context_misalignment:RQ1-cessation:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment:RQ1-adverse_events:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-adverse_events:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment:RQ2-cessation:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-cessation:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5"
+   ]
+  },
+  "context_misalignment:RQ2-cessation:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-cessation:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8"
+   ]
+  },
+  "context_misalignment:RQ2-cessation:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:RQ2-adverse_events:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment:RQ2-adverse_events:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-adverse_events:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment:RQ2-adverse_events:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-serious_adverse_events:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment:RQ2-serious_adverse_events:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-serious_adverse_events:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment:RQ2-serious_adverse_events:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-serious_adverse_events:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment:RQ3-cessation:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-cessation:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9"
+   ]
+  },
+  "context_misalignment:RQ3-adverse_events:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment:RQ3-serious_adverse_events:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-serious_adverse_events:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment:RQ3-serious_adverse_events:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-serious_adverse_events:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment:RQ3-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-cessation:pub2-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub2"
+   ]
+  },
+  "context_misalignment:RQ1-cessation:pub3-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub3"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-cessation:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment:RQ1-cessation:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-cessation:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment:RQ1-adverse_events:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-adverse_events:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8"
+   ]
+  },
+  "context_misalignment:RQ1-adverse_events:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment:RQ1-serious_adverse_events:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-serious_adverse_events:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5"
+   ]
+  },
+  "context_misalignment:RQ1-serious_adverse_events:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-serious_adverse_events:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7"
+   ]
+  },
+  "context_misalignment:RQ1-serious_adverse_events:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-serious_adverse_events:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9"
+   ]
+  },
+  "context_misalignment:RQ1-serious_adverse_events:pub10-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:RQ2-cessation:pub2-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub2"
+   ]
+  },
+  "context_misalignment:RQ2-cessation:pub3-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub3"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-adverse_events:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: NCT03625986"
+   ]
+  },
+  "context_misalignment:RQ3-cessation:pub4-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-cessation:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5"
+   ]
+  },
+  "context_misalignment:RQ3-cessation:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-cessation:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7"
+   ]
+  },
+  "context_misalignment:RQ3-adverse_events:pub5-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-adverse_events:pub6-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment:RQ3-adverse_events:pub7-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub7",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment_mcq:RQ3-adverse_events:pub8-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub8",
+    "no text for: NCT05278065"
+   ]
+  },
+  "context_misalignment:RQ3-adverse_events:pub9-pub11": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub9",
+    "no text for: NCT05278065"
+   ]
+  }
+ }
+}

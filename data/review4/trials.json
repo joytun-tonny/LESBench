@@ -1,0 +1,1341 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Agarwal 2020"
+  },
+  {
+   "label": "AlQahtani 2020"
+  },
+  {
+   "label": "Avendano-Sola 2020"
+  },
+  {
+   "label": "Simonovich 2020"
+  },
+  {
+   "label": "Li 2020",
+   "title": "Effect of convalescent plasma therapy on time to clinical improvement in patients with severe and life-threatening COVID-19: a randomized clinical trial",
+   "authors": "Li L, Zhang W, Hu Y, Tong X, Zheng S, Yang J, et al",
+   "year": "2020",
+   "venue": "JAMA",
+   "doi": "10.1001/jama.2020.10044",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "14109254",
+    "OTHER": "ChiCTR2000029757"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of convalescent plasma therapy on time to clinical improvement in patients with severe and life-threatening COVID-19: a randomized clinical trial",
+     "year": "2020",
+     "source": "JAMA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jama.2020.10044"
+    },
+    {
+     "title": "Errors in trial of effect of convalescent plasma therapy on time to clinical improvement in patients with severe and life-threatening COVID-19",
+     "year": "2020",
+     "source": "JAMA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Correction to data in trial of convalescent plasma treatment for COVID-19",
+     "year": "2020",
+     "source": "JAMA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Horby 2021"
+  },
+  {
+   "label": "Ray 2020"
+  },
+  {
+   "label": "Kirenga 2021"
+  },
+  {
+   "label": "Menichetti 2021"
+  },
+  {
+   "label": "AlQahtani 2021",
+   "title": "Randomized controlled trial of convalescent plasma therapy against standard therapy in patients with severe COVID-19 disease",
+   "authors": "AlQahtani M, Abdulrahman A, Almadani A, Alali SY, Al Zamrooni AM, Hejab A, et al",
+   "year": "2021",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-021-89444-5",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "21023651",
+    "CTG": "NCT04356534"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomized controlled trial of convalescent plasma therapy against standard therapy in patients with severe COVID-19 disease",
+     "year": "2021",
+     "source": "Scientific Reports",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41598-021-89444-5"
+    },
+    {
+     "title": "Randomized controlled trial of convalescent plasma therapy against standard therapy in patients with severe COVID-19 disease",
+     "year": "2020 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2020.11.02.20224303"
+    }
+   ]
+  },
+  {
+   "label": "Avendano-Sola 2021"
+  },
+  {
+   "label": "Holm 2021"
+  },
+  {
+   "label": "Korley 2021"
+  },
+  {
+   "label": "Estcourt 2021"
+  },
+  {
+   "label": "Bar 2021",
+   "title": "A randomized controlled study of convalescent plasma for individuals hospitalized with COVID-19 pneumonia",
+   "authors": "Bar KJ, Shaw PA, Choi GH, Aqui N, Fesnak A, Yang JB, et al",
+   "year": "2021",
+   "venue": "Journal of Clinical Investigation",
+   "doi": "10.1172/JCI155114",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "21023660",
+    "DOI": "10.1172/JCI155114"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized controlled study of convalescent plasma for individuals hospitalized with COVID-19 pneumonia",
+     "year": "2021",
+     "source": "Journal of Clinical Investigation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1172/JCI155114"
+    }
+   ]
+  },
+  {
+   "label": "De Santis 2022",
+   "title": "High-dose convalescent plasma for treatment of severe COVID-19",
+   "authors": "De Santis GC, Correa Oliveira L, Garibaldi PM, Almado CE, Croda J, Arcanjo GG, et al",
+   "year": "2022",
+   "venue": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid2803.212299",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "21023671",
+    "DOI": "10.3201/eid2803.212299"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "High-dose convalescent plasma for treatment of severe COVID-19",
+     "year": "2022",
+     "source": "Emerging Infectious Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3201/eid2803.212299"
+    }
+   ]
+  },
+  {
+   "label": "Horby 2021b"
+  },
+  {
+   "label": "Begin 2021"
+  },
+  {
+   "label": "Sekine 2021"
+  },
+  {
+   "label": "Koerper 2021"
+  },
+  {
+   "label": "Devos 2021"
+  },
+  {
+   "label": "Gharbharan 2021"
+  },
+  {
+   "label": "Ortigoza 2022"
+  },
+  {
+   "label": "Van den Berg 2022"
+  },
+  {
+   "label": "Ray 2022",
+   "title": "A phase 2 single center open label randomised control trial for convalescent plasma therapy in patients with severe COVID-19",
+   "authors": "Ray Y, Paul SR, Bandopadhyay P, D'Rozario R, Sarif J, Raychaudhuri D, et al",
+   "year": "2022",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-022-28064-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "21023702"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A phase 2 single center open label randomised control trial for convalescent plasma therapy in patients with severe COVID-19",
+     "year": "2022",
+     "source": "Nature Communications",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41467-022-28064-7"
+    },
+    {
+     "title": "Clinical and immunological benefits of convalescent plasma therapy in severe COVID-19: insights from a single center open label randomised control trial",
+     "year": "2020 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2020.11.25.20237883"
+    },
+    {
+     "title": "Clinical trial subgroup analyses to investigate clinical and immunological outcomes of convalescent plasma therapy in severe COVID-19",
+     "year": "2022",
+     "source": "Mayo Clinic Proceedings. Innovations, Quality & Outcomes",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.mayocpiqo.2022.09.001"
+    }
+   ]
+  },
+  {
+   "label": "COVIDIT",
+   "title": "Efficacy of convalescent plasma for treatment of COVID-19 in Uganda",
+   "authors": "Kirenga B, Byakika-Kibwika P, Muttamba W, Kayongo A, Loryndah NO, Mugenyi L, et al",
+   "year": "2021",
+   "venue": "BMJ",
+   "doi": "10.1136/bmjresp-2021-001017",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918722",
+    "DOI": "10.1136/bmjresp-2021-001017"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of convalescent plasma for treatment of COVID-19 in Uganda",
+     "year": "2021",
+     "source": "BMJ",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/bmjresp-2021-001017"
+    },
+    {
+     "title": "Feasibility of collecting and processing of COVID-19 convalescent plasma for treatment of COVID-19 in Uganda",
+     "year": "2021",
+     "source": "PLOS One",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1371/journal.pone.0252306"
+    }
+   ]
+  },
+  {
+   "label": "COP20",
+   "title": "Convalescence plasma treatment of COVID-19: results from a prematurely terminated randomized controlled open-label study in southern Sweden",
+   "authors": "Holm K, Lundgren MN, Kjeldsen-Kragh J, Ljungquist O, Böttiger B, Wikén C, et al",
+   "year": "2021",
+   "venue": "BMC Research Notes",
+   "doi": "10.1186/s13104-021-05847-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918711",
+    "DOI": "10.1186/s13104-021-05847-7"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescence plasma treatment of COVID-19: results from a prematurely terminated randomized controlled open-label study in southern Sweden",
+     "year": "2021",
+     "source": "BMC Research Notes",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s13104-021-05847-7"
+    }
+   ]
+  },
+  {
+   "label": "PLASM-AR",
+   "title": "A randomized trial of convalescent plasma in COVID-19 severe pneumonia",
+   "authors": "Simonovich VA, Burgos PL, Scibona P, Beruto MV, Vallone MG, Vázquez C, et al",
+   "year": "2020",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa2031304",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918759",
+    "CTG": "NCT04383535"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized trial of convalescent plasma in COVID-19 severe pneumonia",
+     "year": "2020",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJMoa2031304"
+    }
+   ]
+  },
+  {
+   "label": "PLACID",
+   "title": "Convalescent plasma in the management of moderate COVID-19 in adults in India: open label phase II multicentre randomised controlled trial (PLACID trial)",
+   "authors": "Agarwal A, Mukherjee A, Kumar G, Chatterjee P, Bhatnagar T, Malhotra P, et al",
+   "year": "2020",
+   "venue": "BMJ",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918751"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma in the management of moderate COVID-19 in adults in India: open label phase II multicentre randomised controlled trial (PLACID trial)",
+     "year": "2020",
+     "source": "BMJ",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Erratum: Convalescent plasma in the management of moderate COVID-19 in adults in India: Open label phase II multicentre randomised controlled trial (PLACID Trial) (The BMJ (2020) 371 (m3939) DOI: 10.1136/bmj.m3939)",
+     "year": "2020",
+     "source": "BMJ",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Convalescent plasma in the management of moderate COVID-19 in India: an open-label parallel-arm phase II multicentre randomized controlled trial (PLACID Trial)",
+     "year": "2020 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2020.09.03.20187252"
+    }
+   ]
+  },
+  {
+   "label": "ConPlas-19",
+   "title": "A multicenter randomized open-label clinical trial for convalescent plasma in patients hospitalized with COVID-19 pneumonia",
+   "authors": "Avendaño-Solá C, Ramos-Martínez A, Muñez-Rubio E, Ruiz-Antorán B, Malo de Molina R, Torres F, et al",
+   "year": "2021",
+   "venue": "Journal of Clinical Investigation",
+   "doi": "10.1172/JCI152740",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918701",
+    "CTG": "NCT04345523"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A multicenter randomized open-label clinical trial for convalescent plasma in patients hospitalized with COVID-19 pneumonia",
+     "year": "2021",
+     "source": "Journal of Clinical Investigation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1172/JCI152740"
+    },
+    {
+     "title": "Evaluation of convalescent plasma versus standard of care for the treatment of COVID-19 in hospitalized patients: study protocol for a phase 2 randomized, open-label, controlled, multicenter trial",
+     "year": "2021",
+     "source": "Trials",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Convalescent plasma for COVID-19: a multicenter, randomized clinical trial",
+     "year": "2020 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2020.08.26.20182444"
+    }
+   ]
+  },
+  {
+   "label": "TSUNAMI",
+   "title": "Effect of high-titer convalescent plasma on progression to severe respiratory failure or death in hospitalized patients with COVID-19 pneumonia: a randomized clinical trial",
+   "authors": "Menichetti F, Popoli P, Puopolo M, Alegiani Spila S, Tiseon G, Bartolini A, et al",
+   "year": "2021",
+   "venue": "JAMA Network Open",
+   "doi": "10.1001/jamanetworkopen.2021.36246",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918775"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of high-titer convalescent plasma on progression to severe respiratory failure or death in hospitalized patients with COVID-19 pneumonia: a randomized clinical trial",
+     "year": "2021",
+     "source": "JAMA Network Open",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jamanetworkopen.2021.36246"
+    }
+   ]
+  },
+  {
+   "label": "CP-COVID-19",
+   "title": "Safety and efficacy of convalescent plasma for severe COVID-19: a randomized, single blinded, parallel, controlled clinical study",
+   "authors": "Rojas M, Rodríguez Y, Hernández JC, Díaz-Coronado JC, Vergara JA, Vélez VP, et al",
+   "year": "2022",
+   "venue": "BMC Infectious Diseases",
+   "doi": "10.1186/s12879-022-07560-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918728",
+    "CTG": "NCT04332835"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Safety and efficacy of convalescent plasma for severe COVID-19: a randomized, single blinded, parallel, controlled clinical study",
+     "year": "2022",
+     "source": "BMC Infectious Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12879-022-07560-7"
+    }
+   ]
+  },
+  {
+   "label": "COVIPLA",
+   "title": "Efficacy of convalescent plasma therapy for COVID-19 in Japan: an open-label, randomized, controlled trial",
+   "authors": "Saito S, Kutsuna S, Akifumi I, Hase R, Oda R, Terada J, et al",
+   "year": "2023",
+   "venue": "Journal of Infection and Chemotherapy",
+   "doi": "10.1016/j.jiac.2023.05.012",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918725",
+    "OTHER": "jRCTs031200374"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of convalescent plasma therapy for COVID-19 in Japan: an open-label, randomized, controlled trial",
+     "year": "2023",
+     "source": "Journal of Infection and Chemotherapy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jiac.2023.05.012"
+    },
+    {
+     "title": "An open-label, randomized, controlled trial to evaluate the efficacy of convalescent plasma therapy for COVID-19",
+     "year": "(first received 24 February 2021)",
+     "source": "https://pesquisa.bvsalud.org/global-literature-on-novel-coronavirus-2019-ncov/resource/en/ictrp-JPRN-jRCTs031200374",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "CORIPLASM",
+   "title": "Use of COV ID-19 convalescent plasma to treat patients admitted to hospital for COVID-19 with or without underlying immunodeficiency: open label, randomised clinical trial",
+   "authors": "Lacombe K, Hueso T, Porcher R, Mekinian A, Chiarabini T, Georgin-Lavialle S, et al",
+   "year": "2023",
+   "venue": "BMJ Medicine",
+   "doi": "10.1136/bmjmed-2022-000427",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918713",
+    "CTG": "NCT04345991"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Use of COV ID-19 convalescent plasma to treat patients admitted to hospital for COVID-19 with or without underlying immunodeficiency: open label, randomised clinical trial",
+     "year": "2023",
+     "source": "BMJ Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/bmjmed-2022-000427"
+    }
+   ]
+  },
+  {
+   "label": "REMAP-CAP",
+   "title": "Effect of convalescent plasma on organ support-free days in critically ill patients with COVID-19: a randomized clinical trial",
+   "authors": "Writing committee for the REMAP-CAP Investigators; Estcourt LJ, Turgeon AF, McQuilten ZK, McVerry BJ, Al-Beidh F, et al",
+   "year": "2021",
+   "venue": "JAMA",
+   "doi": "10.1001/jama.2021.18178",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918771",
+    "DOI": "10.1101/2021.06.11.21258760"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of convalescent plasma on organ support-free days in critically ill patients with COVID-19: a randomized clinical trial",
+     "year": "2021",
+     "source": "JAMA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jama.2021.18178"
+    },
+    {
+     "title": "Convalescent plasma in critically ill patients with COVID-19",
+     "year": "2021 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2021.06.11.21258760"
+    },
+    {
+     "title": "Long-term (180-day) outcomes in critically ill patients with COVID-19 in the REMAP-CAP randomized clinical trial",
+     "year": "2023",
+     "source": "JAMA Network",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jama.2022.23257"
+    }
+   ]
+  },
+  {
+   "label": "RECOVER",
+   "title": "Anti-SARS-CoV-2 antibody-containing plasma improves outcome in patients with hematologic or solid cancer and severe COVID-19: a randomized clinical trial",
+   "authors": "Denkinger CN, Janssen M, Schäkel U, Gall J, Leo, A, et al",
+   "year": "2022",
+   "venue": "Nature Cancer",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918765",
+    "CTG": "NCT05200754"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Anti-SARS-CoV-2 antibody-containing plasma improves outcome in patients with hematologic or solid cancer and severe COVID-19: a randomized clinical trial",
+     "year": "2022",
+     "source": "Nature Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "S282: Trial with or without infusion of SARS-CoV-2 antibody containing plasma in high-risk patients with COVID-19 (RECOVER)",
+     "year": "2011",
+     "source": "HemaSphere",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/01.HS9.0000844020.02619.0f"
+    }
+   ]
+  },
+  {
+   "label": "CONFIDENT",
+   "title": "Convalescent plasma for Covid-19-induced ARDS in mechanically ventilated patients",
+   "authors": "Misset B, Piagnerelli M, Hoste E, Dardenne N, Grimaldi D, Michaux I, et al",
+   "year": "2023",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa2209502",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918696"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma for Covid-19-induced ARDS in mechanically ventilated patients",
+     "year": "2023",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJMoa2209502"
+    },
+    {
+     "title": "Correction to: A multicenter randomized trial to assess the efficacy of CONvalescent plasma therapy in patients with Invasive COVID-19 and acute respiratory failure treated with mechanical ventilation: the CONFIDENT trial protocol",
+     "year": "2021",
+     "source": "BMC Pulmonary Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12890-020-01361-x"
+    },
+    {
+     "title": "Efficacy of convalescent plasma in patients with COVID-19 treated with mechanical ventilation",
+     "year": "(first received 22 September 2020)",
+     "source": "https://clinicaltrials.gov/show/NCT04558476",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "A multicenter randomized trial to assess the efficacy of CONvalescent plasma therapy in patients with Invasive COVID-19 and acute respiratory failure treated with mechanical ventilation: the CONFIDENT trial protocol",
+     "year": "2020",
+     "source": "BMC Pulmonary Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Co-CLARITY",
+   "title": "Convalescent plasma as adjunctive therapy for hospitalized patients with COVID-19: the Co-CLARITY Trial",
+   "authors": "Gauiran DT, Dumagay TE, Ang MA, Dungog CC, Climacosa FM, Maganito SC, et al",
+   "year": "2024",
+   "venue": "Acta Medica Philippina",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918685",
+    "CTG": "NCT04567173"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma as adjunctive therapy for hospitalized patients with COVID-19: the Co-CLARITY Trial",
+     "year": "2024",
+     "source": "Acta Medica Philippina",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "CONCOR-1",
+   "title": "Convalescent plasma for hospitalized patients with COVID-19: an open-label, randomized controlled trial",
+   "authors": "Bégin P, Callum J, Jamula E, Cook R, Heddle NM, Tinmouth A, et al",
+   "year": "2021",
+   "venue": "Nature Medicine",
+   "doi": "10.1038/s41591-021-01488-2",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918687",
+    "DOI": "10.1038/s41591-021-01488-2",
+    "CTG": "NCT04418518"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma for hospitalized patients with COVID-19: an open-label, randomized controlled trial",
+     "year": "2021",
+     "source": "Nature Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41591-021-01488-2"
+    },
+    {
+     "title": "Convalescent plasma for adults with acute COVID-19 respiratory illness (CONCOR-1): study protocol for an international, multicentre, randomized, open-label trial",
+     "year": "2021",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s13063-021-05235-3"
+    },
+    {
+     "title": "Author correction: Convalescent plasma for hospitalized patients with COVID-19: an open-label, randomized controlled trial",
+     "year": "2022",
+     "source": "Nature Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41591-021-01667-1"
+    },
+    {
+     "title": "Convalescent plasma for hospitalized patients with COVID-19 and the effect of plasma antibodies: a randomized controlled, open-label trial",
+     "year": "2021 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2021.06.29.21259427"
+    }
+   ]
+  },
+  {
+   "label": "CONTAIN COVID-19",
+   "title": "Efficacy and safety of COVID-19 convalescent plasma in hospitalized patients: a randomized clinical trial",
+   "authors": "Ortigoza MB, Yoon H, Goldfeld KS, Troxel AB, Daily JP, Wu Y, et al",
+   "year": "2022",
+   "venue": "JAMA Internal Medicine",
+   "doi": "10.1001/jamainternmed.2021.6850",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918705"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy and safety of COVID-19 convalescent plasma in hospitalized patients: a randomized clinical trial",
+     "year": "2022",
+     "source": "JAMA Internal Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jamainternmed.2021.6850"
+    }
+   ]
+  },
+  {
+   "label": "RECOVERY",
+   "title": "Convalescent plasma in patients admitted to hospital with COVID-19 (RECOVERY): a randomised controlled, open-label, platform trial",
+   "authors": "RECOVERY Collaborative Group",
+   "year": "2021",
+   "venue": "Lancet",
+   "doi": "10.1016/S0140-6736(21)00897-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918768",
+    "CTG": "NCT04381936"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma in patients admitted to hospital with COVID-19 (RECOVERY): a randomised controlled, open-label, platform trial",
+     "year": "2021",
+     "source": "Lancet",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/S0140-6736(21)00897-7"
+    },
+    {
+     "title": "Convalescent plasma in patients admitted to hospital with COVID-19 (RECOVERY): a randomised, controlled, open-label, platform trial",
+     "year": "2021 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2021.03.09.21252736"
+    }
+   ]
+  },
+  {
+   "label": "ConCoVid",
+   "title": "Effects of potent neutralizing antibodies from convalescent plasma in patients hospitalized for severe SARS-CoV-2 infection",
+   "authors": "Gharbharan A, Jordans CC, GeurtsvanKessel C, Den Hollander JG, Karim F, Mollema FP, et al",
+   "year": "2021",
+   "venue": "Nature Communications",
+   "doi": "10.1038/s41467-021-23469-2",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918692",
+    "CTG": "NCT04342182"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of potent neutralizing antibodies from convalescent plasma in patients hospitalized for severe SARS-CoV-2 infection",
+     "year": "2021",
+     "source": "Nature Communications",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41467-021-23469-2"
+    },
+    {
+     "title": "Effects of potent neutralizing antibodies from convalescent plasma in patients hospitalized for severe SARS-CoV-2 infection",
+     "year": "2020 [Preprint]",
+     "source": "ResearchSquare",
+     "type": "OTHER",
+     "doi": "10.21203/rs.3.rs-105265/v1"
+    },
+    {
+     "title": "Convalescent plasma for COVID-19. A randomized clinical trial",
+     "year": "2020 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2020.07.01.20139857"
+    }
+   ]
+  },
+  {
+   "label": "CAPSID",
+   "title": "Results of the CAPSID randomized trial for high-dose convalescent plasma in severe COVID-19 patients",
+   "authors": "Koerper S, Weiss M, Zickler D, Wiesmann T, Zacharowski K, Corman VM, et al",
+   "year": "2021",
+   "venue": "Journal of Clinical Investigation",
+   "doi": "10.1172/JCI152264",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918679",
+    "CTG": "NCT04433910",
+    "OTHER": "EUCTR2020-001310-38"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Results of the CAPSID randomized trial for high-dose convalescent plasma in severe COVID-19 patients",
+     "year": "2021",
+     "source": "Journal of Clinical Investigation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1172/JCI152264"
+    },
+    {
+     "title": "Convalescent plasma for treatment of severe COVID-19: rationale and designing of a randomized, open-label clinical trial of convalescent plasma compared to best supportive care (CAPSID Trial)",
+     "year": "2020",
+     "source": "Transfusionsmedizin",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "High dose convalescent plasma in COVID-19: results from the randomized trial CAPSID",
+     "year": "2021 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2021.05.10.21256192"
+    }
+   ]
+  },
+  {
+   "label": "PROTECT-Patient",
+   "title": "Convalescent plasma in the treatment of moderate to severe COVID-19 pneumonia: a randomized controlled trial (PROTECT-Patient Trial)",
+   "authors": "Van den Berg K, Glatt TN, Vermeulen M, Little F, Swanevelder R, Barrett C, et al",
+   "year": "2022",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-06221-8",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918761"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma in the treatment of moderate to severe COVID-19 pneumonia: a randomized controlled trial (PROTECT-Patient Trial)",
+     "year": "2022",
+     "source": "Scientific Reports",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41598-022-06221-8"
+    }
+   ]
+  },
+  {
+   "label": "PLACOVID",
+   "title": "Convalescent plasma for COVID-19 in hospitalised patients: an open-label, randomised clinical trial",
+   "authors": "Sekine L, Arns B, Fabro BR, Cipolatt MM, Machado RR, Durigon EL, et al",
+   "year": "2021",
+   "venue": "European Respiratory Journal",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918757"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent plasma for COVID-19 in hospitalised patients: an open-label, randomised clinical trial",
+     "year": "2021",
+     "source": "European Respiratory Journal",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "DAWn-plasma",
+   "title": "Early high antibody-titre convalescent plasma for hospitalised COVID-19 patients: DAWn-plasma",
+   "authors": "Devos T, Van Thillo Q, Compernolle V, Najdovski T, Romano M, Dauby N, et al",
+   "year": "2021",
+   "venue": "European Respiratory Journal",
+   "doi": "10.1183/13993003.01724-2021",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918737",
+    "DOI": "10.1183/13993003.01724-2021"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early high antibody-titre convalescent plasma for hospitalised COVID-19 patients: DAWn-plasma",
+     "year": "2021",
+     "source": "European Respiratory Journal",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1183/13993003.01724-2021"
+    },
+    {
+     "title": "A randomized, multicentre, open-label phase II proof-of-concept trial investigating the clinical efficacy and safety of the addition of convalescent plasma to the standard of care in patients hospitalized with COVID-19: the Donated Antibodies Working against nCoV (DAWn-Plasma) trial",
+     "year": "2020",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s13063-020-04876-0"
+    },
+    {
+     "title": "A randomized, multicentre, open-label phase II proof-of-concept trial investigating the clinical efficacy and safety of the addition of convalescent plasma to the standard of care in patients hospitalized with COVID-19: the Donated Antibodies Working against nCoV (DAWn-Plasma) trial",
+     "year": "2020 [Preprint]",
+     "source": "ResearchSquare",
+     "type": "OTHER",
+     "doi": "10.21203/rs.3.rs-45324/v2"
+    },
+    {
+     "title": "Correction to: a randomized, multicentre, open-label phase II proof-of-concept trial investigating the clinical efficacy and safety of the addition of convalescent plasma to the standard of care in patients hospitalized with COVID-19: the Donated Antibodies Working against nCoV (DAWn-Plasma) trial",
+     "year": "2020",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s13063-020-04876-0"
+    }
+   ]
+  },
+  {
+   "label": "PLACO-COVID",
+   "title": "Convalescent or standard plasma versus standard of care in the treatment of COVID-19 patients with respiratory impairment: short and long-term effects. A three-arm randomized controlled clinical trial",
+   "authors": "Manzini PM, Ciccone G, Giuseppe De Rosa F, Cavallo R, Ghisetti V, D'Antico S, et al",
+   "year": "2022",
+   "venue": "BMC Infectious Diseases",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918755",
+    "CTG": "NCT04428021"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Convalescent or standard plasma versus standard of care in the treatment of COVID-19 patients with respiratory impairment: short and long-term effects. A three-arm randomized controlled clinical trial",
+     "year": "2022",
+     "source": "BMC Infectious Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "PassItOn",
+   "title": "Neutralizing COVID-19 convalescent plasma in adults hospitalized with COVID-19: a blinded, randomized, placebo-controlled trial",
+   "authors": "Self WH, Wheeler AP, Stewart TG, Schrager H, Mallada J, Thomas CB, et al",
+   "year": "2022",
+   "venue": "Chest",
+   "doi": "10.1016/j.chest.2022.06.029",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918749",
+    "DOI": "10.1016/j.chest.2022.06.029"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Neutralizing COVID-19 convalescent plasma in adults hospitalized with COVID-19: a blinded, randomized, placebo-controlled trial",
+     "year": "2022",
+     "source": "Chest",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.chest.2022.06.029"
+    }
+   ]
+  },
+  {
+   "label": "CCAP",
+   "title": "A randomized placebo-controlled trial of convalescent plasma for adults hospitalized with COVID-19 pneumonia",
+   "authors": "Thorlacius-Ussing L, Brooks PT, Nielsen H, Jensen BA, Wiese L, Sækmose SG, et al",
+   "year": "2022",
+   "venue": "Nature",
+   "doi": "10.1038/s41598-022-19629-z",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918683",
+    "CTG": "NCT04345289"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized placebo-controlled trial of convalescent plasma for adults hospitalized with COVID-19 pneumonia",
+     "year": "2022",
+     "source": "Nature",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41598-022-19629-z"
+    }
+   ]
+  },
+  {
+   "label": "Villanueva 2022",
+   "title": "Efficacy and safety of convalescent plasma versus standard care in hospitalized patients with COVID-19 from the Peruvian Social Security Health System: open-label, randomized, controlled clinical trial",
+   "authors": "Villanueva C, Neyra I, Sagastegio A, Chunga A, Oyanguren M, et al",
+   "year": "2022 [Preprint]",
+   "venue": "MedRxiv",
+   "doi": "10.1101/2022.09.21.22280195",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918777",
+    "DOI": "10.1101/2022.09.21.22280195"
+   },
+   "reference_type": "OTHER",
+   "all_references": [
+    {
+     "title": "Efficacy and safety of convalescent plasma versus standard care in hospitalized patients with COVID-19 from the Peruvian Social Security Health System: open-label, randomized, controlled clinical trial",
+     "year": "2022 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2022.09.21.22280195"
+    }
+   ]
+  },
+  {
+   "label": "COOPCOVID-19",
+   "title": "Treatment of severe COVID-19 patients with either low- or high-volume of convalescent plasma versus standard of care: a multicenter Bayesian randomized open-label clinical trial (COOP-COVID-19-MCTI)",
+   "authors": "Song AT, Rocha V, Medrone-Junior A, Calada RT, De Santis GC, Benites BD, et al",
+   "year": "2022",
+   "venue": "Lancet Regional Health Americas",
+   "doi": "10.1016/j.lana.2022.100216",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918709",
+    "DOI": "10.1016/j.lana.2022.100216"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Treatment of severe COVID-19 patients with either low- or high-volume of convalescent plasma versus standard of care: a multicenter Bayesian randomized open-label clinical trial (COOP-COVID-19-MCTI)",
+     "year": "2022",
+     "source": "Lancet Regional Health Americas",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.lana.2022.100216"
+    }
+   ]
+  },
+  {
+   "label": "Gharbharan 2020"
+  },
+  {
+   "label": "Bajpai 2020"
+  },
+  {
+   "label": "O’Donnell 2021",
+   "title": "A randomized double-blind controlled trial of convalescent plasma in adults with severe COVID-19",
+   "authors": "O’Donnell M, Grinsztejn B, Cummings MJ, Justman J, Lamb MR, Eckhardt CM, et al",
+   "year": "2021",
+   "venue": "Journal of Clinical Investigation",
+   "doi": "10.1172/JCI150646",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "16957602",
+    "CTG": "NCT04359810"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized double-blind controlled trial of convalescent plasma in adults with severe COVID-19",
+     "year": "2021",
+     "source": "Journal of Clinical Investigation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1172/JCI150646"
+    },
+    {
+     "title": "A randomized, double-blind, controlled trial of convalescent plasma in adults with severe COVID-19",
+     "year": "2021 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2021.03.12.21253373"
+    },
+    {
+     "title": "Evaluating the efficacy and safety of human anti-SARS-CoV-2 convalescent plasma in severely ill adults with COVID-19: a structured summary of a study protocol for a randomized controlled trial",
+     "year": "2020",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Correction to: evaluating the efficacy and safety of human anti-SARS-CoV-2 convalescent plasma in severely ill adults with COVID-19: a structured summary of a study protocol for a randomized controlled trial",
+     "year": "2020",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s13063-020-04877-z"
+    },
+    {
+     "title": "Investigating heterogeneity of treatment effect for convalescent plasma in severe COVID-19: secondary analysis of a randomized controlled trial",
+     "year": "2022",
+     "source": "Critical Care (London, England)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.chest.2022.08.532"
+    }
+   ]
+  },
+  {
+   "label": "Baldeon 2022"
+  },
+  {
+   "label": "Bennett-Guerrero 2021",
+   "title": "Severe acute respiratory syndrome coronavirus 2 convalescent plasma versus standard plasma in coronavirus disease 2019 infected hospitalized patients in New York",
+   "authors": "Bennett-Guerrero E, Romeiser JL, Talbot LR, Ahmed T, Mamone LJ, Singh SM, et al",
+   "year": "2021",
+   "venue": "Critical Care Medicine",
+   "doi": "10.1097/CCM.0000000000005066",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "17472616",
+    "CTG": "NCT04344535"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Severe acute respiratory syndrome coronavirus 2 convalescent plasma versus standard plasma in coronavirus disease 2019 infected hospitalized patients in New York",
+     "year": "2021",
+     "source": "Critical Care Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/CCM.0000000000005066"
+    }
+   ]
+  },
+  {
+   "label": "IMPACT",
+   "title": "Effect of convalescent plasma as complementary treatment inpatients with moderate COVID-19 infection",
+   "authors": "Baldeón ME, Maldonado A, Ochoa-Anrade M, Largo C, Pesantez M, Herdoiza M, et al",
+   "year": "2022",
+   "venue": "Transfusion Medicine (Oxford, England)",
+   "doi": "10.1111/tme.12851",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918744",
+    "DOI": "10.1111/tme.12851"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of convalescent plasma as complementary treatment inpatients with moderate COVID-19 infection",
+     "year": "2022",
+     "source": "Transfusion Medicine (Oxford, England)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/tme.12851"
+    }
+   ]
+  },
+  {
+   "label": "Bajpai 2022",
+   "title": "Comparison of safety and efficacy of convalescent plasma with fresh frozen plasma in severe covid-19 patients",
+   "authors": "Bajpai M, Kumar S, Maheshwari A, Chabra K, Kale P, Gupta A, et al",
+   "year": "2022",
+   "venue": "Health Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918673",
+    "CTG": "NCT04346446"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Comparison of safety and efficacy of convalescent plasma with fresh frozen plasma in severe covid-19 patients",
+     "year": "2022",
+     "source": "Health Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "NCT04421404"
+  },
+  {
+   "label": "CAPRI",
+   "title": "Effects of COVID-19 convalescent plasma (CCP) on coronavirus-associated complications in hospitalized patients",
+   "authors": "NCT04421404",
+   "year": "(first received 9 June 2020)",
+   "venue": "https://clinicaltrials.gov/show/NCT04421404",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918677"
+   },
+   "reference_type": "OTHER",
+   "all_references": [
+    {
+     "title": "Effects of COVID-19 convalescent plasma (CCP) on coronavirus-associated complications in hospitalized patients",
+     "year": "(first received 9 June 2020)",
+     "source": "https://clinicaltrials.gov/show/NCT04421404",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Beltran Gonzalez 2021"
+  },
+  {
+   "label": "Beltran Gonzalez 2021",
+   "title": "Efficacy and safety of convalescent plasma and intravenous immunoglobulin in critically ill COVID-19 patients. A controlled clinical trial",
+   "authors": "Beltran Gonzalez JL, Gonzalez Gamez M, Mendoza Enciso EA, Esparza Maldonado RJ, Hernandez Palacios D, Duenas Campos S, et al",
+   "year": "2021 [Preprint]",
+   "venue": "MedRxiv",
+   "doi": "10.1101/2021.03.28.21254507",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "21023667",
+    "CTG": "NCT04381858"
+   },
+   "reference_type": "OTHER",
+   "all_references": [
+    {
+     "title": "Efficacy and safety of convalescent plasma and intravenous immunoglobulin in critically ill COVID-19 patients. A controlled clinical trial",
+     "year": "2021 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2021.03.28.21254507"
+    }
+   ]
+  },
+  {
+   "label": "Libster 2020",
+   "title": "Early high-titer plasma therapy to prevent severe COVID-19 in older adults",
+   "authors": "Libster R, Marc GP, Wappner D, Coviello S, Bianchi A, Braem V, et al",
+   "year": "2021",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa2033700",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "16957599",
+    "CTG": "NCT04479163"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early high-titer plasma therapy to prevent severe COVID-19 in older adults",
+     "year": "2021",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJMoa2033700"
+    },
+    {
+     "title": "Prevention of severe COVID-19 in the elderly by early high-titer plasma",
+     "year": "2020 [Preprint]",
+     "source": "MedRxiv",
+     "type": "OTHER",
+     "doi": "10.1101/2020.11.20.20234013"
+    },
+    {
+     "title": "Late breaking abstract - Post-trial follow-up after a randomized clinical trial of COVID-19 convalescent plasma",
+     "year": "2021",
+     "source": "European Respiratory Journal",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1183/13993003.congress-2021.OA4197"
+    }
+   ]
+  },
+  {
+   "label": "Alemany 2022"
+  },
+  {
+   "label": "C3PO",
+   "title": "Early convalescent plasma for high-risk outpatients with COVID-19",
+   "authors": "Korley FK, Durkalski-Mauldin V, Yeatts SD, Schulman K, Davenport RD, Dumont LJ, et al",
+   "year": "2021",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa2103784",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918675",
+    "DOI": "10.1056/NEJMoa2103784"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early convalescent plasma for high-risk outpatients with COVID-19",
+     "year": "2021",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJMoa2103784"
+    }
+   ]
+  },
+  {
+   "label": "COVIC-19",
+   "title": "Early, very high-titre convalescent plasma therapy in clinically vulnerable individuals with mild COVID-19: an international, randomised, open-label trial",
+   "authors": "Hoffmann S, Schrezenmeier E, Desmarets M, Halleck F, Durrbach A, Peters L, et al",
+   "year": "2025 [Epub ahead of print]",
+   "venue": "EBioMedicine",
+   "doi": "10.1016/j.ebiom.2025.105613",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918718",
+    "CTG": "NCT05271929"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early, very high-titre convalescent plasma therapy in clinically vulnerable individuals with mild COVID-19: an international, randomised, open-label trial",
+     "year": "2025 [Epub ahead of print]",
+     "source": "EBioMedicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.ebiom.2025.105613"
+    },
+    {
+     "title": "Early, very high-titre convalescent plasma therapy in clinically vulnerable individuals with mild COVID-19 (COVIC-19): protocol for a randomised, open-label trial",
+     "year": "2023",
+     "source": "BMJ Open",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/bmjopen-2022-071277"
+    },
+    {
+     "title": "Early high-titre convalescent plasma in clinically vulnerable individuals with mild COVID-19 (COVIC-19)",
+     "year": "(first posted 9 March 2022)",
+     "source": "https://clinicaltrials.gov/study/NCT05271929",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "COnV-ert",
+   "title": "High-titre methylene blue-treated convalescent plasma as an early treatment for outpatients with COVID-19: a randomised, placebo-controlled trial",
+   "authors": "Alemany A, Millat-Martinez P, Corbacho-Monné M, Malchair P, Ouchi D, Ruiz-Comellas A, et al",
+   "year": "2022",
+   "venue": "Lancet Respiratory Medicine",
+   "doi": "10.1016/S2213-2600(21)00545-2",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918707",
+    "DOI": "10.1016/S2213-2600(21)00545-2"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "High-titre methylene blue-treated convalescent plasma as an early treatment for outpatients with COVID-19: a randomised, placebo-controlled trial",
+     "year": "2022",
+     "source": "Lancet Respiratory Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/S2213-2600(21)00545-2"
+    }
+   ]
+  },
+  {
+   "label": "CoV-Early",
+   "title": "Early convalescent plasma therapy for high-risk patients with COVID-19 in primary care (the CoV-Early Study)",
+   "authors": "Gharbharan A, Jordans C, Zwaginga L, Papageorgiou G, Van Geloven N, Van Wijngaarden, et al",
+   "year": "2023",
+   "venue": "Clinical Microbiology and Infection",
+   "doi": "10.1016/j.cmi.2022.08.005",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "21023669",
+    "DOI": "10.1016/j.cmi.2022.08.005"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early convalescent plasma therapy for high-risk patients with COVID-19 in primary care (the CoV-Early Study)",
+     "year": "2023",
+     "source": "Clinical Microbiology and Infection",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.cmi.2022.08.005"
+    }
+   ]
+  },
+  {
+   "label": "Sullivan 2022"
+  },
+  {
+   "label": "CSSC-004",
+   "title": "Early outpatient treatment for COVID-19 with convalescent plasma",
+   "authors": "Sullivan DJ, Gebo KA, Shoham S, Bloch EM, Lau B, Shenoy AG, et al",
+   "year": "2022",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa2119657",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27918732"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early outpatient treatment for COVID-19 with convalescent plasma",
+     "year": "2022",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJMoa2119657"
+    },
+    {
+     "title": "Outpatient COVID-19 convalescent plasma recipient antibody thresholds correlated to reduced hospitalizations within a randomized trial",
+     "year": "2024",
+     "source": "JCI Insight",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1172/jci.insight.178460"
+    },
+    {
+     "title": "Symptom duration and resolution with early outpatient treatment of convalescent plasma for coronavirus disease 2019: a randomized trial",
+     "year": "2023",
+     "source": "Journal of Infectious Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/infdis/jiad023"
+    },
+    {
+     "title": "Early antibody treatment, inflammation, and risk of post-COVID conditions",
+     "year": "2023",
+     "source": "MBio",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  }
+ ]
+}

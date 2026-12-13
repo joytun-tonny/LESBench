@@ -1,0 +1,351 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Rickard 2008"
+  },
+  {
+   "label": "Rickard 2009"
+  },
+  {
+   "label": "Van Donk 2009",
+   "title": "Routine replacement versus clinical monitoring of peripheral intravenous catheters in a regional hospital in the home program: a randomized controlled trial",
+   "authors": "Van Donk P, Rickard CM, McGrail MR, Doolan G",
+   "year": "2009",
+   "venue": "Infection Control and Hospital Epidemiology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182347"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Routine replacement versus clinical monitoring of peripheral intravenous catheters in a regional hospital in the home program: a randomized controlled trial",
+     "year": "2009",
+     "source": "Infection Control and Hospital Epidemiology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Webster 2007",
+   "title": "Developing a research base for intravenous peripheral cannula re-sites (DRIP trial). A randomised controlled trial of hospital in-patients",
+   "authors": "Webster J, Lloyd S, Hopkins T, Osborne S, Yaxley M",
+   "year": "2007",
+   "venue": "International Journal of Nursing Studies",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182349"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Developing a research base for intravenous peripheral cannula re-sites (DRIP trial). A randomised controlled trial of hospital in-patients",
+     "year": "2007",
+     "source": "International Journal of Nursing Studies",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Webster 2008",
+   "title": "Routine care of peripheral intravenous catheters versus clinically indicated replacement: randomised controlled trial",
+   "authors": "Webster J, Clarke S, Paterson D, Hutton A, Van Dyke S, Gale C, et al",
+   "year": "2008",
+   "venue": "BMJ (Clinical Research Ed.)",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182351"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Routine care of peripheral intravenous catheters versus clinically indicated replacement: randomised controlled trial",
+     "year": "2008",
+     "source": "BMJ (Clinical Research Ed.)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Rickard 2010",
+   "title": "Routine resite of peripheral intravenous devices every 3 days did not reduce complications compared with clinically indicated re-site: a randomised controlled trial",
+   "authors": "Rickard CM, McCann D, Munnings J, McGrail M",
+   "year": "2010",
+   "venue": "BMC Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182341"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Routine resite of peripheral intravenous devices every 3 days did not reduce complications compared with clinically indicated re-site: a randomised controlled trial",
+     "year": "2010",
+     "source": "BMC Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Rickard 2012",
+   "title": "Routine versus clinically indicated replacement of peripheral intravenous catheters: a randomised equivalence trial",
+   "authors": "Rickard CM, Webster J, Wallis MC, Marsh N, McGrail MR, French V, et al",
+   "year": "2012",
+   "venue": "Lancet",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182343"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Routine versus clinically indicated replacement of peripheral intravenous catheters: a randomised equivalence trial",
+     "year": "2012",
+     "source": "Lancet",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Clinically indicated and routine replacement of peripheral IV catheters did not differ for phlebitis",
+     "year": "2013",
+     "source": "Annals of Internal Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Cost-effectiveness analysis of clinically indicated versus routine replacement of peripheral intravenous catheters",
+     "year": "2014",
+     "source": "Applied Health Economics and Health Policy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Vendramim 2018"
+  },
+  {
+   "label": "Xu 2017",
+   "title": "Clinically indicated replacement versus routine replacement of peripheral venous catheters in adults: a nonblinded, cluster-randomized trial in China",
+   "authors": "Xu L, Hu Y, Huang X, Fu J, Zhang J",
+   "year": "2017",
+   "venue": "International Journal of Nursing Practice",
+   "doi": "10.1111/ijn.12595",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9889774"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinically indicated replacement versus routine replacement of peripheral venous catheters in adults: a nonblinded, cluster-randomized trial in China",
+     "year": "2017",
+     "source": "International Journal of Nursing Practice",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/ijn.12595"
+    }
+   ]
+  },
+  {
+   "label": "Chin 2018",
+   "title": "Elective replacement of intravenous cannula in neonates-a randomised trial",
+   "authors": "Chin LY, Walsh TA, Van Haltren K, Hayden L, Davies-Tuck M, Malhotra A",
+   "year": "2018",
+   "venue": "European Journal of Pediatrics",
+   "doi": "10.1007/s00431-018-3234-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9889776"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Elective replacement of intravenous cannula in neonates-a randomised trial",
+     "year": "2018",
+     "source": "European Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00431-018-3234-7"
+    },
+    {
+     "title": "Elective replacement of intravenous cannula in newborn infants: a randomised control trial",
+     "year": "2018",
+     "source": "Journal of Paediatrics and Child Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Hosseinzadeh 2014",
+   "title": "",
+   "authors": "Hosseinzadeh E, Khakshour A, Shakeri AR, Ahmadi A, Lashkardoost H",
+   "year": "2014",
+   "venue": "Journal of North Khorasan University of Medical Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27742816",
+    "CTG": "https://www.irct.ir/trial/16554"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2014",
+     "source": "Journal of North Khorasan University of Medical Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Li 2021",
+   "title": "Routine replacement versus replacement as clinical indicated of peripheral intravenous catheters: a multisite randomised controlled trial",
+   "authors": "Li J, Ding Y, Lu Q, Jin S, Zhang P, Jiang Z, et al",
+   "year": "2021",
+   "venue": "Journal of Clinical Nursing",
+   "doi": "10.1111/jocn.16129",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27742818"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Routine replacement versus replacement as clinical indicated of peripheral intravenous catheters: a multisite randomised controlled trial",
+     "year": "2021",
+     "source": "Journal of Clinical Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/jocn.16129"
+    }
+   ]
+  },
+  {
+   "label": "Lu 2021",
+   "title": "The safety of clinically indicated replacement or routine replacement of peripheral intravenous catheters: a randomized controlled study",
+   "authors": "Lu H, Yang Q, Nor HM, Lv Y, Zheng X, Xin X, et al",
+   "year": "2021",
+   "venue": "Journal of Vascular Access",
+   "doi": "10.1177/1129729821998528",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27742822"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The safety of clinically indicated replacement or routine replacement of peripheral intravenous catheters: a randomized controlled study",
+     "year": "2021",
+     "source": "Journal of Vascular Access",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1177/1129729821998528"
+    }
+   ]
+  },
+  {
+   "label": "Vendramim 2020",
+   "title": "The RESPECT trial-replacement of peripheral intravenous catheters according to clinical reasons or every 96 hours: a randomized, controlled, non-inferiority trial",
+   "authors": "Vendramim P, Avelar AF, Rickard CM, Pedreira MD",
+   "year": "2020",
+   "venue": "International Journal of Nursing Studies",
+   "doi": "10.1016/j.ijnurstu.2019.103504",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9889772"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The RESPECT trial-replacement of peripheral intravenous catheters according to clinical reasons or every 96 hours: a randomized, controlled, non-inferiority trial",
+     "year": "2020",
+     "source": "International Journal of Nursing Studies",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.ijnurstu.2019.103504"
+    },
+    {
+     "title": "ResPeCt- removal of peripheral intravenous catheters according to clinical signs or every 96 hours: randomized, controlled and non-inferiority trial",
+     "year": "",
+     "source": "Unpublished (final Communication with Trial Author 1 August 2018)",
+     "type": "UNPUBLISHED",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Barker 2004",
+   "title": "Randomised clinical trial of elective re-siting of intravenous cannulae",
+   "authors": "Barker P, Anderson AD, Macfie J",
+   "year": "2004",
+   "venue": "Annals of the Royal College of Surgeons of England",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182337"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomised clinical trial of elective re-siting of intravenous cannulae",
+     "year": "2004",
+     "source": "Annals of the Royal College of Surgeons of England",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lin 2021",
+   "title": "Effects of a clinically indicated peripheral intravenous replacement on indwelling time and complications of peripheral intravenous catheters in pediatric patients: a randomized controlled trial",
+   "authors": "Lin SW, Chen SC, Huang FY, Lee MY, Chang CC",
+   "year": "2021",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "doi": "10.3390/ijerph18073795",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27742820"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of a clinically indicated peripheral intravenous replacement on indwelling time and complications of peripheral intravenous catheters in pediatric patients: a randomized controlled trial",
+     "year": "2021",
+     "source": "International Journal of Environmental Research and Public Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3390/ijerph18073795"
+    }
+   ]
+  },
+  {
+   "label": "Nishanth 2009",
+   "title": "Does elective re-siting of intravenous cannulae decrease peripheral thrombophlebitis? A randomized controlled study",
+   "authors": "Nishanth S, Sivaram G, Kalayarasan R, Kate V, Ananthakrishnan N",
+   "year": "2009",
+   "venue": "International Medical Journal of India",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3182339"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Does elective re-siting of intravenous cannulae decrease peripheral thrombophlebitis? A randomized controlled study",
+     "year": "2009",
+     "source": "International Medical Journal of India",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  }
+ ]
+}

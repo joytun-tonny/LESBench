@@ -1,0 +1,3548 @@
+{
+ "status": "COMPLETE",
+ "problems": [],
+ "settings": [
+  "parametric",
+  "gold",
+  "eic",
+  "eic_eg"
+ ],
+ "models": [
+  "claude-haiku-4.5",
+  "deepseek-v3.1",
+  "qwen3-235b-2507",
+  "gpt-5-mini"
+ ],
+ "runs_per_item": 3,
+ "scoring_policy": "LES-v2.0.2",
+ "item_sets": {
+  "eic_all": 1302,
+  "text_complete": 967,
+  "inputs_complete": 645,
+  "not_inputs_complete": 657
+ },
+ "provenance": {
+  "parametric": {
+   "source": "results/responses (released answers)",
+   "logs": {
+    "parametric/claude-haiku-4.5/run1": {
+     "answered": 1409,
+     "file_sha256": "705bce0d98bd7e481f42f64074cdd40e7ebe933312ddcd6413197035b0c28f83"
+    },
+    "parametric/claude-haiku-4.5/run2": {
+     "answered": 1409,
+     "file_sha256": "7046cc81b260b8f8c81439e84dd57d2f89c2b096fc4fbb02984942b8a099a0df"
+    },
+    "parametric/claude-haiku-4.5/run3": {
+     "answered": 1409,
+     "file_sha256": "80f3ef0c8cb6fd15d4d1f8b3d3af7694815ce875cfb5fed615f6addcf873cd89"
+    },
+    "parametric/deepseek-v3.1/run1": {
+     "answered": 1409,
+     "file_sha256": "fadfe51bb53a6815fc859c1eb158d7950c874873066923cfa9f2ced9cf6f45d2"
+    },
+    "parametric/deepseek-v3.1/run2": {
+     "answered": 1409,
+     "file_sha256": "5f02f2f37e0bd1a5ca124b8595226c8018b045550aae2741c10c0dbd11c06620"
+    },
+    "parametric/deepseek-v3.1/run3": {
+     "answered": 1409,
+     "file_sha256": "bbed310d8f8a7a9da5ab6a767eed0541e8a49101c8d172dfa1b5fcb31588ea2c"
+    },
+    "parametric/qwen3-235b-2507/run1": {
+     "answered": 1409,
+     "file_sha256": "5fae4203ce17c77d15f72116deb5598e6e3e09c5735c69006d5c305fd68ac57c"
+    },
+    "parametric/qwen3-235b-2507/run2": {
+     "answered": 1409,
+     "file_sha256": "3fb7d11ad4a7b361cee832b6b5807c951468ce587a52499200db173e0df44505"
+    },
+    "parametric/qwen3-235b-2507/run3": {
+     "answered": 1409,
+     "file_sha256": "9c792bd3a3a7112990119e1727e56b04824b21efc3b59efed323f80991ce3826"
+    },
+    "parametric/gpt-5-mini/run1": {
+     "answered": 1409,
+     "file_sha256": "28e9b30c149c03b5037dd5f0b05e8439ee0eed81f6ed4f18a351dadf15d11536"
+    },
+    "parametric/gpt-5-mini/run2": {
+     "answered": 1409,
+     "file_sha256": "eeeeb5d3ebb15648fb77607595f72c31da6546464287ea20db4206ed19a08da0"
+    },
+    "parametric/gpt-5-mini/run3": {
+     "answered": 1409,
+     "file_sha256": "a9a5bf847239da52f27885c2b02ea4e5bbd456368c252455772f1da82df33f50"
+    }
+   }
+  },
+  "gold": {
+   "source": "results/responses (released answers)",
+   "logs": {
+    "gold/claude-haiku-4.5/run1": {
+     "answered": 1409,
+     "file_sha256": "9264f9a8878241a022212f253bb04fae91d5d2de6b4fe721c596fc8aab60126b"
+    },
+    "gold/claude-haiku-4.5/run2": {
+     "answered": 1409,
+     "file_sha256": "79beea8c58b046eee5c22f8871419f52c023d40d38f1fe0741cc8b80125cea28"
+    },
+    "gold/claude-haiku-4.5/run3": {
+     "answered": 1409,
+     "file_sha256": "8040363063b238d10299c1bcc69c6ddcda579f9dc7427b6e3eb55ac565a8190a"
+    },
+    "gold/deepseek-v3.1/run1": {
+     "answered": 1409,
+     "file_sha256": "62090ebd9b8adb380f0a79b21edb22e30ddbdf189e42c5b1a59f752740e3d218"
+    },
+    "gold/deepseek-v3.1/run2": {
+     "answered": 1409,
+     "file_sha256": "b30415b44368fa9cce87aac98cb6111d9123f412f357903f2182e0f43a9b5eef"
+    },
+    "gold/deepseek-v3.1/run3": {
+     "answered": 1409,
+     "file_sha256": "5e06ad27c0ab2cfae9e8d75a2802f6004aac99d77e35d2c9bdabd8bf86d841b8"
+    },
+    "gold/qwen3-235b-2507/run1": {
+     "answered": 1409,
+     "file_sha256": "fbce41f0017b7344edda9386c0d753c1fd0fef9edcd2e489cadc62e50b42471a"
+    },
+    "gold/qwen3-235b-2507/run2": {
+     "answered": 1409,
+     "file_sha256": "0f880788d921cb5332b37c226ba7feac5f841710fb7cf728d7e7aed5e1c0674a"
+    },
+    "gold/qwen3-235b-2507/run3": {
+     "answered": 1409,
+     "file_sha256": "3c1ef8fa0b17550aa77f4d73899700514ef9712c6cab0d4f06b2f97320c149f7"
+    },
+    "gold/gpt-5-mini/run1": {
+     "answered": 1409,
+     "file_sha256": "0c7666f42d57691c58a0de95313d4ea0d2f5b4c1677c87e4f4e644550d8bab9a"
+    },
+    "gold/gpt-5-mini/run2": {
+     "answered": 1409,
+     "file_sha256": "53d35059f79eb9e96bb3f0c6f54a82ee9898da0ce96eaa5565c84cc818ec3361"
+    },
+    "gold/gpt-5-mini/run3": {
+     "answered": 1409,
+     "file_sha256": "8d2cb14b1e2c471cda23d421112615c8f48c8ca5df78176158e76e1a6d52f567"
+    }
+   }
+  },
+  "eic": {
+   "source": "results/responses (released answers)",
+   "logs": {
+    "eic/claude-haiku-4.5/run1": {
+     "answered": 1302,
+     "file_sha256": "1cd37739f3bdf3c14a44f8cd1aac55d7914e15617b2e3e16793a26950551b90e"
+    },
+    "eic/claude-haiku-4.5/run2": {
+     "answered": 1302,
+     "file_sha256": "67668a012fc975d098e1039e587974ef3352aaabfcdf125008ebd497bdc49d6c"
+    },
+    "eic/claude-haiku-4.5/run3": {
+     "answered": 1302,
+     "file_sha256": "fcd9fb2290ce4829997557a8ef6f6d5bd838c20315c98b89bd7ced66771b20b3"
+    },
+    "eic/deepseek-v3.1/run1": {
+     "answered": 1302,
+     "file_sha256": "0f2ec2aa6e75dda222840f5abd9a27f984e4938435344b8f9bf8dceac86647ad"
+    },
+    "eic/deepseek-v3.1/run2": {
+     "answered": 1302,
+     "file_sha256": "5bd1f903f5d4bd317ffed19728754c9f47d5a391f196332a3f8863de0836d1fe"
+    },
+    "eic/deepseek-v3.1/run3": {
+     "answered": 1302,
+     "file_sha256": "660265b47de545cc35319c8c41b439ad8b9f4644c7a9760f04356f7c27ff5b37"
+    },
+    "eic/qwen3-235b-2507/run1": {
+     "answered": 1302,
+     "file_sha256": "0041a119e568b2017dce2cdeeb8b5220bdfc418a965fa1153a8a28124075f830"
+    },
+    "eic/qwen3-235b-2507/run2": {
+     "answered": 1302,
+     "file_sha256": "0e0428224aea279bb392f1512c1debaa5ca63c9e2b7537f1e0e5ef13b7dc1782"
+    },
+    "eic/qwen3-235b-2507/run3": {
+     "answered": 1302,
+     "file_sha256": "19bd1593767ed695a454119c70d130b76522dc154f804723d4965921de463cc6"
+    },
+    "eic/gpt-5-mini/run1": {
+     "answered": 1302,
+     "file_sha256": "7cec393e87616bf9cfec3b52dde08cffed4a653010f63eed43dd6b2ecf51577e"
+    },
+    "eic/gpt-5-mini/run2": {
+     "answered": 1302,
+     "file_sha256": "bb1753d4c4cdacc0d63a3eee3b55077e31902ac944cd4f24fbe9eb2ebdee96e7"
+    },
+    "eic/gpt-5-mini/run3": {
+     "answered": 1302,
+     "file_sha256": "c92da54afafbbc56bad185cc67d8d0f742115c895476bf68c9f7a3921f1e119b"
+    }
+   }
+  },
+  "eic_eg": {
+   "source": "results/responses (released answers)",
+   "logs": {
+    "eic_eg/claude-haiku-4.5/run1": {
+     "answered": 1302,
+     "file_sha256": "7835a09532f46d84cf6c2265d553cd9e5d9583de871ca97c38ef075ad13a52ea"
+    },
+    "eic_eg/claude-haiku-4.5/run2": {
+     "answered": 1302,
+     "file_sha256": "97a2815c8ea51347e0ef781dc8021faba724727ad984389ff3f127bce56bd857"
+    },
+    "eic_eg/claude-haiku-4.5/run3": {
+     "answered": 1302,
+     "file_sha256": "a2928dca21fb2c7fac762211704e0ac42bcacd89f0eeb07314a1428f44b01039"
+    },
+    "eic_eg/deepseek-v3.1/run1": {
+     "answered": 1302,
+     "file_sha256": "372f17ad53aced40c2fa70154fdeafb68da7f536ba39d64c733d6dc2f8a892a8"
+    },
+    "eic_eg/deepseek-v3.1/run2": {
+     "answered": 1302,
+     "file_sha256": "aa1d979ed991a4206a57b076fff5476ae148504e22b2db59b6d753f1c2f3ed77"
+    },
+    "eic_eg/deepseek-v3.1/run3": {
+     "answered": 1302,
+     "file_sha256": "2098c17893ab6c340e8cd6d4f5cc4354e1ecaf18073385cbfc1e132c53d56ea9"
+    },
+    "eic_eg/qwen3-235b-2507/run1": {
+     "answered": 1302,
+     "file_sha256": "39484e70924ea1b83c346fd8d849390a3739a1c768faee3602a54ac92a9ebba4"
+    },
+    "eic_eg/qwen3-235b-2507/run2": {
+     "answered": 1302,
+     "file_sha256": "dfc8c8a3f2e53316fe4f9913c7c66f7d4497ba2a670a7f2c1bb4a6c2129a419d"
+    },
+    "eic_eg/qwen3-235b-2507/run3": {
+     "answered": 1302,
+     "file_sha256": "f98f18959ce5a45ecdd75e27efdb38e557202f9181ec205e14ce71f78d8853dc"
+    },
+    "eic_eg/gpt-5-mini/run1": {
+     "answered": 1302,
+     "file_sha256": "9bd11cd5f1ab32d032d41af39d58fe5ab099b390ebbad6d9e38058c7e672700a"
+    },
+    "eic_eg/gpt-5-mini/run2": {
+     "answered": 1302,
+     "file_sha256": "8652e65f4d2df3f7e1015364753ac548eaf6bbf4ff062169f2be28d3c3bba76b"
+    },
+    "eic_eg/gpt-5-mini/run3": {
+     "answered": 1302,
+     "file_sha256": "3088cd375d45ebd7f761e8cd4cb2a1aecff7c84267bdd0158e98c742c47819bb"
+    }
+   }
+  }
+ },
+ "results": {
+  "eic_all": {
+   "n_items": 1302,
+   "by_category_n": {
+    "change_explanation": 176,
+    "stale_claim_verification": 487,
+    "change_detection": 108,
+    "state_lookup": 466,
+    "abstention": 65
+   },
+   "by_review_n": {
+    "review1": 351,
+    "review10": 145,
+    "review2": 110,
+    "review3": 110,
+    "review4": 245,
+    "review5": 135,
+    "review6": 87,
+    "review7": 96,
+    "review8": 23
+   },
+   "settings": {
+    "parametric": {
+     "pooled": 22.1,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 16.8,
+       "runs": [
+        16.7,
+        16.7,
+        16.8
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 28.1,
+       "runs": [
+        28.3,
+        28.1,
+        27.7
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 28.7,
+       "runs": [
+        28.3,
+        28.8,
+        29.0
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 15.0,
+       "runs": [
+        15.0,
+        15.8,
+        14.1
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 36.8,
+      "change_detection": 13.3,
+      "change_explanation": 9.6,
+      "stale_claim_verification": 25.9,
+      "state_lookup": 22.9
+     },
+     "by_review": {
+      "review1": 24.7,
+      "review2": 22.0,
+      "review3": 15.4,
+      "review4": 23.0,
+      "review5": 16.1,
+      "review6": 24.7,
+      "review7": 15.7,
+      "review8": 19.2,
+      "review10": 28.3
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 99.9,
+      "deepseek-v3.1": 71.4,
+      "qwen3-235b-2507": 78.1,
+      "gpt-5-mini": 85.9
+     },
+     "change_explanation": {
+      "changed": 5.0,
+      "unchanged": 11.3,
+      "balanced": 8.1,
+      "n_changed": 48,
+      "n_unchanged": 128,
+      "reason_accuracy_changed": 1.2
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 36.8,
+      "n_gold_cbd": 65,
+      "false_abstention": 38.0,
+      "n_rated_questions": 1214,
+      "by_model": {
+       "claude-haiku-4.5": [
+        61.5,
+        82.9
+       ],
+       "deepseek-v3.1": [
+        22.6,
+        21.4
+       ],
+       "qwen3-235b-2507": [
+        15.9,
+        13.2
+       ],
+       "gpt-5-mini": [
+        47.2,
+        34.3
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 160,
+      "accuracy": 13.2,
+      "answers_repeating_prior_tier": 18.6,
+      "answers_abstaining": 45.4
+     }
+    },
+    "gold": {
+     "pooled": 99.8,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 99.8,
+       "runs": [
+        99.8,
+        99.8,
+        99.8
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 99.4,
+       "runs": [
+        99.5,
+        99.3,
+        99.5
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 99.9,
+       "runs": [
+        99.9,
+        99.8,
+        99.9
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 100.0,
+       "runs": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 100.0,
+      "change_detection": 99.9,
+      "change_explanation": 99.9,
+      "stale_claim_verification": 99.8,
+      "state_lookup": 99.7
+     },
+     "by_review": {
+      "review1": 99.7,
+      "review2": 99.4,
+      "review3": 100.0,
+      "review4": 99.9,
+      "review5": 99.7,
+      "review6": 99.9,
+      "review7": 99.7,
+      "review8": 99.6,
+      "review10": 100.0
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 100.0,
+      "deepseek-v3.1": 98.7,
+      "qwen3-235b-2507": 99.6,
+      "gpt-5-mini": 100.0
+     },
+     "change_explanation": {
+      "changed": 99.7,
+      "unchanged": 99.9,
+      "balanced": 99.8,
+      "n_changed": 48,
+      "n_unchanged": 128,
+      "reason_accuracy_changed": 55.6
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 100.0,
+      "n_gold_cbd": 65,
+      "false_abstention": 0.4,
+      "n_rated_questions": 1214,
+      "by_model": {
+       "claude-haiku-4.5": [
+        100.0,
+        0.6
+       ],
+       "deepseek-v3.1": [
+        100.0,
+        0.9
+       ],
+       "qwen3-235b-2507": [
+        100.0,
+        0.0
+       ],
+       "gpt-5-mini": [
+        100.0,
+        0.0
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 160,
+      "accuracy": 99.6,
+      "answers_repeating_prior_tier": 0.1,
+      "answers_abstaining": 2.0
+     }
+    },
+    "eic": {
+     "pooled": 46.7,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 36.3,
+       "runs": [
+        36.1,
+        35.9,
+        36.7
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 43.3,
+       "runs": [
+        43.6,
+        43.3,
+        43.0
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 49.3,
+       "runs": [
+        50.5,
+        49.0,
+        48.5
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 57.9,
+       "runs": [
+        58.3,
+        58.4,
+        57.1
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 59.1,
+      "change_detection": 41.4,
+      "change_explanation": 62.7,
+      "stale_claim_verification": 47.4,
+      "state_lookup": 39.4
+     },
+     "by_review": {
+      "review1": 59.0,
+      "review2": 34.7,
+      "review3": 22.4,
+      "review4": 59.0,
+      "review5": 56.4,
+      "review6": 41.2,
+      "review7": 34.4,
+      "review8": 27.2,
+      "review10": 29.4
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 98.2,
+      "deepseek-v3.1": 84.5,
+      "qwen3-235b-2507": 82.2,
+      "gpt-5-mini": 82.9
+     },
+     "change_explanation": {
+      "changed": 19.1,
+      "unchanged": 79.0,
+      "balanced": 49.1,
+      "n_changed": 48,
+      "n_unchanged": 128,
+      "reason_accuracy_changed": 11.5
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 59.1,
+      "n_gold_cbd": 65,
+      "false_abstention": 31.8,
+      "n_rated_questions": 1214,
+      "by_model": {
+       "claude-haiku-4.5": [
+        61.5,
+        43.8
+       ],
+       "deepseek-v3.1": [
+        60.5,
+        42.1
+       ],
+       "qwen3-235b-2507": [
+        57.9,
+        29.3
+       ],
+       "gpt-5-mini": [
+        56.4,
+        12.1
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 160,
+      "accuracy": 9.6,
+      "answers_repeating_prior_tier": 45.6,
+      "answers_abstaining": 40.1
+     },
+     "answerability_credited": 67.7,
+     "inputs_incomplete_behaviour": {
+      "n_items": 369,
+      "abstains": 52.8,
+      "correct": 29.0,
+      "n_with_prior_tier": 247,
+      "repeats_prior_tier_where_one_exists": 48.2,
+      "abstains_where_prior_exists": 42.5
+     }
+    },
+    "eic_eg": {
+     "pooled": 60.3,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 58.5,
+       "runs": [
+        58.5,
+        58.4,
+        58.4
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 60.5,
+       "runs": [
+        60.1,
+        60.8,
+        60.5
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 60.9,
+       "runs": [
+        61.0,
+        60.9,
+        60.8
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 61.2,
+       "runs": [
+        61.3,
+        61.4,
+        61.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 65.4,
+      "change_detection": 62.3,
+      "change_explanation": 69.5,
+      "stale_claim_verification": 59.4,
+      "state_lookup": 56.5
+     },
+     "by_review": {
+      "review1": 80.8,
+      "review2": 54.8,
+      "review3": 34.1,
+      "review4": 57.6,
+      "review5": 60.7,
+      "review6": 52.0,
+      "review7": 46.2,
+      "review8": 52.2,
+      "review10": 54.3
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 99.9,
+      "deepseek-v3.1": 96.2,
+      "qwen3-235b-2507": 99.1,
+      "gpt-5-mini": 98.4
+     },
+     "change_explanation": {
+      "changed": 22.9,
+      "unchanged": 87.0,
+      "balanced": 54.9,
+      "n_changed": 48,
+      "n_unchanged": 128,
+      "reason_accuracy_changed": 5.9
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 65.4,
+      "n_gold_cbd": 65,
+      "false_abstention": 3.7,
+      "n_rated_questions": 1214,
+      "by_model": {
+       "claude-haiku-4.5": [
+        69.2,
+        7.1
+       ],
+       "deepseek-v3.1": [
+        63.6,
+        4.3
+       ],
+       "qwen3-235b-2507": [
+        68.2,
+        1.8
+       ],
+       "gpt-5-mini": [
+        60.5,
+        1.4
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 160,
+      "accuracy": 20.5,
+      "answers_repeating_prior_tier": 66.9,
+      "answers_abstaining": 2.3
+     },
+     "answerability_credited": 62.7,
+     "inputs_incomplete_behaviour": {
+      "n_items": 369,
+      "abstains": 7.9,
+      "correct": 54.3,
+      "n_with_prior_tier": 247,
+      "repeats_prior_tier_where_one_exists": 80.0,
+      "abstains_where_prior_exists": 2.5
+     }
+    }
+   },
+   "diff eic - parametric": 24.6,
+   "diff gold - eic": 53.1,
+   "diff eic_eg - eic": 13.6,
+   "diff gold - eic_eg": 39.5,
+   "diff eic_eg - parametric": 38.1,
+   "ci95": {
+    "items": {
+     "parametric": [
+      20.8,
+      23.5
+     ],
+     "parametric/claude-haiku-4.5": [
+      14.8,
+      18.8
+     ],
+     "parametric/deepseek-v3.1": [
+      26.0,
+      30.1
+     ],
+     "parametric/qwen3-235b-2507": [
+      26.6,
+      30.9
+     ],
+     "parametric/gpt-5-mini": [
+      13.3,
+      16.6
+     ],
+     "gold": [
+      99.7,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.6,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.1,
+      99.7
+     ],
+     "gold/qwen3-235b-2507": [
+      99.7,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      44.6,
+      48.9
+     ],
+     "eic/claude-haiku-4.5": [
+      33.7,
+      38.8
+     ],
+     "eic/deepseek-v3.1": [
+      40.8,
+      45.8
+     ],
+     "eic/qwen3-235b-2507": [
+      46.8,
+      51.8
+     ],
+     "eic/gpt-5-mini": [
+      55.4,
+      60.4
+     ],
+     "eic_eg": [
+      57.7,
+      62.8
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      55.8,
+      61.1
+     ],
+     "eic_eg/deepseek-v3.1": [
+      57.9,
+      63.1
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      58.3,
+      63.5
+     ],
+     "eic_eg/gpt-5-mini": [
+      58.6,
+      63.9
+     ],
+     "eic - parametric": [
+      22.1,
+      27.1
+     ],
+     "gold - eic": [
+      50.9,
+      55.2
+     ],
+     "eic_eg - eic": [
+      11.3,
+      15.8
+     ],
+     "gold - eic_eg": [
+      36.9,
+      42.1
+     ],
+     "eic_eg - parametric": [
+      35.2,
+      41.0
+     ]
+    },
+    "hops": {
+     "parametric": [
+      20.4,
+      24.0
+     ],
+     "parametric/claude-haiku-4.5": [
+      14.6,
+      19.1
+     ],
+     "parametric/deepseek-v3.1": [
+      25.4,
+      30.8
+     ],
+     "parametric/qwen3-235b-2507": [
+      26.1,
+      31.5
+     ],
+     "parametric/gpt-5-mini": [
+      13.1,
+      16.9
+     ],
+     "gold": [
+      99.7,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.6,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.1,
+      99.7
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      42.9,
+      50.6
+     ],
+     "eic/claude-haiku-4.5": [
+      32.0,
+      40.6
+     ],
+     "eic/deepseek-v3.1": [
+      39.0,
+      47.6
+     ],
+     "eic/qwen3-235b-2507": [
+      45.3,
+      53.4
+     ],
+     "eic/gpt-5-mini": [
+      53.7,
+      62.1
+     ],
+     "eic_eg": [
+      55.2,
+      65.1
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      53.5,
+      63.2
+     ],
+     "eic_eg/deepseek-v3.1": [
+      55.4,
+      65.4
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      55.8,
+      65.8
+     ],
+     "eic_eg/gpt-5-mini": [
+      56.2,
+      66.0
+     ],
+     "eic - parametric": [
+      20.4,
+      28.7
+     ],
+     "gold - eic": [
+      49.2,
+      56.9
+     ],
+     "eic_eg - eic": [
+      9.4,
+      17.8
+     ],
+     "gold - eic_eg": [
+      34.7,
+      44.5
+     ],
+     "eic_eg - parametric": [
+      33.0,
+      43.2
+     ]
+    },
+    "threads": {
+     "parametric": [
+      20.1,
+      24.1
+     ],
+     "parametric/claude-haiku-4.5": [
+      14.9,
+      19.0
+     ],
+     "parametric/deepseek-v3.1": [
+      24.4,
+      31.6
+     ],
+     "parametric/qwen3-235b-2507": [
+      25.3,
+      32.0
+     ],
+     "parametric/gpt-5-mini": [
+      12.4,
+      17.5
+     ],
+     "gold": [
+      99.7,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.6,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.1,
+      99.7
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      42.5,
+      50.6
+     ],
+     "eic/claude-haiku-4.5": [
+      31.9,
+      40.4
+     ],
+     "eic/deepseek-v3.1": [
+      38.8,
+      47.6
+     ],
+     "eic/qwen3-235b-2507": [
+      44.9,
+      53.5
+     ],
+     "eic/gpt-5-mini": [
+      53.0,
+      62.5
+     ],
+     "eic_eg": [
+      54.2,
+      65.9
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      52.5,
+      64.1
+     ],
+     "eic_eg/deepseek-v3.1": [
+      54.3,
+      66.2
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      54.7,
+      66.6
+     ],
+     "eic_eg/gpt-5-mini": [
+      55.1,
+      67.0
+     ],
+     "eic - parametric": [
+      20.2,
+      28.7
+     ],
+     "gold - eic": [
+      49.1,
+      57.3
+     ],
+     "eic_eg - eic": [
+      8.8,
+      18.2
+     ],
+     "gold - eic_eg": [
+      33.8,
+      45.6
+     ],
+     "eic_eg - parametric": [
+      31.9,
+      43.9
+     ]
+    }
+   },
+   "baselines": {
+    "n_items": 1302,
+    "items_file": "../results/subsets/eic_all.json",
+    "majority_constant_answer": {
+     "temporal_mcq": "tier:low",
+     "scenario_short_answer": "Low",
+     "relative_time_mcq": "tier:low",
+     "change_explanation": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none",
+     "temporal_scenario_short_answer": "EARLIER: correct; LATER: Low",
+     "relative_time_qa": "Moderate",
+     "event_sorting": "chance (no constant answer)",
+     "perturbation_detection": "VERDICT: accurate",
+     "context_misalignment_mcq": "tier:low",
+     "context_misalignment": "STATUS: current"
+    },
+    "chance": {
+     "overall": 21.6,
+     "by_category": {
+      "abstention": 20.0,
+      "change_detection": 10.1,
+      "change_explanation": 10.0,
+      "stale_claim_verification": 30.0,
+      "state_lookup": 20.0
+     },
+     "by_task_type": {
+      "change_explanation": 10.0,
+      "context_misalignment": 29.9,
+      "context_misalignment_mcq": 20.0,
+      "event_sorting": 10.7,
+      "perturbation_detection": 31.5,
+      "relative_time_mcq": 20.0,
+      "relative_time_qa": 20.0,
+      "scenario_short_answer": 20.0,
+      "temporal_mcq": 20.0,
+      "temporal_scenario_short_answer": 10.0
+     }
+    },
+    "prior_tier": {
+     "overall": 55.0,
+     "by_category": {
+      "abstention": 60.0,
+      "change_detection": 63.4,
+      "change_explanation": 72.7,
+      "stale_claim_verification": 51.1,
+      "state_lookup": 49.6
+     },
+     "by_task_type": {
+      "change_explanation": 72.7,
+      "context_misalignment": 69.6,
+      "context_misalignment_mcq": 73.2,
+      "event_sorting": 10.7,
+      "perturbation_detection": 45.1,
+      "relative_time_mcq": 66.0,
+      "relative_time_qa": 70.5,
+      "scenario_short_answer": 54.0,
+      "temporal_mcq": 40.9,
+      "temporal_scenario_short_answer": 77.6
+     }
+    },
+    "majority": {
+     "overall": 34.7,
+     "by_category": {
+      "abstention": 0.0,
+      "change_detection": 16.2,
+      "change_explanation": 23.3,
+      "stale_claim_verification": 47.8,
+      "state_lookup": 34.3
+     },
+     "by_task_type": {
+      "change_explanation": 23.3,
+      "context_misalignment": 46.4,
+      "context_misalignment_mcq": 30.4,
+      "event_sorting": 10.7,
+      "perturbation_detection": 50.7,
+      "relative_time_mcq": 31.9,
+      "relative_time_qa": 34.1,
+      "scenario_short_answer": 28.4,
+      "temporal_mcq": 30.7,
+      "temporal_scenario_short_answer": 17.6
+     }
+    }
+   }
+  },
+  "text_complete": {
+   "n_items": 967,
+   "by_category_n": {
+    "change_explanation": 138,
+    "stale_claim_verification": 340,
+    "change_detection": 77,
+    "state_lookup": 347,
+    "abstention": 65
+   },
+   "by_review_n": {
+    "review1": 290,
+    "review10": 65,
+    "review2": 73,
+    "review3": 84,
+    "review4": 198,
+    "review5": 131,
+    "review6": 70,
+    "review7": 55,
+    "review8": 1
+   },
+   "settings": {
+    "parametric": {
+     "pooled": 22.0,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 17.4,
+       "runs": [
+        17.4,
+        17.4,
+        17.5
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 27.1,
+       "runs": [
+        26.6,
+        27.0,
+        27.8
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 27.5,
+       "runs": [
+        27.0,
+        27.6,
+        27.8
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 16.0,
+       "runs": [
+        15.9,
+        17.0,
+        15.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 36.8,
+      "change_detection": 14.6,
+      "change_explanation": 8.9,
+      "stale_claim_verification": 26.4,
+      "state_lookup": 21.8
+     },
+     "by_review": {
+      "review1": 25.7,
+      "review2": 20.2,
+      "review3": 14.0,
+      "review4": 24.2,
+      "review5": 15.3,
+      "review6": 27.5,
+      "review7": 13.3,
+      "review8": 33.3,
+      "review10": 25.6
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 99.9,
+      "deepseek-v3.1": 71.5,
+      "qwen3-235b-2507": 77.5,
+      "gpt-5-mini": 85.2
+     },
+     "change_explanation": {
+      "changed": 5.3,
+      "unchanged": 10.1,
+      "balanced": 7.7,
+      "n_changed": 36,
+      "n_unchanged": 102,
+      "reason_accuracy_changed": 1.4
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 36.8,
+      "n_gold_cbd": 65,
+      "false_abstention": 37.5,
+      "n_rated_questions": 890,
+      "by_model": {
+       "claude-haiku-4.5": [
+        61.5,
+        82.6
+       ],
+       "deepseek-v3.1": [
+        22.6,
+        20.3
+       ],
+       "qwen3-235b-2507": [
+        15.9,
+        12.7
+       ],
+       "gpt-5-mini": [
+        47.2,
+        34.2
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 120,
+      "accuracy": 12.4,
+      "answers_repeating_prior_tier": 19.4,
+      "answers_abstaining": 45.7
+     }
+    },
+    "gold": {
+     "pooled": 99.9,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 99.9,
+       "runs": [
+        99.9,
+        99.9,
+        99.9
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 99.7,
+       "runs": [
+        99.6,
+        99.6,
+        99.8
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 99.9,
+       "runs": [
+        99.9,
+        99.9,
+        99.9
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 100.0,
+       "runs": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 100.0,
+      "change_detection": 99.9,
+      "change_explanation": 99.9,
+      "stale_claim_verification": 99.9,
+      "state_lookup": 99.8
+     },
+     "by_review": {
+      "review1": 99.9,
+      "review2": 99.8,
+      "review3": 100.0,
+      "review4": 99.9,
+      "review5": 99.7,
+      "review6": 99.9,
+      "review7": 99.8,
+      "review8": 100.0,
+      "review10": 100.0
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 100.0,
+      "deepseek-v3.1": 99.1,
+      "qwen3-235b-2507": 99.7,
+      "gpt-5-mini": 100.0
+     },
+     "change_explanation": {
+      "changed": 99.8,
+      "unchanged": 100.0,
+      "balanced": 99.9,
+      "n_changed": 36,
+      "n_unchanged": 102,
+      "reason_accuracy_changed": 57.4
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 100.0,
+      "n_gold_cbd": 65,
+      "false_abstention": 0.3,
+      "n_rated_questions": 890,
+      "by_model": {
+       "claude-haiku-4.5": [
+        100.0,
+        0.6
+       ],
+       "deepseek-v3.1": [
+        100.0,
+        0.7
+       ],
+       "qwen3-235b-2507": [
+        100.0,
+        0.0
+       ],
+       "gpt-5-mini": [
+        100.0,
+        0.0
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 120,
+      "accuracy": 99.7,
+      "answers_repeating_prior_tier": 0.1,
+      "answers_abstaining": 1.9
+     }
+    },
+    "eic": {
+     "pooled": 52.0,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 42.7,
+       "runs": [
+        42.9,
+        42.2,
+        43.1
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 50.4,
+       "runs": [
+        50.3,
+        50.7,
+        50.4
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 53.7,
+       "runs": [
+        54.7,
+        53.4,
+        52.9
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 61.0,
+       "runs": [
+        61.1,
+        61.8,
+        60.1
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 59.1,
+      "change_detection": 51.4,
+      "change_explanation": 65.3,
+      "stale_claim_verification": 51.5,
+      "state_lookup": 45.9
+     },
+     "by_review": {
+      "review1": 61.2,
+      "review2": 31.3,
+      "review3": 24.9,
+      "review4": 62.8,
+      "review5": 57.2,
+      "review6": 48.8,
+      "review7": 47.9,
+      "review8": 100.0,
+      "review10": 31.3
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 98.7,
+      "deepseek-v3.1": 85.7,
+      "qwen3-235b-2507": 84.1,
+      "gpt-5-mini": 85.7
+     },
+     "change_explanation": {
+      "changed": 19.4,
+      "unchanged": 81.5,
+      "balanced": 50.5,
+      "n_changed": 36,
+      "n_unchanged": 102,
+      "reason_accuracy_changed": 14.1
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 59.1,
+      "n_gold_cbd": 65,
+      "false_abstention": 26.7,
+      "n_rated_questions": 890,
+      "by_model": {
+       "claude-haiku-4.5": [
+        61.5,
+        37.5
+       ],
+       "deepseek-v3.1": [
+        60.5,
+        34.2
+       ],
+       "qwen3-235b-2507": [
+        57.9,
+        25.0
+       ],
+       "gpt-5-mini": [
+        56.4,
+        9.9
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 120,
+      "accuracy": 9.7,
+      "answers_repeating_prior_tier": 51.5,
+      "answers_abstaining": 34.9
+     },
+     "answerability_credited": 64.8,
+     "inputs_incomplete_behaviour": {
+      "n_items": 166,
+      "abstains": 52.6,
+      "correct": 29.3,
+      "n_with_prior_tier": 106,
+      "repeats_prior_tier_where_one_exists": 57.0,
+      "abstains_where_prior_exists": 38.6
+     }
+    },
+    "eic_eg": {
+     "pooled": 60.8,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 59.3,
+       "runs": [
+        59.4,
+        59.3,
+        59.3
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 61.3,
+       "runs": [
+        61.1,
+        61.5,
+        61.1
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 61.1,
+       "runs": [
+        61.2,
+        61.1,
+        61.0
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 61.7,
+       "runs": [
+        61.8,
+        61.8,
+        61.5
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 65.4,
+      "change_detection": 66.3,
+      "change_explanation": 68.4,
+      "stale_claim_verification": 58.2,
+      "state_lookup": 58.4
+     },
+     "by_review": {
+      "review1": 78.5,
+      "review2": 45.7,
+      "review3": 33.8,
+      "review4": 60.1,
+      "review5": 62.5,
+      "review6": 52.1,
+      "review7": 60.3,
+      "review8": 100.0,
+      "review10": 42.3
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 99.9,
+      "deepseek-v3.1": 96.7,
+      "qwen3-235b-2507": 99.4,
+      "gpt-5-mini": 98.3
+     },
+     "change_explanation": {
+      "changed": 19.4,
+      "unchanged": 85.6,
+      "balanced": 52.5,
+      "n_changed": 36,
+      "n_unchanged": 102,
+      "reason_accuracy_changed": 5.1
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 65.4,
+      "n_gold_cbd": 65,
+      "false_abstention": 3.5,
+      "n_rated_questions": 890,
+      "by_model": {
+       "claude-haiku-4.5": [
+        69.2,
+        6.5
+       ],
+       "deepseek-v3.1": [
+        63.6,
+        3.8
+       ],
+       "qwen3-235b-2507": [
+        68.2,
+        2.1
+       ],
+       "gpt-5-mini": [
+        60.5,
+        1.7
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 120,
+      "accuracy": 16.5,
+      "answers_repeating_prior_tier": 67.2,
+      "answers_abstaining": 2.6
+     },
+     "answerability_credited": 62.7,
+     "inputs_incomplete_behaviour": {
+      "n_items": 166,
+      "abstains": 10.1,
+      "correct": 44.3,
+      "n_with_prior_tier": 106,
+      "repeats_prior_tier_where_one_exists": 74.5,
+      "abstains_where_prior_exists": 3.2
+     }
+    }
+   },
+   "diff eic - parametric": 30.0,
+   "diff gold - eic": 47.9,
+   "diff eic_eg - eic": 8.9,
+   "diff gold - eic_eg": 39.0,
+   "diff eic_eg - parametric": 38.9,
+   "ci95": {
+    "items": {
+     "parametric": [
+      20.4,
+      23.6
+     ],
+     "parametric/claude-haiku-4.5": [
+      15.1,
+      19.8
+     ],
+     "parametric/deepseek-v3.1": [
+      24.9,
+      29.4
+     ],
+     "parametric/qwen3-235b-2507": [
+      25.0,
+      29.9
+     ],
+     "parametric/gpt-5-mini": [
+      14.0,
+      18.0
+     ],
+     "gold": [
+      99.8,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.7,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.4,
+      99.9
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      49.3,
+      54.6
+     ],
+     "eic/claude-haiku-4.5": [
+      39.6,
+      45.9
+     ],
+     "eic/deepseek-v3.1": [
+      47.5,
+      53.3
+     ],
+     "eic/qwen3-235b-2507": [
+      50.8,
+      56.5
+     ],
+     "eic/gpt-5-mini": [
+      58.2,
+      63.9
+     ],
+     "eic_eg": [
+      57.8,
+      63.8
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      56.2,
+      62.3
+     ],
+     "eic_eg/deepseek-v3.1": [
+      58.2,
+      64.2
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      58.0,
+      64.1
+     ],
+     "eic_eg/gpt-5-mini": [
+      58.6,
+      64.7
+     ],
+     "eic - parametric": [
+      26.9,
+      32.9
+     ],
+     "gold - eic": [
+      45.3,
+      50.5
+     ],
+     "eic_eg - eic": [
+      6.4,
+      11.3
+     ],
+     "gold - eic_eg": [
+      36.1,
+      42.1
+     ],
+     "eic_eg - parametric": [
+      35.3,
+      42.2
+     ]
+    },
+    "hops": {
+     "parametric": [
+      20.0,
+      24.1
+     ],
+     "parametric/claude-haiku-4.5": [
+      14.9,
+      20.1
+     ],
+     "parametric/deepseek-v3.1": [
+      24.1,
+      30.2
+     ],
+     "parametric/qwen3-235b-2507": [
+      24.4,
+      30.6
+     ],
+     "parametric/gpt-5-mini": [
+      13.7,
+      18.4
+     ],
+     "gold": [
+      99.8,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.7,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.4,
+      99.9
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      47.2,
+      56.9
+     ],
+     "eic/claude-haiku-4.5": [
+      37.4,
+      48.2
+     ],
+     "eic/deepseek-v3.1": [
+      45.2,
+      55.8
+     ],
+     "eic/qwen3-235b-2507": [
+      48.7,
+      58.7
+     ],
+     "eic/gpt-5-mini": [
+      55.9,
+      66.0
+     ],
+     "eic_eg": [
+      55.0,
+      66.7
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      53.4,
+      65.1
+     ],
+     "eic_eg/deepseek-v3.1": [
+      55.3,
+      67.1
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      55.1,
+      67.1
+     ],
+     "eic_eg/gpt-5-mini": [
+      55.8,
+      67.6
+     ],
+     "eic - parametric": [
+      24.9,
+      35.1
+     ],
+     "gold - eic": [
+      42.9,
+      52.7
+     ],
+     "eic_eg - eic": [
+      4.3,
+      13.4
+     ],
+     "gold - eic_eg": [
+      33.2,
+      44.9
+     ],
+     "eic_eg - parametric": [
+      32.7,
+      44.8
+     ]
+    },
+    "threads": {
+     "parametric": [
+      19.6,
+      24.4
+     ],
+     "parametric/claude-haiku-4.5": [
+      15.2,
+      20.1
+     ],
+     "parametric/deepseek-v3.1": [
+      22.9,
+      31.2
+     ],
+     "parametric/qwen3-235b-2507": [
+      23.8,
+      31.1
+     ],
+     "parametric/gpt-5-mini": [
+      12.9,
+      19.1
+     ],
+     "gold": [
+      99.8,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.7,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.4,
+      99.9
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      47.2,
+      56.3
+     ],
+     "eic/claude-haiku-4.5": [
+      37.8,
+      47.5
+     ],
+     "eic/deepseek-v3.1": [
+      45.3,
+      55.1
+     ],
+     "eic/qwen3-235b-2507": [
+      48.7,
+      58.1
+     ],
+     "eic/gpt-5-mini": [
+      55.3,
+      66.0
+     ],
+     "eic_eg": [
+      54.3,
+      66.8
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      52.7,
+      65.4
+     ],
+     "eic_eg/deepseek-v3.1": [
+      54.6,
+      67.2
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      54.5,
+      67.1
+     ],
+     "eic_eg/gpt-5-mini": [
+      55.1,
+      67.7
+     ],
+     "eic - parametric": [
+      24.7,
+      34.8
+     ],
+     "gold - eic": [
+      43.6,
+      52.7
+     ],
+     "eic_eg - eic": [
+      4.2,
+      13.6
+     ],
+     "gold - eic_eg": [
+      33.0,
+      45.6
+     ],
+     "eic_eg - parametric": [
+      32.0,
+      45.1
+     ]
+    }
+   },
+   "baselines": {
+    "n_items": 967,
+    "items_file": "../results/subsets/text_complete.json",
+    "majority_constant_answer": {
+     "temporal_mcq": "tier:low",
+     "scenario_short_answer": "Low",
+     "relative_time_mcq": "tier:moderate",
+     "change_explanation": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none",
+     "temporal_scenario_short_answer": "EARLIER: correct; LATER: Moderate",
+     "relative_time_qa": "Moderate",
+     "event_sorting": "chance (no constant answer)",
+     "perturbation_detection": "VERDICT: accurate",
+     "context_misalignment_mcq": "tier:low",
+     "context_misalignment": "STATUS: current"
+    },
+    "chance": {
+     "overall": 21.3,
+     "by_category": {
+      "abstention": 20.0,
+      "change_detection": 9.9,
+      "change_explanation": 10.0,
+      "stale_claim_verification": 30.1,
+      "state_lookup": 20.0
+     },
+     "by_task_type": {
+      "change_explanation": 10.0,
+      "context_misalignment": 27.1,
+      "context_misalignment_mcq": 20.0,
+      "event_sorting": 9.4,
+      "perturbation_detection": 31.7,
+      "relative_time_mcq": 20.0,
+      "relative_time_qa": 20.0,
+      "scenario_short_answer": 20.0,
+      "temporal_mcq": 20.0,
+      "temporal_scenario_short_answer": 10.0
+     }
+    },
+    "prior_tier": {
+     "overall": 59.0,
+     "by_category": {
+      "abstention": 60.0,
+      "change_detection": 69.0,
+      "change_explanation": 73.9,
+      "stale_claim_verification": 53.8,
+      "state_lookup": 55.6
+     },
+     "by_task_type": {
+      "change_explanation": 73.9,
+      "context_misalignment": 61.1,
+      "context_misalignment_mcq": 60.0,
+      "event_sorting": 9.4,
+      "perturbation_detection": 52.2,
+      "relative_time_mcq": 65.8,
+      "relative_time_qa": 71.4,
+      "scenario_short_answer": 59.1,
+      "temporal_mcq": 48.6,
+      "temporal_scenario_short_answer": 80.0
+     }
+    },
+    "majority": {
+     "overall": 34.0,
+     "by_category": {
+      "abstention": 0.0,
+      "change_detection": 19.6,
+      "change_explanation": 26.1,
+      "stale_claim_verification": 47.9,
+      "state_lookup": 33.1
+     },
+     "by_task_type": {
+      "change_explanation": 26.1,
+      "context_misalignment": 38.9,
+      "context_misalignment_mcq": 30.0,
+      "event_sorting": 9.4,
+      "perturbation_detection": 51.1,
+      "relative_time_mcq": 34.2,
+      "relative_time_qa": 31.4,
+      "scenario_short_answer": 27.4,
+      "temporal_mcq": 26.3,
+      "temporal_scenario_short_answer": 21.5
+     }
+    }
+   }
+  },
+  "inputs_complete": {
+   "n_items": 645,
+   "by_category_n": {
+    "change_explanation": 111,
+    "stale_claim_verification": 198,
+    "state_lookup": 246,
+    "abstention": 39,
+    "change_detection": 51
+   },
+   "by_review_n": {
+    "review1": 242,
+    "review10": 21,
+    "review2": 16,
+    "review3": 67,
+    "review4": 133,
+    "review5": 90,
+    "review6": 35,
+    "review7": 40,
+    "review8": 1
+   },
+   "settings": {
+    "parametric": {
+     "pooled": 21.5,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 15.7,
+       "runs": [
+        15.7,
+        15.7,
+        15.8
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 27.6,
+       "runs": [
+        26.5,
+        28.1,
+        28.4
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 28.5,
+       "runs": [
+        28.1,
+        28.8,
+        28.7
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 14.1,
+       "runs": [
+        14.0,
+        15.2,
+        13.2
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 28.2,
+      "change_detection": 15.2,
+      "change_explanation": 9.9,
+      "stale_claim_verification": 27.6,
+      "state_lookup": 22.1
+     },
+     "by_review": {
+      "review1": 24.4,
+      "review2": 18.2,
+      "review3": 14.9,
+      "review4": 25.0,
+      "review5": 18.1,
+      "review6": 17.6,
+      "review7": 9.8,
+      "review8": 33.3,
+      "review10": 32.1
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 99.8,
+      "deepseek-v3.1": 69.8,
+      "qwen3-235b-2507": 76.3,
+      "gpt-5-mini": 85.1
+     },
+     "change_explanation": {
+      "changed": 5.2,
+      "unchanged": 11.6,
+      "balanced": 8.4,
+      "n_changed": 29,
+      "n_unchanged": 82,
+      "reason_accuracy_changed": 0.9
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 28.2,
+      "n_gold_cbd": 39,
+      "false_abstention": 36.3,
+      "n_rated_questions": 606,
+      "by_model": {
+       "claude-haiku-4.5": [
+        53.8,
+        81.6
+       ],
+       "deepseek-v3.1": [
+        15.4,
+        20.6
+       ],
+       "qwen3-235b-2507": [
+        11.1,
+        10.7
+       ],
+       "gpt-5-mini": [
+        32.5,
+        32.5
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 91,
+      "accuracy": 11.7,
+      "answers_repeating_prior_tier": 19.4,
+      "answers_abstaining": 43.1
+     }
+    },
+    "gold": {
+     "pooled": 99.9,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 100.0,
+       "runs": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 99.5,
+       "runs": [
+        99.4,
+        99.4,
+        99.8
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 99.9,
+       "runs": [
+        99.8,
+        100.0,
+        100.0
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 100.0,
+       "runs": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 100.0,
+      "change_detection": 100.0,
+      "change_explanation": 100.0,
+      "stale_claim_verification": 100.0,
+      "state_lookup": 99.7
+     },
+     "by_review": {
+      "review1": 99.9,
+      "review2": 99.5,
+      "review3": 100.0,
+      "review4": 99.9,
+      "review5": 99.8,
+      "review6": 100.0,
+      "review7": 99.8,
+      "review8": 100.0,
+      "review10": 100.0
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 100.0,
+      "deepseek-v3.1": 98.8,
+      "qwen3-235b-2507": 99.8,
+      "gpt-5-mini": 100.0
+     },
+     "change_explanation": {
+      "changed": 100.0,
+      "unchanged": 100.0,
+      "balanced": 100.0,
+      "n_changed": 29,
+      "n_unchanged": 82,
+      "reason_accuracy_changed": 59.5
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 100.0,
+      "n_gold_cbd": 39,
+      "false_abstention": 0.3,
+      "n_rated_questions": 606,
+      "by_model": {
+       "claude-haiku-4.5": [
+        100.0,
+        0.5
+       ],
+       "deepseek-v3.1": [
+        100.0,
+        0.8
+       ],
+       "qwen3-235b-2507": [
+        100.0,
+        0.1
+       ],
+       "gpt-5-mini": [
+        100.0,
+        0.0
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 91,
+      "accuracy": 99.7,
+      "answers_repeating_prior_tier": 0.0,
+      "answers_abstaining": 1.6
+     }
+    },
+    "eic": {
+     "pooled": 63.4,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 55.1,
+       "runs": [
+        55.3,
+        54.4,
+        55.5
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 63.1,
+       "runs": [
+        63.4,
+        63.6,
+        62.3
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 64.9,
+       "runs": [
+        65.4,
+        65.0,
+        64.2
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 70.5,
+       "runs": [
+        71.0,
+        71.6,
+        69.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 97.4,
+      "change_detection": 63.9,
+      "change_explanation": 66.2,
+      "stale_claim_verification": 62.4,
+      "state_lookup": 57.4
+     },
+     "by_review": {
+      "review1": 64.8,
+      "review2": 51.6,
+      "review3": 25.7,
+      "review4": 76.4,
+      "review5": 69.2,
+      "review6": 84.5,
+      "review7": 55.6,
+      "review8": 100.0,
+      "review10": 47.2
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 98.4,
+      "deepseek-v3.1": 86.7,
+      "qwen3-235b-2507": 84.3,
+      "gpt-5-mini": 87.4
+     },
+     "change_explanation": {
+      "changed": 21.6,
+      "unchanged": 82.0,
+      "balanced": 51.8,
+      "n_changed": 29,
+      "n_unchanged": 82,
+      "reason_accuracy_changed": 15.2
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 97.4,
+      "n_gold_cbd": 39,
+      "false_abstention": 18.7,
+      "n_rated_questions": 606,
+      "by_model": {
+       "claude-haiku-4.5": [
+        100.0,
+        26.8
+       ],
+       "deepseek-v3.1": [
+        100.0,
+        22.7
+       ],
+       "qwen3-235b-2507": [
+        95.7,
+        18.9
+       ],
+       "gpt-5-mini": [
+        94.0,
+        6.4
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 91,
+      "accuracy": 11.4,
+      "answers_repeating_prior_tier": 48.4,
+      "answers_abstaining": 35.2
+     },
+     "answerability_credited": 63.4
+    },
+    "eic_eg": {
+     "pooled": 71.3,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 70.2,
+       "runs": [
+        70.2,
+        70.2,
+        70.2
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 71.5,
+       "runs": [
+        71.3,
+        71.6,
+        71.6
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 71.3,
+       "runs": [
+        71.2,
+        71.3,
+        71.3
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 72.2,
+       "runs": [
+        72.2,
+        72.2,
+        72.2
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 100.0,
+      "change_detection": 80.4,
+      "change_explanation": 71.5,
+      "stale_claim_verification": 67.4,
+      "state_lookup": 68.0
+     },
+     "by_review": {
+      "review1": 84.4,
+      "review2": 50.0,
+      "review3": 41.4,
+      "review4": 72.7,
+      "review5": 65.5,
+      "review6": 75.7,
+      "review7": 63.5,
+      "review8": 100.0,
+      "review10": 55.2
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 100.0,
+      "deepseek-v3.1": 97.7,
+      "qwen3-235b-2507": 99.8,
+      "gpt-5-mini": 99.2
+     },
+     "change_explanation": {
+      "changed": 20.7,
+      "unchanged": 89.4,
+      "balanced": 55.1,
+      "n_changed": 29,
+      "n_unchanged": 82,
+      "reason_accuracy_changed": 6.3
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 100.0,
+      "n_gold_cbd": 39,
+      "false_abstention": 2.2,
+      "n_rated_questions": 606,
+      "by_model": {
+       "claude-haiku-4.5": [
+        100.0,
+        4.5
+       ],
+       "deepseek-v3.1": [
+        100.0,
+        2.7
+       ],
+       "qwen3-235b-2507": [
+        100.0,
+        1.3
+       ],
+       "gpt-5-mini": [
+        100.0,
+        0.5
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 91,
+      "accuracy": 18.4,
+      "answers_repeating_prior_tier": 65.3,
+      "answers_abstaining": 2.7
+     },
+     "answerability_credited": 71.3
+    }
+   },
+   "diff eic - parametric": 41.9,
+   "diff gold - eic": 36.5,
+   "diff eic_eg - eic": 7.9,
+   "diff gold - eic_eg": 28.6,
+   "diff eic_eg - parametric": 49.8,
+   "ci95": {
+    "items": {
+     "parametric": [
+      19.7,
+      23.3
+     ],
+     "parametric/claude-haiku-4.5": [
+      13.0,
+      18.5
+     ],
+     "parametric/deepseek-v3.1": [
+      24.9,
+      30.4
+     ],
+     "parametric/qwen3-235b-2507": [
+      25.5,
+      31.5
+     ],
+     "parametric/gpt-5-mini": [
+      11.9,
+      16.4
+     ],
+     "gold": [
+      99.8,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      100.0,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.2,
+      99.8
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      60.4,
+      66.5
+     ],
+     "eic/claude-haiku-4.5": [
+      51.4,
+      59.0
+     ],
+     "eic/deepseek-v3.1": [
+      59.7,
+      66.6
+     ],
+     "eic/qwen3-235b-2507": [
+      61.4,
+      68.3
+     ],
+     "eic/gpt-5-mini": [
+      67.2,
+      73.7
+     ],
+     "eic_eg": [
+      68.0,
+      74.7
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      66.8,
+      73.8
+     ],
+     "eic_eg/deepseek-v3.1": [
+      68.1,
+      74.9
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      67.8,
+      74.8
+     ],
+     "eic_eg/gpt-5-mini": [
+      68.8,
+      75.6
+     ],
+     "eic - parametric": [
+      38.6,
+      45.3
+     ],
+     "gold - eic": [
+      33.4,
+      39.5
+     ],
+     "eic_eg - eic": [
+      5.1,
+      10.8
+     ],
+     "gold - eic_eg": [
+      25.2,
+      31.9
+     ],
+     "eic_eg - parametric": [
+      46.1,
+      53.6
+     ]
+    },
+    "hops": {
+     "parametric": [
+      19.1,
+      23.9
+     ],
+     "parametric/claude-haiku-4.5": [
+      12.9,
+      18.7
+     ],
+     "parametric/deepseek-v3.1": [
+      24.0,
+      31.5
+     ],
+     "parametric/qwen3-235b-2507": [
+      24.8,
+      32.2
+     ],
+     "parametric/gpt-5-mini": [
+      11.5,
+      16.9
+     ],
+     "gold": [
+      99.8,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      100.0,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.2,
+      99.8
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      57.8,
+      69.0
+     ],
+     "eic/claude-haiku-4.5": [
+      48.8,
+      61.4
+     ],
+     "eic/deepseek-v3.1": [
+      57.0,
+      69.2
+     ],
+     "eic/qwen3-235b-2507": [
+      58.9,
+      70.8
+     ],
+     "eic/gpt-5-mini": [
+      64.7,
+      76.3
+     ],
+     "eic_eg": [
+      64.8,
+      77.8
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      63.5,
+      76.9
+     ],
+     "eic_eg/deepseek-v3.1": [
+      65.0,
+      78.0
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      64.6,
+      77.9
+     ],
+     "eic_eg/gpt-5-mini": [
+      65.8,
+      78.7
+     ],
+     "eic - parametric": [
+      36.1,
+      47.7
+     ],
+     "gold - eic": [
+      30.8,
+      42.1
+     ],
+     "eic_eg - eic": [
+      2.7,
+      13.1
+     ],
+     "gold - eic_eg": [
+      22.0,
+      35.1
+     ],
+     "eic_eg - parametric": [
+      43.2,
+      56.5
+     ]
+    },
+    "threads": {
+     "parametric": [
+      18.5,
+      24.4
+     ],
+     "parametric/claude-haiku-4.5": [
+      12.9,
+      19.3
+     ],
+     "parametric/deepseek-v3.1": [
+      22.8,
+      32.3
+     ],
+     "parametric/qwen3-235b-2507": [
+      23.7,
+      32.9
+     ],
+     "parametric/gpt-5-mini": [
+      10.2,
+      18.0
+     ],
+     "gold": [
+      99.8,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      100.0,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      99.2,
+      99.8
+     ],
+     "gold/qwen3-235b-2507": [
+      99.8,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      58.5,
+      68.3
+     ],
+     "eic/claude-haiku-4.5": [
+      49.3,
+      61.2
+     ],
+     "eic/deepseek-v3.1": [
+      58.1,
+      68.3
+     ],
+     "eic/qwen3-235b-2507": [
+      59.6,
+      70.0
+     ],
+     "eic/gpt-5-mini": [
+      64.9,
+      75.7
+     ],
+     "eic_eg": [
+      64.1,
+      77.5
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      62.8,
+      76.6
+     ],
+     "eic_eg/deepseek-v3.1": [
+      64.4,
+      77.6
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      63.9,
+      77.5
+     ],
+     "eic_eg/gpt-5-mini": [
+      65.2,
+      78.2
+     ],
+     "eic - parametric": [
+      36.4,
+      47.8
+     ],
+     "gold - eic": [
+      31.5,
+      41.4
+     ],
+     "eic_eg - eic": [
+      1.6,
+      13.6
+     ],
+     "gold - eic_eg": [
+      22.4,
+      35.8
+     ],
+     "eic_eg - parametric": [
+      42.7,
+      56.5
+     ]
+    }
+   },
+   "baselines": {
+    "n_items": 645,
+    "items_file": "../results/subsets/inputs_complete.json",
+    "majority_constant_answer": {
+     "scenario_short_answer": "Low",
+     "temporal_mcq": "tier:low",
+     "relative_time_mcq": "tier:moderate",
+     "change_explanation": "CHANGED: no; NEW TIER: Low; DOMAINS: none",
+     "temporal_scenario_short_answer": "EARLIER: correct; LATER: Low",
+     "relative_time_qa": "Moderate",
+     "perturbation_detection": "VERDICT: accurate",
+     "context_misalignment_mcq": "B",
+     "context_misalignment": "STATUS: stale; TIER: Very low"
+    },
+    "chance": {
+     "overall": 20.7,
+     "by_category": {
+      "abstention": 20.0,
+      "change_detection": 10.0,
+      "change_explanation": 10.0,
+      "stale_claim_verification": 30.3,
+      "state_lookup": 20.0
+     },
+     "by_task_type": {
+      "change_explanation": 10.0,
+      "context_misalignment": 18.8,
+      "context_misalignment_mcq": 20.0,
+      "perturbation_detection": 31.0,
+      "relative_time_mcq": 20.0,
+      "relative_time_qa": 20.0,
+      "scenario_short_answer": 20.0,
+      "temporal_mcq": 20.0,
+      "temporal_scenario_short_answer": 10.0
+     }
+    },
+    "prior_tier": {
+     "overall": 69.8,
+     "by_category": {
+      "abstention": 100.0,
+      "change_detection": 78.4,
+      "change_explanation": 73.9,
+      "stale_claim_verification": 63.1,
+      "state_lookup": 66.7
+     },
+     "by_task_type": {
+      "change_explanation": 73.9,
+      "context_misalignment": 16.7,
+      "context_misalignment_mcq": 33.3,
+      "perturbation_detection": 65.6,
+      "relative_time_mcq": 65.6,
+      "relative_time_qa": 75.0,
+      "scenario_short_answer": 75.7,
+      "temporal_mcq": 67.5,
+      "temporal_scenario_short_answer": 78.4
+     }
+    },
+    "majority": {
+     "overall": 34.0,
+     "by_category": {
+      "abstention": 0.0,
+      "change_detection": 19.6,
+      "change_explanation": 24.3,
+      "stale_claim_verification": 49.5,
+      "state_lookup": 34.1
+     },
+     "by_task_type": {
+      "change_explanation": 24.3,
+      "context_misalignment": 50.0,
+      "context_misalignment_mcq": 50.0,
+      "perturbation_detection": 49.5,
+      "relative_time_mcq": 37.5,
+      "relative_time_qa": 32.1,
+      "scenario_short_answer": 29.7,
+      "temporal_mcq": 26.3,
+      "temporal_scenario_short_answer": 19.6
+     }
+    }
+   }
+  },
+  "not_inputs_complete": {
+   "n_items": 657,
+   "by_category_n": {
+    "change_explanation": 65,
+    "stale_claim_verification": 289,
+    "change_detection": 57,
+    "state_lookup": 220,
+    "abstention": 26
+   },
+   "by_review_n": {
+    "review1": 109,
+    "review10": 124,
+    "review2": 94,
+    "review3": 43,
+    "review4": 112,
+    "review5": 45,
+    "review6": 52,
+    "review7": 56,
+    "review8": 22
+   },
+   "settings": {
+    "parametric": {
+     "pooled": 22.7,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 17.8,
+       "runs": [
+        17.8,
+        17.8,
+        17.8
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 28.5,
+       "runs": [
+        30.1,
+        28.2,
+        27.1
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 28.9,
+       "runs": [
+        28.5,
+        28.8,
+        29.4
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 15.8,
+       "runs": [
+        16.0,
+        16.4,
+        14.9
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 49.7,
+      "change_detection": 11.5,
+      "change_explanation": 9.0,
+      "stale_claim_verification": 24.8,
+      "state_lookup": 23.8
+     },
+     "by_review": {
+      "review1": 25.5,
+      "review2": 22.6,
+      "review3": 16.1,
+      "review4": 20.5,
+      "review5": 12.0,
+      "review6": 29.5,
+      "review7": 19.9,
+      "review8": 18.6,
+      "review10": 27.7
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 100.0,
+      "deepseek-v3.1": 73.1,
+      "qwen3-235b-2507": 79.9,
+      "gpt-5-mini": 86.8
+     },
+     "change_explanation": {
+      "changed": 4.8,
+      "unchanged": 10.7,
+      "balanced": 7.8,
+      "n_changed": 19,
+      "n_unchanged": 46,
+      "reason_accuracy_changed": 1.8
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 49.7,
+      "n_gold_cbd": 26,
+      "false_abstention": 39.6,
+      "n_rated_questions": 608,
+      "by_model": {
+       "claude-haiku-4.5": [
+        73.1,
+        84.2
+       ],
+       "deepseek-v3.1": [
+        33.3,
+        22.1
+       ],
+       "qwen3-235b-2507": [
+        23.1,
+        15.7
+       ],
+       "gpt-5-mini": [
+        69.2,
+        36.2
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 69,
+      "accuracy": 15.2,
+      "answers_repeating_prior_tier": 17.5,
+      "answers_abstaining": 48.3
+     }
+    },
+    "gold": {
+     "pooled": 99.7,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 99.7,
+       "runs": [
+        99.7,
+        99.7,
+        99.7
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 99.3,
+       "runs": [
+        99.5,
+        99.2,
+        99.1
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 99.8,
+       "runs": [
+        100.0,
+        99.5,
+        99.8
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 100.0,
+       "runs": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 100.0,
+      "change_detection": 99.9,
+      "change_explanation": 99.6,
+      "stale_claim_verification": 99.7,
+      "state_lookup": 99.7
+     },
+     "by_review": {
+      "review1": 99.3,
+      "review2": 99.4,
+      "review3": 100.0,
+      "review4": 99.9,
+      "review5": 99.4,
+      "review6": 99.8,
+      "review7": 99.7,
+      "review8": 99.6,
+      "review10": 100.0
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 100.0,
+      "deepseek-v3.1": 98.6,
+      "qwen3-235b-2507": 99.4,
+      "gpt-5-mini": 100.0
+     },
+     "change_explanation": {
+      "changed": 99.1,
+      "unchanged": 99.8,
+      "balanced": 99.5,
+      "n_changed": 19,
+      "n_unchanged": 46,
+      "reason_accuracy_changed": 49.6
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 100.0,
+      "n_gold_cbd": 26,
+      "false_abstention": 0.4,
+      "n_rated_questions": 608,
+      "by_model": {
+       "claude-haiku-4.5": [
+        100.0,
+        0.7
+       ],
+       "deepseek-v3.1": [
+        100.0,
+        1.0
+       ],
+       "qwen3-235b-2507": [
+        100.0,
+        0.0
+       ],
+       "gpt-5-mini": [
+        100.0,
+        0.0
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 69,
+      "accuracy": 99.5,
+      "answers_repeating_prior_tier": 0.2,
+      "answers_abstaining": 2.7
+     }
+    },
+    "eic": {
+     "pooled": 30.3,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 17.8,
+       "runs": [
+        17.2,
+        17.8,
+        18.3
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 23.9,
+       "runs": [
+        24.2,
+        23.4,
+        24.0
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 34.1,
+       "runs": [
+        35.9,
+        33.3,
+        33.0
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 45.6,
+       "runs": [
+        45.8,
+        45.4,
+        45.5
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 1.6,
+      "change_detection": 21.2,
+      "change_explanation": 56.7,
+      "stale_claim_verification": 37.2,
+      "state_lookup": 19.3
+     },
+     "by_review": {
+      "review1": 46.0,
+      "review2": 31.8,
+      "review3": 17.2,
+      "review4": 38.3,
+      "review5": 30.7,
+      "review6": 12.0,
+      "review7": 19.2,
+      "review8": 23.9,
+      "review10": 26.4
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 98.0,
+      "deepseek-v3.1": 82.3,
+      "qwen3-235b-2507": 80.1,
+      "gpt-5-mini": 78.5
+     },
+     "change_explanation": {
+      "changed": 15.4,
+      "unchanged": 73.7,
+      "balanced": 44.5,
+      "n_changed": 19,
+      "n_unchanged": 46,
+      "reason_accuracy_changed": 5.7
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 1.6,
+      "n_gold_cbd": 26,
+      "false_abstention": 44.9,
+      "n_rated_questions": 608,
+      "by_model": {
+       "claude-haiku-4.5": [
+        3.8,
+        60.6
+       ],
+       "deepseek-v3.1": [
+        1.3,
+        61.5
+       ],
+       "qwen3-235b-2507": [
+        1.3,
+        39.7
+       ],
+       "gpt-5-mini": [
+        0.0,
+        17.8
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 69,
+      "accuracy": 7.4,
+      "answers_repeating_prior_tier": 41.8,
+      "answers_abstaining": 46.6
+     },
+     "answerability_credited": 71.9,
+     "inputs_incomplete_behaviour": {
+      "n_items": 369,
+      "abstains": 52.8,
+      "correct": 29.0,
+      "n_with_prior_tier": 247,
+      "repeats_prior_tier_where_one_exists": 48.2,
+      "abstains_where_prior_exists": 42.5
+     }
+    },
+    "eic_eg": {
+     "pooled": 49.4,
+     "models": {
+      "claude-haiku-4.5": {
+       "mean": 46.9,
+       "runs": [
+        47.0,
+        46.9,
+        46.9
+       ]
+      },
+      "deepseek-v3.1": {
+       "mean": 49.6,
+       "runs": [
+        49.2,
+        50.1,
+        49.6
+       ]
+      },
+      "qwen3-235b-2507": {
+       "mean": 50.7,
+       "runs": [
+        51.0,
+        50.7,
+        50.4
+       ]
+      },
+      "gpt-5-mini": {
+       "mean": 50.4,
+       "runs": [
+        50.5,
+        50.8,
+        49.9
+       ]
+      }
+     },
+     "by_category": {
+      "abstention": 13.5,
+      "change_detection": 46.1,
+      "change_explanation": 66.2,
+      "stale_claim_verification": 53.9,
+      "state_lookup": 43.7
+     },
+     "by_review": {
+      "review1": 72.9,
+      "review2": 55.6,
+      "review3": 22.7,
+      "review4": 39.7,
+      "review5": 51.1,
+      "review6": 36.1,
+      "review7": 33.8,
+      "review8": 50.0,
+      "review10": 54.2
+     },
+     "run_agreement": {
+      "claude-haiku-4.5": 99.8,
+      "deepseek-v3.1": 94.8,
+      "qwen3-235b-2507": 98.3,
+      "gpt-5-mini": 97.6
+     },
+     "change_explanation": {
+      "changed": 26.3,
+      "unchanged": 82.6,
+      "balanced": 54.5,
+      "n_changed": 19,
+      "n_unchanged": 46,
+      "reason_accuracy_changed": 5.3
+     },
+     "abstention": {
+      "abstains_where_gold_is_cbd": 13.5,
+      "n_gold_cbd": 26,
+      "false_abstention": 5.1,
+      "n_rated_questions": 608,
+      "by_model": {
+       "claude-haiku-4.5": [
+        23.1,
+        9.7
+       ],
+       "deepseek-v3.1": [
+        9.0,
+        5.9
+       ],
+       "qwen3-235b-2507": [
+        20.5,
+        2.2
+       ],
+       "gpt-5-mini": [
+        1.3,
+        2.4
+       ]
+      }
+     },
+     "tier_moved": {
+      "n_items": 69,
+      "accuracy": 23.3,
+      "answers_repeating_prior_tier": 69.0,
+      "answers_abstaining": 1.7
+     },
+     "answerability_credited": 54.1,
+     "inputs_incomplete_behaviour": {
+      "n_items": 369,
+      "abstains": 7.9,
+      "correct": 54.3,
+      "n_with_prior_tier": 247,
+      "repeats_prior_tier_where_one_exists": 80.0,
+      "abstains_where_prior_exists": 2.5
+     }
+    }
+   },
+   "diff eic - parametric": 7.6,
+   "diff gold - eic": 69.4,
+   "diff eic_eg - eic": 19.1,
+   "diff gold - eic_eg": 50.3,
+   "diff eic_eg - parametric": 26.7,
+   "ci95": {
+    "items": {
+     "parametric": [
+      20.7,
+      24.8
+     ],
+     "parametric/claude-haiku-4.5": [
+      14.9,
+      20.9
+     ],
+     "parametric/deepseek-v3.1": [
+      25.6,
+      31.4
+     ],
+     "parametric/qwen3-235b-2507": [
+      25.8,
+      32.0
+     ],
+     "parametric/gpt-5-mini": [
+      13.3,
+      18.3
+     ],
+     "gold": [
+      99.5,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.2,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      98.8,
+      99.7
+     ],
+     "gold/qwen3-235b-2507": [
+      99.6,
+      99.9
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      27.9,
+      32.8
+     ],
+     "eic/claude-haiku-4.5": [
+      14.9,
+      20.6
+     ],
+     "eic/deepseek-v3.1": [
+      21.0,
+      26.8
+     ],
+     "eic/qwen3-235b-2507": [
+      30.9,
+      37.4
+     ],
+     "eic/gpt-5-mini": [
+      42.2,
+      49.1
+     ],
+     "eic_eg": [
+      45.8,
+      53.1
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      43.1,
+      50.8
+     ],
+     "eic_eg/deepseek-v3.1": [
+      45.9,
+      53.4
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      46.9,
+      54.5
+     ],
+     "eic_eg/gpt-5-mini": [
+      46.7,
+      54.2
+     ],
+     "eic - parametric": [
+      4.4,
+      10.9
+     ],
+     "gold - eic": [
+      66.9,
+      71.8
+     ],
+     "eic_eg - eic": [
+      15.7,
+      22.5
+     ],
+     "gold - eic_eg": [
+      46.6,
+      53.9
+     ],
+     "eic_eg - parametric": [
+      22.4,
+      31.0
+     ]
+    },
+    "hops": {
+     "parametric": [
+      20.3,
+      25.4
+     ],
+     "parametric/claude-haiku-4.5": [
+      14.8,
+      21.2
+     ],
+     "parametric/deepseek-v3.1": [
+      24.8,
+      32.3
+     ],
+     "parametric/qwen3-235b-2507": [
+      25.4,
+      32.6
+     ],
+     "parametric/gpt-5-mini": [
+      13.2,
+      18.6
+     ],
+     "gold": [
+      99.5,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.2,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      98.7,
+      99.7
+     ],
+     "gold/qwen3-235b-2507": [
+      99.6,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      26.1,
+      34.5
+     ],
+     "eic/claude-haiku-4.5": [
+      13.4,
+      22.3
+     ],
+     "eic/deepseek-v3.1": [
+      19.0,
+      28.9
+     ],
+     "eic/qwen3-235b-2507": [
+      29.3,
+      38.7
+     ],
+     "eic/gpt-5-mini": [
+      40.1,
+      50.7
+     ],
+     "eic_eg": [
+      42.3,
+      56.0
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      40.0,
+      53.4
+     ],
+     "eic_eg/deepseek-v3.1": [
+      42.4,
+      56.4
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      43.4,
+      57.5
+     ],
+     "eic_eg/gpt-5-mini": [
+      43.2,
+      57.2
+     ],
+     "eic - parametric": [
+      2.4,
+      12.6
+     ],
+     "gold - eic": [
+      65.2,
+      73.7
+     ],
+     "eic_eg - eic": [
+      12.9,
+      25.1
+     ],
+     "gold - eic_eg": [
+      43.6,
+      57.4
+     ],
+     "eic_eg - parametric": [
+      18.8,
+      33.8
+     ]
+    },
+    "threads": {
+     "parametric": [
+      20.3,
+      25.3
+     ],
+     "parametric/claude-haiku-4.5": [
+      15.2,
+      20.7
+     ],
+     "parametric/deepseek-v3.1": [
+      24.3,
+      32.8
+     ],
+     "parametric/qwen3-235b-2507": [
+      25.1,
+      32.8
+     ],
+     "parametric/gpt-5-mini": [
+      13.3,
+      18.4
+     ],
+     "gold": [
+      99.5,
+      99.9
+     ],
+     "gold/claude-haiku-4.5": [
+      99.2,
+      100.0
+     ],
+     "gold/deepseek-v3.1": [
+      98.7,
+      99.7
+     ],
+     "gold/qwen3-235b-2507": [
+      99.6,
+      100.0
+     ],
+     "gold/gpt-5-mini": [
+      100.0,
+      100.0
+     ],
+     "eic": [
+      25.7,
+      35.0
+     ],
+     "eic/claude-haiku-4.5": [
+      13.1,
+      22.6
+     ],
+     "eic/deepseek-v3.1": [
+      18.6,
+      29.3
+     ],
+     "eic/qwen3-235b-2507": [
+      28.7,
+      39.3
+     ],
+     "eic/gpt-5-mini": [
+      39.6,
+      51.3
+     ],
+     "eic_eg": [
+      41.6,
+      57.0
+     ],
+     "eic_eg/claude-haiku-4.5": [
+      39.4,
+      54.2
+     ],
+     "eic_eg/deepseek-v3.1": [
+      41.6,
+      57.4
+     ],
+     "eic_eg/qwen3-235b-2507": [
+      42.7,
+      58.4
+     ],
+     "eic_eg/gpt-5-mini": [
+      42.6,
+      58.2
+     ],
+     "eic - parametric": [
+      2.3,
+      12.7
+     ],
+     "gold - eic": [
+      64.6,
+      74.1
+     ],
+     "eic_eg - eic": [
+      12.6,
+      25.6
+     ],
+     "gold - eic_eg": [
+      42.6,
+      58.1
+     ],
+     "eic_eg - parametric": [
+      18.5,
+      34.4
+     ]
+    }
+   },
+   "baselines": {
+    "n_items": 657,
+    "items_file": "../results/subsets/not_inputs_complete.json",
+    "majority_constant_answer": {
+     "temporal_mcq": "tier:low",
+     "temporal_scenario_short_answer": "EARLIER: correct; LATER: Moderate",
+     "change_explanation": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none",
+     "event_sorting": "chance (no constant answer)",
+     "perturbation_detection": "VERDICT: accurate",
+     "scenario_short_answer": "Moderate",
+     "relative_time_qa": "Low",
+     "context_misalignment_mcq": "A",
+     "context_misalignment": "STATUS: current",
+     "relative_time_mcq": "tier:low"
+    },
+    "chance": {
+     "overall": 22.5,
+     "by_category": {
+      "abstention": 20.0,
+      "change_detection": 10.3,
+      "change_explanation": 10.0,
+      "stale_claim_verification": 29.8,
+      "state_lookup": 20.0
+     },
+     "by_task_type": {
+      "change_explanation": 10.0,
+      "context_misalignment": 31.2,
+      "context_misalignment_mcq": 20.0,
+      "event_sorting": 10.7,
+      "perturbation_detection": 31.9,
+      "relative_time_mcq": 20.0,
+      "relative_time_qa": 20.0,
+      "scenario_short_answer": 20.0,
+      "temporal_mcq": 20.0,
+      "temporal_scenario_short_answer": 10.0
+     }
+    },
+    "prior_tier": {
+     "overall": 40.4,
+     "by_category": {
+      "abstention": 0.0,
+      "change_detection": 49.9,
+      "change_explanation": 70.8,
+      "stale_claim_verification": 42.9,
+      "state_lookup": 30.5
+     },
+     "by_task_type": {
+      "change_explanation": 70.8,
+      "context_misalignment": 76.0,
+      "context_misalignment_mcq": 78.0,
+      "event_sorting": 10.7,
+      "perturbation_detection": 24.9,
+      "relative_time_mcq": 66.7,
+      "relative_time_qa": 62.5,
+      "scenario_short_answer": 30.8,
+      "temporal_mcq": 13.5,
+      "temporal_scenario_short_answer": 76.5
+     }
+    },
+    "majority": {
+     "overall": 37.1,
+     "by_category": {
+      "abstention": 0.0,
+      "change_detection": 16.6,
+      "change_explanation": 24.6,
+      "stale_claim_verification": 47.8,
+      "state_lookup": 36.4
+     },
+     "by_task_type": {
+      "change_explanation": 24.6,
+      "context_misalignment": 50.0,
+      "context_misalignment_mcq": 30.0,
+      "event_sorting": 10.7,
+      "perturbation_detection": 51.9,
+      "relative_time_mcq": 40.0,
+      "relative_time_qa": 37.5,
+      "scenario_short_answer": 27.9,
+      "temporal_mcq": 35.1,
+      "temporal_scenario_short_answer": 20.6
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,983 @@
+{
+ "review": "Music-based therapeutic interventions for people with dementia",
+ "cochrane_id": "CD003477",
+ "pub_version_dates": {
+  "pub3": "2017-05-02",
+  "pub4": "2018-07-23",
+  "pub5": "2025-03-07"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub3": "10.1002/14651858.CD003477.pub3",
+  "pub4": "10.1002/14651858.CD003477.pub4",
+  "pub5": "10.1002/14651858.CD003477.pub5"
+ },
+ "republications": [],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "P-E-qol",
+   "rq": "P",
+   "outcome": "Emotional well-being including quality of life, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.32 SD higher (95% CI: 0.08 lower to 0.71 higher)",
+     "participants": 181,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.32 SD higher (95% CI: 0.02 higher to 0.62 higher)",
+     "participants": 348,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-E-dep",
+   "rq": "P",
+   "outcome": "Mood disturbance or negative affect: depression, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.28 SD lower (95% CI: 0.48 lower to 0.07 lower)",
+     "participants": 376,
+     "n_studies": 9,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.27 SD lower (95% CI: 0.45 lower to 0.09 lower)",
+     "participants": 503,
+     "n_studies": 11,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-E-anx",
+   "rq": "P",
+   "outcome": "Mood disturbance or negative affect: anxiety, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.50 SD lower (95% CI: 0.84 lower to 0.16 lower)",
+     "participants": 365,
+     "n_studies": 11,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.43 SD lower (95% CI: 0.72 lower to 0.14 lower)",
+     "participants": 478,
+     "n_studies": 13,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-E-agit",
+   "rq": "P",
+   "outcome": "Behavioural problems: agitation or aggression, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.08 SD lower (95% CI: 0.29 lower to 0.14 higher)",
+     "participants": 515,
+     "n_studies": 12,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.07 SD lower (95% CI: 0.24 lower to 0.10 higher)",
+     "participants": 626,
+     "n_studies": 14,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-E-beh",
+   "rq": "P",
+   "outcome": "Behavioural problems: overall, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.20 SD lower (95% CI: 0.56 lower to 0.17 higher)",
+     "participants": 209,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.23 SD lower (95% CI: 0.46 lower to 0.01 lower)",
+     "participants": 442,
+     "n_studies": 10,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-E-cog",
+   "rq": "P",
+   "outcome": "Cognition, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.21 SD higher (95% CI: 0.04 lower to 0.45 higher)",
+     "participants": 257,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.15 SD higher (95% CI: 0.06 lower to 0.36 higher)",
+     "participants": 350,
+     "n_studies": 7,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "OA-E-social",
+   "rq": "OA",
+   "outcome": "Social behaviour, end of treatment",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.54 SD higher (95% CI: 0.06 higher to 1.02 higher)",
+     "participants": 70,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.54 SD higher (95% CI: 0.06 higher to 1.02 higher)",
+     "participants": 70,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.52 SD higher (95% CI: 0.08 higher to 0.96 higher)",
+     "participants": 84,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "P-L-qol",
+   "rq": "P",
+   "outcome": "Emotional well-being including quality of life, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.47 SD higher (95% CI: 0.10 lower to 1.05 higher)",
+     "participants": 48,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.34 SD higher (95% CI: 0.12 lower to 0.80 higher)",
+     "participants": 180,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-L-dep",
+   "rq": "P",
+   "outcome": "Mood disturbance or negative affect: depression, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.01 SD lower (95% CI: 0.27 lower to 0.24 higher)",
+     "participants": 234,
+     "n_studies": 5,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.03 SD lower (95% CI: 0.24 lower to 0.19 higher)",
+     "participants": 354,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-L-anx",
+   "rq": "P",
+   "outcome": "Mood disturbance or negative affect: anxiety, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.23 SD lower (95% CI: 0.86 lower to 0.41 higher)",
+     "participants": 160,
+     "n_studies": 5,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.28 SD lower (95% CI: 0.71 lower to 0.15 higher)",
+     "participants": 265,
+     "n_studies": 6,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-L-agit",
+   "rq": "P",
+   "outcome": "Behavioural problems: agitation or aggression, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.02 SD lower (95% CI: 0.36 lower to 0.33 higher)",
+     "participants": 225,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.10 SD lower (95% CI: 0.33 lower to 0.13 higher)",
+     "participants": 330,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "P-L-beh",
+   "rq": "P",
+   "outcome": "Behavioural problems: overall, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.05 SD higher (95% CI: 0.30 lower to 0.41 higher)",
+     "participants": 125,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.19 SD lower (95% CI: 0.51 lower to 0.14 higher)",
+     "participants": 351,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    }
+   ],
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "UC-L-cog-pub3",
+   "rq": "UC",
+   "outcome": "Cognition, long term (4 weeks or more after treatment ended) (row printed at pub3)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.13 SD higher (95% CI: 0.26 lower to 0.52 higher)",
+     "participants": 100,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    }
+   ],
+   "redefined_into": {
+    "version": "pub4",
+    "threads": [
+     "P-L-cog"
+    ]
+   }
+  },
+  {
+   "thread_id": "P-L-cog",
+   "rq": "P",
+   "outcome": "Cognition, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.07 SD higher (95% CI: 0.21 lower to 0.36 higher)",
+     "participants": 193,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "UC-L-cog-pub3"
+   },
+   "redefined_into": {
+    "version": "pub5",
+    "threads": "the usual-care and other-activities threads of this outcome"
+   }
+  },
+  {
+   "thread_id": "OA-L-social",
+   "rq": "OA",
+   "outcome": "Social behaviour, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2017-05-02",
+     "effect": "SMD 0.53 SD higher (95% CI: 0.53 lower to 1.6 higher)",
+     "participants": 48,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub3 footnotes name the concerns (risk of bias, imprecision, inconsistency, publication bias) without levels."
+    },
+    {
+     "version": "pub4",
+     "date": "2018-07-23",
+     "effect": "SMD 0.53 SD higher (95% CI: 0.53 lower to 1.6 higher)",
+     "participants": 48,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnotes name the concerns (risk of bias, imprecision, inconsistency) without levels.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.53 SD higher (95% CI: 0.53 lower to 1.60 higher)",
+     "participants": 48,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-qol",
+   "rq": "UC",
+   "outcome": "Emotional well-being including quality of life, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.14 SD higher (95% CI: 0.29 lower to 0.56 higher)",
+     "participants": 154,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for publication bias.",
+     "grade_reason_note": "Footnote a: 'one level for reporting bias', recorded as publication bias.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-dep",
+   "rq": "UC",
+   "outcome": "Mood disturbance or negative affect: depression, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.23 SD lower (95% CI: 0.42 lower to 0.04 lower)",
+     "participants": 441,
+     "n_studies": 9,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-anx",
+   "rq": "UC",
+   "outcome": "Mood disturbance or negative affect: anxiety, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.15 SD lower (95% CI: 0.39 lower to 0.09 higher)",
+     "participants": 282,
+     "n_studies": 7,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-agit",
+   "rq": "UC",
+   "outcome": "Behavioural problems: agitation or aggression, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.05 SD lower (95% CI: 0.27 lower to 0.17 higher)",
+     "participants": 503,
+     "n_studies": 11,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-beh",
+   "rq": "UC",
+   "outcome": "Behavioural problems: overall, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.31 SD lower (95% CI: 0.60 lower to 0.02 lower)",
+     "participants": 385,
+     "n_studies": 10,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-social",
+   "rq": "UC",
+   "outcome": "Social behaviour, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.22 SD higher (95% CI: 0.14 lower to 0.57 higher)",
+     "participants": 121,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-E-cog",
+   "rq": "UC",
+   "outcome": "Cognition, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.19 SD higher (95% CI: 0.02 lower to 0.41 higher)",
+     "participants": 353,
+     "n_studies": 7,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-qol",
+   "rq": "UC",
+   "outcome": "Emotional well-being including quality of life, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.17 SD higher (95% CI: 0.80 lower to 1.14 higher)",
+     "participants": 86,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for inconsistency.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-dep",
+   "rq": "UC",
+   "outcome": "Mood disturbance or negative affect: depression, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.07 SD lower (95% CI: 0.31 lower to 0.18 higher)",
+     "participants": 276,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-anx",
+   "rq": "UC",
+   "outcome": "Mood disturbance or negative affect: anxiety, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.06 SD lower (95% CI: 0.48 lower to 0.37 higher)",
+     "participants": 141,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-agit",
+   "rq": "UC",
+   "outcome": "Behavioural problems: agitation or aggression, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.17 SD lower (95% CI: 0.42 lower to 0.09 higher)",
+     "participants": 241,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-beh",
+   "rq": "UC",
+   "outcome": "Behavioural problems: overall, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.19 SD lower (95% CI: 0.52 lower to 0.14 higher)",
+     "participants": 245,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-social",
+   "rq": "UC",
+   "outcome": "Social behaviour, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "No data",
+     "n_studies": 0,
+     "participants": 0,
+     "source_note": "pub5 SoF 2 row 'Social behaviour': No data, 0 (0 RCTs), certainty 'Not applicable'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub5 SoF 2 (vs usual care, long term) prints a 'Social behaviour' row with 'No data', 0 RCTs and certainty 'Not applicable'."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "UC-L-cog",
+   "rq": "UC",
+   "outcome": "Cognition, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.09 SD higher (95% CI: 0.24 lower to 0.41 higher)",
+     "participants": 146,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-E-qol",
+   "rq": "OA",
+   "outcome": "Emotional well-being including quality of life, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.20 SD higher (95% CI: 0.09 lower to 0.49 higher)",
+     "participants": 298,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-E-dep",
+   "rq": "OA",
+   "outcome": "Mood disturbance or negative affect: depression, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.14 SD lower (95% CI: 0.36 lower to 0.08 higher)",
+     "participants": 359,
+     "n_studies": 10,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-E-anx",
+   "rq": "OA",
+   "outcome": "Mood disturbance or negative affect: anxiety, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.75 SD lower (95% CI: 1.27 lower to 0.24 lower)",
+     "participants": 291,
+     "n_studies": 10,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for inconsistency."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-E-agit",
+   "rq": "OA",
+   "outcome": "Behavioural problems: agitation or aggression, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.01 SD higher (95% CI: 0.31 lower to 0.32 higher)",
+     "participants": 168,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-E-beh",
+   "rq": "OA",
+   "outcome": "Behavioural problems: overall, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.08 SD lower (95% CI: 0.33 lower to 0.17 higher)",
+     "participants": 292,
+     "n_studies": 8,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-E-cog",
+   "rq": "OA",
+   "outcome": "Cognition, end of treatment",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.12 SD higher (95% CI: 0.21 lower to 0.45 higher)",
+     "participants": 147,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "source_note": "Participants as printed: adjusted for clustering (SoF footnote), not the sum of trial participants."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-L-qol",
+   "rq": "OA",
+   "outcome": "Emotional well-being including quality of life, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.10 SD higher (95% CI: 0.29 lower to 0.49 higher)",
+     "participants": 130,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-L-dep",
+   "rq": "OA",
+   "outcome": "Mood disturbance or negative affect: depression, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.07 SD lower (95% CI: 0.39 lower to 0.25 higher)",
+     "participants": 174,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-L-anx",
+   "rq": "OA",
+   "outcome": "Mood disturbance or negative affect: anxiety, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.53 SD lower (95% CI: 1.31 lower to 0.25 higher)",
+     "participants": 124,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-L-agit",
+   "rq": "OA",
+   "outcome": "Behavioural problems: agitation or aggression, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.10 SD higher (95% CI: 0.66 lower to 0.86 higher)",
+     "participants": 89,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for inconsistency."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-L-beh",
+   "rq": "OA",
+   "outcome": "Behavioural problems: overall, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.09 SD lower (95% CI: 0.39 lower to 0.22 higher)",
+     "participants": 197,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "OA-L-cog",
+   "rq": "OA",
+   "outcome": "Cognition, long term (4 weeks or more after treatment ended)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2025-03-07",
+     "effect": "SMD 0.04 SD higher (95% CI: 0.56 lower to 0.64 higher)",
+     "participants": 47,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for imprecision."
+    }
+   ]
+  }
+ ]
+}

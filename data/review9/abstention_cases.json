@@ -1,0 +1,143 @@
+{
+ "review_id": "review9",
+ "cases": [
+  {
+   "thread_id": "ST-death_dependency",
+   "version": "pub4",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+  },
+  {
+   "thread_id": "ST-case_fatality",
+   "version": "pub4",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+  },
+  {
+   "thread_id": "ST-length_of_stay",
+   "version": "pub4",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+  },
+  {
+   "thread_id": "ACU-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for acupuncture prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "DRUG-PAS",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for drug therapy prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "DRUG-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for drug therapy prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "NMES-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for neuromuscular electrical stimulation (nmes) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "PHYS-PAS",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for physical stimulation (thermal, tactile) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "PHYS-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for physical stimulation (thermal, tactile) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TBS-DET",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TBS-CI",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TBS-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TDCS-CI",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for transcranial direct current stimulation (tdcs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TDCS-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for transcranial direct current stimulation (tdcs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TMS-DET",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TMS-CI",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "TMS-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "VNS-DET",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "VNS-PAS",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "VNS-CI",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "VNS-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "COMB-PAS",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for combined treatment prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "thread_id": "COMB-DEC",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF table for combined treatment prints this outcome as 'not measured', with no GRADE rating."
+  }
+ ]
+}

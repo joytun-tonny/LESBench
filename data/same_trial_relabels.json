@@ -152,6 +152,814 @@
    "updated_version": "pub5",
    "prior_label": "Fisher 1956",
    "updated_label": "Topley 1956"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-cessation",
+   "prior_version": "pub10",
+   "updated_version": "pub11",
+   "prior_label": "Dawkins 2020",
+   "updated_label": "Cox 2022"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-adverse_events",
+   "prior_version": "pub10",
+   "updated_version": "pub11",
+   "prior_label": "Walele 2018",
+   "updated_label": "Cravo 2016"
+  },
+  {
+   "review_id": "review1",
+   "thread_id": "RQ3-serious_adverse_events",
+   "prior_version": "pub10",
+   "updated_version": "pub11",
+   "prior_label": "Walele 2018",
+   "updated_label": "Cravo 2016"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "P-E-cog",
+   "prior_version": "pub3",
+   "updated_version": "pub4",
+   "prior_label": "Raglio 2010a",
+   "updated_label": "Raglio 2010b"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "OA-E-social",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "Narme 2012-study 1a",
+   "updated_label": "Narme 2012-study 2"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "P-L-dep",
+   "prior_version": "pub3",
+   "updated_version": "pub4",
+   "prior_label": "Raglio 2010b",
+   "updated_label": "Raglio 2010a"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "P-L-anx",
+   "prior_version": "pub3",
+   "updated_version": "pub4",
+   "prior_label": "Raglio 2010b",
+   "updated_label": "Raglio 2010a"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "P-L-agit",
+   "prior_version": "pub3",
+   "updated_version": "pub4",
+   "prior_label": "Raglio 2010b",
+   "updated_label": "Raglio 2010a"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "P-L-beh",
+   "prior_version": "pub3",
+   "updated_version": "pub4",
+   "prior_label": "Raglio 2010b",
+   "updated_label": "Raglio 2010a"
+  },
+  {
+   "review_id": "review10",
+   "thread_id": "OA-L-social",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "Narme 2012-study 1a",
+   "updated_label": "Narme 2012-study 2"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "CRBSI",
+   "prior_version": "pub2",
+   "updated_version": "pub3",
+   "prior_label": "Rickard 2008",
+   "updated_label": "Rickard 2010"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "CRBSI",
+   "prior_version": "pub2",
+   "updated_version": "pub3",
+   "prior_label": "Rickard 2009",
+   "updated_label": "Rickard 2012"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "CRBSI",
+   "prior_version": "pub5",
+   "updated_version": "pub6",
+   "prior_label": "Vendramim 2018",
+   "updated_label": "Vendramim 2020"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "phlebitis",
+   "prior_version": "pub2",
+   "updated_version": "pub3",
+   "prior_label": "Rickard 2008",
+   "updated_label": "Rickard 2010"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "phlebitis",
+   "prior_version": "pub2",
+   "updated_version": "pub3",
+   "prior_label": "Rickard 2009",
+   "updated_label": "Rickard 2012"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "phlebitis",
+   "prior_version": "pub5",
+   "updated_version": "pub6",
+   "prior_label": "Vendramim 2018",
+   "updated_label": "Vendramim 2020"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "phlebitis_device_days",
+   "prior_version": "pub2",
+   "updated_version": "pub5",
+   "prior_label": "Rickard 2008",
+   "updated_label": "Rickard 2010"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "phlebitis_device_days",
+   "prior_version": "pub2",
+   "updated_version": "pub5",
+   "prior_label": "Rickard 2009",
+   "updated_label": "Rickard 2012"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "infiltration",
+   "prior_version": "pub5",
+   "updated_version": "pub6",
+   "prior_label": "Vendramim 2018",
+   "updated_label": "Vendramim 2020"
+  },
+  {
+   "review_id": "review7",
+   "thread_id": "occlusion",
+   "prior_version": "pub5",
+   "updated_version": "pub6",
+   "prior_label": "Vendramim 2018",
+   "updated_label": "Vendramim 2020"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "OS",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "OS",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Kehoe 2015",
+   "updated_label": "CHORUS"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "OS",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Vergote 2010",
+   "updated_label": "EORTC-55971"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "PFS",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "PFS",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Kehoe 2015",
+   "updated_label": "CHORUS"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "PFS",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Vergote 2010",
+   "updated_label": "EORTC-55971"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "stoma",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "stoma",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Kehoe 2015",
+   "updated_label": "CHORUS"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "bowel",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "bowel",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Kehoe 2015",
+   "updated_label": "CHORUS"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "bowel",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Vergote 2010",
+   "updated_label": "EORTC-55971"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "G3_postop",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "mortality",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "mortality",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Kehoe 2015",
+   "updated_label": "CHORUS"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "mortality",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Vergote 2010",
+   "updated_label": "EORTC-55971"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "qol",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Fagotti 2016",
+   "updated_label": "SCORPION"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "qol",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Kehoe 2015",
+   "updated_label": "CHORUS"
+  },
+  {
+   "review_id": "review5",
+   "thread_id": "qol",
+   "prior_version": "pub7",
+   "updated_version": "pub8",
+   "prior_label": "Vergote 2010",
+   "updated_label": "EORTC-55971"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "AlQahtani 2020",
+   "updated_label": "AlQahtani 2021"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "Avendano-Sola 2020",
+   "updated_label": "Avendano-Sola 2021"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "Horby 2021",
+   "updated_label": "Horby 2021b"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "Ray 2020",
+   "updated_label": "Ray 2022"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Kirenga 2021",
+   "updated_label": "COVIDIT"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Menichetti 2021",
+   "updated_label": "TSUNAMI"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Simonovich 2020",
+   "updated_label": "PLASM-AR"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Agarwal 2020",
+   "updated_label": "PLACID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Avendano-Sola 2021",
+   "updated_label": "ConPlas-19"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Holm 2021",
+   "updated_label": "COP20"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Estcourt 2021",
+   "updated_label": "REMAP-CAP"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Horby 2021b",
+   "updated_label": "RECOVERY"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Begin 2021",
+   "updated_label": "CONCOR-1"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Sekine 2021",
+   "updated_label": "PLACOVID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Koerper 2021",
+   "updated_label": "CAPSID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Devos 2021",
+   "updated_label": "DAWn-plasma"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Gharbharan 2021",
+   "updated_label": "ConCoVid"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ortigoza 2022",
+   "updated_label": "CONTAIN COVID-19"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Van den Berg 2022",
+   "updated_label": "PROTECT-Patient"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Simonovich 2020",
+   "updated_label": "PLASM-AR"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Agarwal 2020",
+   "updated_label": "PLACID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Estcourt 2021",
+   "updated_label": "REMAP-CAP"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Horby 2021b",
+   "updated_label": "RECOVERY"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Begin 2021",
+   "updated_label": "CONCOR-1"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-discharged",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Simonovich 2020",
+   "updated_label": "PLASM-AR"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-discharged",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Horby 2021b",
+   "updated_label": "RECOVERY"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-discharged",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Sekine 2021",
+   "updated_label": "PLACOVID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-discharged",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Devos 2021",
+   "updated_label": "DAWn-plasma"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-discharged",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Gharbharan 2021",
+   "updated_label": "ConCoVid"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-qol",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Devos 2021",
+   "updated_label": "DAWn-plasma"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-G34_AE",
+   "prior_version": "pub4",
+   "updated_version": "pub5",
+   "prior_label": "AlQahtani 2020",
+   "updated_label": "AlQahtani 2021"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-G34_AE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Menichetti 2021",
+   "updated_label": "TSUNAMI"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-G34_AE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Simonovich 2020",
+   "updated_label": "PLASM-AR"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-G34_AE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Agarwal 2020",
+   "updated_label": "PLACID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-G34_AE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Begin 2021",
+   "updated_label": "CONCOR-1"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-G34_AE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Sekine 2021",
+   "updated_label": "PLACOVID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Simonovich 2020",
+   "updated_label": "PLASM-AR"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Estcourt 2021",
+   "updated_label": "REMAP-CAP"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Begin 2021",
+   "updated_label": "CONCOR-1"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Koerper 2021",
+   "updated_label": "CAPSID"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SOC-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Devos 2021",
+   "updated_label": "DAWn-plasma"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SP-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Baldeon 2022",
+   "updated_label": "IMPACT"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SP-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Bajpai 2020",
+   "updated_label": "Bajpai 2022"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "NCT04421404",
+   "updated_label": "CAPRI"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_SP-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "NCT04421404",
+   "updated_label": "CAPRI"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MS_IG-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Beltran Gonzalez 2021",
+   "updated_label": "Beltran Gonzalez 2021"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SOC-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Alemany 2022",
+   "updated_label": "COnV-ert"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SOC-admission_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Alemany 2022",
+   "updated_label": "COnV-ert"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Alemany 2022",
+   "updated_label": "COnV-ert"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SOC-G34_AE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Alemany 2022",
+   "updated_label": "COnV-ert"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SOC-SAE",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Alemany 2022",
+   "updated_label": "COnV-ert"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SP-mortality28",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Sullivan 2022",
+   "updated_label": "CSSC-004"
+  },
+  {
+   "review_id": "review4",
+   "thread_id": "MILD_SP-admission_or_death",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Sullivan 2022",
+   "updated_label": "CSSC-004"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "mortality",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001A",
+   "updated_label": "Ohls 2001a"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "mortality",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001B",
+   "updated_label": "Ohls 2001b"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "transfusion",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Kremenopoulos 1997A",
+   "updated_label": "Kremenopoulos 1997"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "transfusion",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Kremenopoulos 1997B",
+   "updated_label": "Kremenopoulos 1997"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "transfusion",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001A",
+   "updated_label": "Ohls 2001a"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "transfusion",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001B",
+   "updated_label": "Ohls 2001b"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "NEC",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001A",
+   "updated_label": "Ohls 2001a"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "NEC",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001B",
+   "updated_label": "Ohls 2001b"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "severe_IVH",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001A",
+   "updated_label": "Ohls 2001a"
+  },
+  {
+   "review_id": "review6",
+   "thread_id": "severe_IVH",
+   "prior_version": "pub5",
+   "updated_version": "pub7",
+   "prior_label": "Ohls 2001B",
+   "updated_label": "Ohls 2001b"
   }
  ]
 }

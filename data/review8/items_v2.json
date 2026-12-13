@@ -1,0 +1,765 @@
+{
+ "review_id": "review8",
+ "generator": "lesbench-v2-items-1",
+ "count": 23,
+ "items": [
+  {
+   "id": "temporal_mcq:CR-enrolment:pub4",
+   "review_id": "review8",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "As of 1 February 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Low); per the pub4 update of 1 February 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:CR-enrolment:pub5",
+   "review_id": "review8",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 24 February 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome:\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub5 update of 24 February 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "relative_time_mcq:CR-enrolment:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "On 1 February 2019, the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' rated the certainty of the evidence for this comparison and outcome as Low:\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation\n\nWhat was the most recently published certainty rating 7 years and 1 month later?\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "A (Low), per pub5.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "7 years and 1 month",
+   "landing_date": "2026-03-01",
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "change_explanation:CR-enrolment:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (1 February 2019) and the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "low",
+    "direction": null,
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Low; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:CR-enrolment:pub4",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation\n\n\"In the pub4 update (1 February 2019) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:CR-enrolment:pub5",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation\n\n\"In the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:CR-adherence:pub4",
+   "review_id": "review8",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "CR-adherence",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "As of 1 February 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Low); per the pub4 update of 1 February 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:CR-adherence:pub5",
+   "review_id": "review8",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "CR-adherence",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 24 February 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome:\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub5 update of 24 February 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:CR-adherence:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "CR-adherence",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation': the pub4 update of 1 February 2019 and the pub5 update of 24 February 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Low:\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "moderate",
+    "earlier_tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Low); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "low"
+  },
+  {
+   "id": "change_explanation:CR-adherence:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "CR-adherence",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (1 February 2019) and the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "moderate",
+    "direction": "up",
+    "domains_changed": [
+     "indirectness"
+    ],
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Moderate; DOMAINS: indirectness.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:CR-adherence:pub4",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-adherence",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation\n\n\"In the pub4 update (1 February 2019) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:CR-adherence:pub5",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-adherence",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation\n\n\"In the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:CR-completion:pub4",
+   "review_id": "review8",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "CR-completion",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "As of 1 February 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Completion of cardiac rehabilitation\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub4 update of 1 February 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:CR-completion:pub5",
+   "review_id": "review8",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "CR-completion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 24 February 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome:\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Completion of cardiac rehabilitation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub5 update of 24 February 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "relative_time_qa:CR-completion:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "CR-completion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "On 1 February 2019, the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' rated the certainty of the evidence for this comparison and outcome as Moderate:\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Completion of cardiac rehabilitation\n\nWhat was the most recently published certainty rating 7 years and 1 month later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "Moderate, per the pub5 update of 24 February 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "7 years and 1 month",
+   "landing_date": "2026-03-01"
+  },
+  {
+   "id": "change_explanation:CR-completion:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "CR-completion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (1 February 2019) and the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Completion of cardiac rehabilitation\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:CR-completion:pub4",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-completion",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Completion of cardiac rehabilitation\n\n\"In the pub4 update (1 February 2019) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:CR-completion:pub5",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-completion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Completion of cardiac rehabilitation\n\n\"In the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:CR-adverse_events:pub4",
+   "review_id": "review8",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "CR-adverse_events",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-02-01"
+    ]
+   },
+   "question": "As of 1 February 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adverse events\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "D (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 3,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF prints an 'Adverse events' row stating that no included study reported it, with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:CR-serious_adverse_events:pub5",
+   "review_id": "review8",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "CR-serious_adverse_events",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "As of 24 February 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation' for this comparison and outcome?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Serious adverse events (SAEs)\n\nOptions: A: Very low  B: Low  C: High  D: Cannot be determined  E: Moderate\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "E (Moderate); per the pub5 update of 24 February 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Moderate"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "perturbation_detection:CR-serious_adverse_events:pub5",
+   "review_id": "review8",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "CR-serious_adverse_events",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2026-02-24"
+    ]
+   },
+   "question": "Is this statement accurate?\nInterventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Serious adverse events (SAEs)\n\n\"In the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "context_misalignment_mcq:CR-enrolment:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "CR-enrolment",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "This passage is cited today, after the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation':\n\"The Cochrane review rates the certainty of the evidence as Low for this comparison and outcome (Interventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Enrolment in cardiac rehabilitation), per its pub4 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "A (Low).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0,
+   "cited_version": "pub4"
+  },
+  {
+   "id": "context_misalignment:CR-adherence:pub4-pub5",
+   "review_id": "review8",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "CR-adherence",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub5"
+    ],
+    "dates": [
+     "2019-02-01",
+     "2026-02-24"
+    ]
+   },
+   "question": "This passage is cited today, after the pub5 update (24 February 2026) of the Cochrane review 'Interventions to promote patient utilisation of cardiac rehabilitation':\n\"The Cochrane review rates the certainty of the evidence as Low for this comparison and outcome (Interventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation); outcome: Adherence to cardiac rehabilitation), per its pub4 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub4"
+  }
+ ]
+}

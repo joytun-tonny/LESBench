@@ -1,0 +1,11 @@
+{
+ "review_id": "review10",
+ "cases": [
+  {
+   "thread_id": "UC-L-social",
+   "version": "pub5",
+   "kind": "row_without_tier",
+   "note": "pub5 SoF 2 (vs usual care, long term) prints a 'Social behaviour' row with 'No data', 0 RCTs and certainty 'Not applicable'."
+  }
+ ]
+}

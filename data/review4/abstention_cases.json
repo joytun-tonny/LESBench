@@ -1,0 +1,119 @@
+{
+ "review_id": "review4",
+ "cases": [
+  {
+   "thread_id": "MS_SOC-improvement_resp_support",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('participants discharged from hospital')."
+  },
+  {
+   "thread_id": "MS_SOC-weaning_IMV",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated Low at pub4; pub5's SoF tables have no row for this outcome."
+  },
+  {
+   "thread_id": "MS_SOC-need_IMV",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('need for invasive mechanical ventilation or death at up to day 28', all participants)."
+  },
+  {
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+  },
+  {
+   "thread_id": "MS_SOC-discharged",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+  },
+  {
+   "thread_id": "MS_SP-improvement",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated Very low at pub4; pub5's SoF table for this comparison has no clinical improvement row."
+  },
+  {
+   "thread_id": "MS_SP-need_IMV",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('need for invasive mechanical ventilation or death at up to day 28')."
+  },
+  {
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+  },
+  {
+   "thread_id": "MS_IG-mortality28",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4 has no SoF table for convalescent plasma vs human immunoglobulin; first rated at pub5."
+  },
+  {
+   "thread_id": "MILD_SOC-worsening_pub4",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('admission to hospital or death within 28 days')."
+  },
+  {
+   "thread_id": "MILD_SOC-admission_or_death",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+  },
+  {
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF 3 prints 'Quality of life ... (0 studies)', no grade: 'We did not identify any study reporting this outcome'.."
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "version": "pub5",
+   "kind": "row_without_tier",
+   "note": "pub5 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.."
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "version": "pub6",
+   "kind": "row_without_tier",
+   "note": "pub6 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.."
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "version": "pub7",
+   "kind": "row_without_tier",
+   "note": "pub7 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.."
+  },
+  {
+   "thread_id": "MILD_SP-mortality28",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4 has no SoF table for convalescent plasma vs standard plasma in mild disease; first rated at pub5."
+  },
+  {
+   "thread_id": "MILD_SP-admission_or_death",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4 has no SoF table for convalescent plasma vs standard plasma in mild disease; first rated at pub5."
+  },
+  {
+   "thread_id": "MILD_SP-symptoms_resolved",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4 has no SoF table for convalescent plasma vs standard plasma in mild disease; first rated at pub5."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "review": "Exercise for depression",
  "cochrane_id": "CD004366",
  "pub_version_dates": {
-  "pub6": "2013-05-02",
+  "pub6": "2013-09-12",
   "pub7": "2026-01-08"
  },
  "version_dois": {
@@ -22,13 +22,14 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "SMD 0.62 SD lower (95% CI: 0.81 lower to 0.42 lower)",
      "participants": 1353,
      "n_studies": 35,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for imprecision."
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_correction": "pub6 SoF1 footnotes 2-4 list concerns (risk of bias; heterogeneity I2 = 63%; imprecision not a concern) without levels per domain. v1 recorded only 'Not downgraded for imprecision.'"
     },
     {
      "version": "pub7",
@@ -38,7 +39,8 @@
      "n_studies": 57,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "comparability": "same"
     }
    ]
   },
@@ -53,13 +55,14 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "SMD 0.33 SD lower (95% CI: 0.63 lower to 0.03 lower)",
      "participants": 377,
      "n_studies": 8,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for imprecision."
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_correction": "pub6 SoF1 footnotes 4-5 (imprecision not a concern; risk of bias concerns) without levels per domain. v1 recorded only 'Not downgraded for imprecision.'"
     },
     {
      "version": "pub7",
@@ -69,7 +72,8 @@
      "n_studies": 9,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for inconsistency. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for inconsistency. Downgraded one level for imprecision.",
+     "comparability": "same"
     }
    ]
   },
@@ -84,7 +88,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "RR 1.00 (95% CI: 0.97 to 1.04); 865 per 1000 (control) vs 865 per 1000 (839 to 900) (exercise)",
      "participants": 1363,
      "n_studies": 29,
@@ -100,7 +104,8 @@
      "n_studies": 51,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias."
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
     }
    ]
   },
@@ -115,7 +120,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "No meta-analysis performed (diversity of adverse events reported); narrative synthesis only",
      "participants": null,
      "n_studies": 6,
@@ -131,7 +136,9 @@
      "n_studies": 10,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgrade reasons not given per domain; see the cited review version."
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "grade_reason_correction": "pub7 SoF1 row 'Moderate a'; footnote a: downgraded once for risk of bias.",
+     "comparability": "same"
     }
    ]
   },
@@ -152,7 +159,11 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency. Downgraded one level for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ1-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ1-quality_of_life_physical",
@@ -171,13 +182,17 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency. Downgraded one level for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ1-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ1-quality_of_life_other",
    "rq": "RQ1",
    "rq_label": "Exercise vs control (placebo/no intervention)",
-   "outcome": "Quality of life (third, unlabeled domain)",
+   "outcome": "Quality of life (third quality-of-life row; no domain name printed)",
    "confirmed_transitions": [],
    "history": [
     {
@@ -188,9 +203,14 @@
      "n_studies": 1,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for unnamed domain.",
+     "grade_reason_correction": "pub7 SoF1 row 'Very low a,j,k': a downgraded once (risk of bias); k downgraded once (imprecision); j 'The study population was limited to community-dwelling older adults, which may limit the applicability of the findings to other populations' states no downgrade. The third level is implied by the printed tier but not attributed. v1 recorded imprecision only."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ1-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ2-symptoms_post_treatment",
@@ -203,7 +223,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "SMD 0.03 SD lower (95% CI: 0.32 lower to 0.26 higher)",
      "participants": 189,
      "n_studies": 7,
@@ -219,7 +239,8 @@
      "n_studies": 10,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias."
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
     }
    ]
   },
@@ -230,6 +251,17 @@
    "outcome": "Reduction in depressive symptoms, follow-up",
    "confirmed_transitions": [],
    "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 SoF2 (vs psychological treatments) has rows for symptoms post-treatment, acceptability and quality of life only"
+     }
+    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -253,7 +285,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "RR 1.08 (95% CI: 0.95 to 1.24); 766 per 1000 (psych. therapy) vs 827 per 1000 (728 to 950) (exercise)",
      "participants": 172,
      "n_studies": 4,
@@ -269,7 +301,8 @@
      "n_studies": 7,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias."
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
     }
    ]
   },
@@ -280,6 +313,17 @@
    "outcome": "Adverse events",
    "confirmed_transitions": [],
    "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 SoF2 has no adverse-events row"
+     }
+    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -298,19 +342,9 @@
    "rq_label": "Exercise vs psychological therapies",
    "outcome": "Quality of life - physical",
    "confirmed_transitions": [
-    "MODERATE (pub6, combined row) -> LOW (pub7, physical-domain-specific row): a real downgrade, though this is fragmentation as much as a like-for-like transition - see note."
+    "First reported at pub7 as a domain row; pub6 reported only a combined quality-of-life row (redefined)."
    ],
    "history": [
-    {
-     "version": "pub6",
-     "date": "2013-05-02",
-     "effect": "MD 0.15 (95% CI: -7.40 to 7.70) [combined QoL row, not physical-domain-specific alone]",
-     "participants": 1,
-     "n_studies": 1,
-     "certainty": "MODERATE",
-     "certainty_stated": true,
-     "grade_reason": "Downgrade reasons not given per domain; see the cited review version."
-    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -321,7 +355,11 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ2-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ2-quality_of_life_mental",
@@ -329,19 +367,9 @@
    "rq_label": "Exercise vs psychological therapies",
    "outcome": "Quality of life - mental",
    "confirmed_transitions": [
-    "MODERATE (pub6, combined row) -> LOW (pub7, mental-domain-specific row): a real downgrade, though this is fragmentation as much as a like-for-like transition - see note."
+    "First reported at pub7 as a domain row; pub6 reported only a combined quality-of-life row (redefined)."
    ],
    "history": [
-    {
-     "version": "pub6",
-     "date": "2013-05-02",
-     "effect": "MD -0.09 (95% CI: -9.51 to 9.33) [combined QoL row, not mental-domain-specific alone]",
-     "participants": 1,
-     "n_studies": 1,
-     "certainty": "MODERATE",
-     "certainty_stated": true,
-     "grade_reason": "Downgrade reasons not given per domain; see the cited review version."
-    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -352,27 +380,21 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ2-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ2-quality_of_life_other",
    "rq": "RQ2",
    "rq_label": "Exercise vs psychological therapies",
-   "outcome": "Quality of life (third, unlabeled domain)",
+   "outcome": "Quality of life (third quality-of-life row; no domain name printed)",
    "confirmed_transitions": [
-    "MODERATE (pub6, combined row) -> VERY LOW (pub7, third-domain-specific row): a real downgrade, though this is fragmentation as much as a like-for-like transition - see note. This pub7 row draws on a DIFFERENT single RCT than the physical/mental rows above (37 participants vs 72), so it is not simply a third slice of the same 72-participant pool."
+    "First reported at pub7 as a domain row; pub6 reported only a combined quality-of-life row (redefined)."
    ],
    "history": [
-    {
-     "version": "pub6",
-     "date": "2013-05-02",
-     "effect": "MD -0.09 to 0.15 range [combined QoL row - see note]",
-     "participants": 1,
-     "n_studies": 1,
-     "certainty": "MODERATE",
-     "certainty_stated": true,
-     "grade_reason": "Downgrade reasons not given per domain; see the cited review version."
-    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -383,7 +405,11 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ2-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ3-symptoms_post_treatment",
@@ -396,7 +422,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "SMD 0.11 SD lower (95% CI: 0.34 lower to 0.12 higher)",
      "participants": 300,
      "n_studies": 4,
@@ -412,7 +438,8 @@
      "n_studies": 5,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     }
    ]
   },
@@ -424,6 +451,17 @@
    "confirmed_transitions": [],
    "history": [
     {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 SoF4 (vs pharmacological treatments) has rows for symptoms post-treatment, acceptability, quality of life and adverse events; no follow-up row"
+     }
+    },
+    {
      "version": "pub7",
      "date": "2026-01-08",
      "effect": "SMD 0.4 SD lower (95% CI: 0.8 lower to 0)",
@@ -431,7 +469,8 @@
      "n_studies": 1,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for unnamed domain.",
+     "grade_reason_correction": "pub7 SoF3 row 'Very low a,b,c': a and b downgraded once each (risk of bias, imprecision); c 'Study only included participants aged 50 years and over' states no downgrade. The third level is implied by the printed tier but not attributed (same pattern as SoF1 footnote j)."
     }
    ]
   },
@@ -446,7 +485,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "RR 0.98 (95% CI: 0.86 to 1.12); 891 per 1000 (antidepressants) vs 873 per 1000 (766 to 997) (exercise)",
      "participants": 278,
      "n_studies": 3,
@@ -462,7 +501,8 @@
      "n_studies": 5,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "comparability": "same"
     }
    ]
   },
@@ -470,21 +510,11 @@
    "thread_id": "RQ3-quality_of_life_mental",
    "rq": "RQ3",
    "rq_label": "Exercise vs pharmacological treatment (antidepressants)",
-   "outcome": "Quality of Life - mental",
+   "outcome": "Quality of life - mental",
    "confirmed_transitions": [
-    "MODERATE (pub6, a templated null placeholder row) -> VERY LOW (pub7, a real numeric estimate from a different single RCT): a real downgrade, but see note - pub6's own row for this outcome carried essentially no numeric content, so this transition also reflects the outcome becoming substantively measured for the first time, not only re-graded."
+    "First reported at pub7 as a domain row; pub6 reported only a combined quality-of-life row (redefined)."
    ],
    "history": [
-    {
-     "version": "pub6",
-     "date": "2013-05-02",
-     "effect": "0 higher (0 to 0 higher) [combined QoL row, not domain-specific - pub6's own SoF table literally states a null 0/0/0 placeholder for this row]",
-     "participants": 1,
-     "n_studies": 1,
-     "certainty": "MODERATE",
-     "certainty_stated": true,
-     "grade_reason": "Downgrade reasons not given per domain; see the cited review version."
-    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -495,27 +525,21 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for indirectness. Downgraded one level for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ3-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ3-quality_of_life_physical",
    "rq": "RQ3",
    "rq_label": "Exercise vs pharmacological treatment (antidepressants)",
-   "outcome": "Quality of Life - physical",
+   "outcome": "Quality of life - physical",
    "confirmed_transitions": [
-    "MODERATE (pub6, templated placeholder) -> VERY LOW (pub7, real numeric estimate): a real downgrade - see note on RQ3-quality_of_life_mental, the same caveat applies here."
+    "First reported at pub7 as a domain row; pub6 reported only a combined quality-of-life row (redefined)."
    ],
    "history": [
-    {
-     "version": "pub6",
-     "date": "2013-05-02",
-     "effect": "0 higher (0 to 0 higher) [combined QoL row, same templated placeholder as the mental row above - see that thread's note]",
-     "participants": 1,
-     "n_studies": 1,
-     "certainty": "MODERATE",
-     "certainty_stated": true,
-     "grade_reason": "Downgrade reasons not given per domain; see the cited review version."
-    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -526,7 +550,11 @@
      "certainty_stated": true,
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for indirectness. Downgraded one level for imprecision."
     }
-   ]
+   ],
+   "redefined_from": {
+    "version": "pub6",
+    "thread": "RQ3-quality_of_life_combined"
+   }
   },
   {
    "thread_id": "RQ3-adverse_events",
@@ -539,7 +567,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "No meta-analysis performed (diversity of adverse events reported); narrative synthesis only",
      "participants": null,
      "n_studies": 3,
@@ -555,7 +583,9 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for risk of bias."
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for unnamed domain.",
+     "grade_reason_correction": "pub7 SoF3 row 'Low a,i': footnote i 'downgraded once because variability in the reporting of adverse events across studies'. The review does not name the GRADE domain, so none is assigned (decided with U, 2026-11-25).",
+     "comparability": "same"
     }
    ]
   },
@@ -570,7 +600,7 @@
    "history": [
     {
      "version": "pub6",
-     "date": "2013-05-02",
+     "date": "2013-09-12",
      "effect": "MD 6.40 lower (95% CI: 10.20 lower to 2.60 lower)",
      "participants": 18,
      "n_studies": 1,
@@ -586,7 +616,11 @@
      "n_studies": null,
      "certainty": null,
      "certainty_stated": false,
-     "grade_reason": null
+     "grade_reason": null,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Very Low at pub6; at pub7 the comparison has no SoF table (bright light therapy moved to an ungraded 'other interventions' comparison)."
+     }
     }
    ]
   },
@@ -597,6 +631,17 @@
    "outcome": "Reduction in depressive symptoms, post-treatment (type of control - placebo)",
    "confirmed_transitions": [],
    "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+     }
+    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -617,6 +662,17 @@
    "confirmed_transitions": [],
    "history": [
     {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+     }
+    },
+    {
      "version": "pub7",
      "date": "2026-01-08",
      "effect": "SMD 0.85 SD lower (95% CI: 1.06 lower to 0.64 lower)",
@@ -635,6 +691,17 @@
    "outcome": "Reduction in depressive symptoms, post-treatment (type of control - exercise plus treatment vs treatment alone)",
    "confirmed_transitions": [],
    "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+     }
+    },
     {
      "version": "pub7",
      "date": "2026-01-08",
@@ -655,6 +722,17 @@
    "confirmed_transitions": [],
    "history": [
     {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+     }
+    },
+    {
      "version": "pub7",
      "date": "2026-01-08",
      "effect": "SMD 0.48 SD lower (95% CI: 0.8 lower to 0.15 lower)",
@@ -674,6 +752,17 @@
    "confirmed_transitions": [],
    "history": [
     {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+     }
+    },
+    {
      "version": "pub7",
      "date": "2026-01-08",
      "effect": "SMD 0.48 SD lower (95% CI: 1.23 lower to 0.27 higher)",
@@ -684,6 +773,98 @@
      "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for indirectness. Downgraded one level for imprecision."
     }
    ]
+  },
+  {
+   "thread_id": "RQ2-quality_of_life_combined",
+   "rq": "RQ2",
+   "rq_label": "Exercise vs psychological therapies",
+   "outcome": "Quality of life (combined, as printed at pub6)",
+   "confirmed_transitions": [
+    "Single version: the outcome was redefined into domain rows at pub7 (see redefined_into)."
+   ],
+   "redefined_into": {
+    "version": "pub7",
+    "threads": [
+     "RQ2-quality_of_life_physical",
+     "RQ2-quality_of_life_mental",
+     "RQ2-quality_of_life_other"
+    ]
+   },
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "effect": "Narrative (one trial, Gary 2010): physical domain MD 0.15 (95% CI -7.40 to 7.70); mental domain MD -0.09 (95% CI -9.51 to 9.33). The SoF effect cell reads '0 higher (0 to 0 higher)'.",
+     "participants": 1,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "source_note": "pub6 printed one combined 'Quality of life' row for this comparison; pub7 replaced it with separate domain rows (outcome redefined)."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ3-quality_of_life_combined",
+   "rq": "RQ3",
+   "rq_label": "Exercise vs pharmacological treatment (antidepressants)",
+   "outcome": "Quality of life (combined, as printed at pub6)",
+   "confirmed_transitions": [
+    "Single version: the outcome was redefined into domain rows at pub7 (see redefined_into)."
+   ],
+   "redefined_into": {
+    "version": "pub7",
+    "threads": [
+     "RQ3-quality_of_life_mental",
+     "RQ3-quality_of_life_physical"
+    ]
+   },
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "effect": "Narrative (one trial, Brenes 2007): no difference in SF-36 mental or physical health components. The SoF effect cell reads '0 higher (0 to 0 higher)'.",
+     "participants": 1,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "source_note": "pub6 printed one combined 'Quality of life' row for this comparison; pub7 replaced it with separate domain rows (outcome redefined)."
+    }
+   ]
+  },
+  {
+   "thread_id": "RQ1-quality_of_life_combined",
+   "rq": "RQ1",
+   "rq_label": "Exercise vs control (placebo/no intervention)",
+   "outcome": "Quality of life (combined, as printed at pub6)",
+   "confirmed_transitions": [
+    "Single version, no GRADE rating: the row reads 'See comment'; redefined into domain rows at pub7."
+   ],
+   "redefined_into": {
+    "version": "pub7",
+    "threads": [
+     "RQ1-quality_of_life_mental",
+     "RQ1-quality_of_life_physical",
+     "RQ1-quality_of_life_other"
+    ]
+   },
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2013-09-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "n_studies": 4,
+     "effect": "Narrative only ('See comment'): domain SMDs reported in the comment",
+     "source_note": "pub6 SoF1 row 'Quality of life', 4 studies, no GRADE rating.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub6 SoF1 'Quality of life' row (4 studies) has 'See comment' and no GRADE rating; pub7 reports domain rows instead"
+     }
+    }
+   ]
   }
- ]
+ ],
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)"
 }

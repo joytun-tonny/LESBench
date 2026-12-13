@@ -1,0 +1,935 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Arif 2005",
+   "title": "Recombinant human erythropoietin therapy in low-birthweight preterm infants: a prospective controlled study",
+   "authors": "Arif B, Ferhan K",
+   "year": "2005",
+   "venue": "Pediatrics International",
+   "doi": "10.1111/j.1442-200x.2005.02007.x",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082418"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Recombinant human erythropoietin therapy in low-birthweight preterm infants: a prospective controlled study",
+     "year": "2005",
+     "source": "Pediatrics International",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/j.1442-200x.2005.02007.x"
+    }
+   ]
+  },
+  {
+   "label": "Avent 2002",
+   "title": "A comparison of high versus low dose recombinant human erythropoietin versus blood transfusion in the management of anaemia of prematurity in a developing country",
+   "authors": "Avent M, Cory BJ, Galpin J, Ballot DE, Cooper PA, Sherman G, et al",
+   "year": "2002",
+   "venue": "Journal of Tropical Pediatrics (London, England: 1955)",
+   "doi": "10.1093/tropej/48.4.227",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082420"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A comparison of high versus low dose recombinant human erythropoietin versus blood transfusion in the management of anaemia of prematurity in a developing country",
+     "year": "2002",
+     "source": "Journal of Tropical Pediatrics (London, England: 1955)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/tropej/48.4.227"
+    }
+   ]
+  },
+  {
+   "label": "Carnielli 1992",
+   "title": "Effect of high doses of human recombinant erythropoietin on the need for blood transfusions in preterm infants",
+   "authors": "Carnielli V, Montini G, Da Riol R, Dall'Amico R, Cantarutti F",
+   "year": "1992",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1016/s0022-3476(05)82552-1",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082422"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of high doses of human recombinant erythropoietin on the need for blood transfusions in preterm infants",
+     "year": "1992",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/s0022-3476(05)82552-1"
+    }
+   ]
+  },
+  {
+   "label": "El-Ganzoury 2014",
+   "title": "Enteral granulocyte-colony stimulating factor and erythropoietin early in life improves feeding tolerance in preterm infants: a randomized controlled trial",
+   "authors": "El-Ganzoury MM, Awad HA, El-Farrash RA, El-Gammasy TM, Ismail EA, Mohamed HE, et al",
+   "year": "2014",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1016/j.jpeds.2014.07.034",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067177"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Enteral granulocyte-colony stimulating factor and erythropoietin early in life improves feeding tolerance in preterm infants: a randomized controlled trial",
+     "year": "2014",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jpeds.2014.07.034"
+    },
+    {
+     "title": "Enteral granulocyte colony stimulating factor and erythropoietin early in life increases feeding tolerance in preterm infants: a randomized controlled trial",
+     "year": "(first posted 18 September 2011)",
+     "source": "https://clinicaltrials.gov/study/NCT01441427",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Fauchère 2008",
+   "title": "An approach to using recombinant erythropoietin for neuroprotection in very preterm infants",
+   "authors": "Fauchère JC, Dame C, Vonthein R, Koller B, Arri S, Wolf M, et al",
+   "year": "2008",
+   "venue": "Pediatrics",
+   "doi": "10.1542/peds.2007-2591",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082428"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "An approach to using recombinant erythropoietin for neuroprotection in very preterm infants",
+     "year": "2008",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.2007-2591"
+    },
+    {
+     "title": "Does erythropoietin improve outcome in very preterm infants?",
+     "year": "(first posted 18 December 2006)",
+     "source": "https://www.clinicaltrials.gov/study/NCT00413946",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Fauchère 2015",
+   "title": "Safety of early high-dose recombinant erythropoietin for neuroprotection in very preterm infants",
+   "authors": "Fauchère JC, Koller BM, Tschopp A, Dame C, Ruegger C, Bucher HU; Swiss Erythropoietin Neuroprotection Trial Group",
+   "year": "2015",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1016/j.jpeds.2015.02.052",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067179"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Safety of early high-dose recombinant erythropoietin for neuroprotection in very preterm infants",
+     "year": "2015",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jpeds.2015.02.052"
+    },
+    {
+     "title": "Does erythropoietin improve outcome in very preterm infants?",
+     "year": "(first posted 18 December 2006)",
+     "source": "https://www.clinicaltrials.gov/study/NCT00413946",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Results of the Swiss EPO neuroprotection trial in very preterm infants",
+     "year": "2015",
+     "source": "American Journal of Hematology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Effect of early prophylactic high-dose recombinant human erythropoietin in very preterm infants on neurodevelopmental outcome at 2 years: a randomized clinical trial",
+     "year": "2016",
+     "source": "JAMA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jama.2016.5504"
+    },
+    {
+     "title": "Association between early administration of high-dose erythropoietin in preterm infants and brain MRI abnormality at term-equivalent age",
+     "year": "2014",
+     "source": "JAMA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jama.2014.9645"
+    },
+    {
+     "title": "Tract-based spatial statistics to assess the neuroprotective effect of early erythropoietin on white matter development in preterm infants",
+     "year": "2015",
+     "source": "Brain: Broad Research in Artificial Intelligence and Neuroscience",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/brain/awu363"
+    }
+   ]
+  },
+  {
+   "label": "Haiden 2005",
+   "title": "Changes in thrombopoiesis and platelet reactivity in extremely low birth weight infants undergoing erythropoietin therapy for treatment of anaemia of prematurity",
+   "authors": "Haiden N, Cardona F, Schwindt J, Berger A, Kuhle S, Homoncik M, et al",
+   "year": "2005",
+   "venue": "Thrombosis and Haemostasis",
+   "doi": "10.1160/TH04-02-0093",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082430"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Changes in thrombopoiesis and platelet reactivity in extremely low birth weight infants undergoing erythropoietin therapy for treatment of anaemia of prematurity",
+     "year": "2005",
+     "source": "Thrombosis and Haemostasis",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1160/TH04-02-0093"
+    }
+   ]
+  },
+  {
+   "label": "Maier 1994",
+   "title": "The effect of epoetin beta (recombinant human erythropoietin) on the need for transfusion in very-low-birth-weight infants",
+   "authors": "Maier RF, Obladen M, Scigalla P, Linderkamp O, Duc G, Hieronimi G, et al; European Multicentre Erythropoietin Study Group",
+   "year": "1994",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJM199404283301701",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082440"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of epoetin beta (recombinant human erythropoietin) on the need for transfusion in very-low-birth-weight infants",
+     "year": "1994",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJM199404283301701"
+    }
+   ]
+  },
+  {
+   "label": "Maier 2002",
+   "title": "Early treatment with erythropoietin beta ameliorates anemia and reduces transfusion requirements in infants with birth weights below 1000 g",
+   "authors": "Maier RF, Obladen M, Muller-Hansen I, Kattner E, Merz U, Arlettaz R, et al; European Multicenter Erythropoietin Beta Study Group",
+   "year": "2002",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1067/mpd.2002.124309",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082442"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early treatment with erythropoietin beta ameliorates anemia and reduces transfusion requirements in infants with birth weights below 1000 g",
+     "year": "2002",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1067/mpd.2002.124309"
+    }
+   ]
+  },
+  {
+   "label": "Obladen 1991",
+   "title": "Efficacy and safety of recombinant human erythropoietin to prevent the anaemias of prematurity. European randomized multicenter trial",
+   "authors": "Obladen M, Maier R, Segerer H, Grauel EL, Holland BM, Stewart G, et al",
+   "year": "1991",
+   "venue": "Contributions to Nephrology",
+   "doi": "10.1159/000419541",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082448"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy and safety of recombinant human erythropoietin to prevent the anaemias of prematurity. European randomized multicenter trial",
+     "year": "1991",
+     "source": "Contributions to Nephrology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1159/000419541"
+    }
+   ]
+  },
+  {
+   "label": "Ohls 1997",
+   "title": "The effect of erythropoietin on the transfusion requirements of preterm infants weighing 750 grams or less: a randomized, double blind, placebo-controlled study",
+   "authors": "Ohls RK, Harcum J, Schibler KR, Christensen RD",
+   "year": "1997",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1016/s0022-3476(97)70089-1",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082452"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of erythropoietin on the transfusion requirements of preterm infants weighing 750 grams or less: a randomized, double blind, placebo-controlled study",
+     "year": "1997",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/s0022-3476(97)70089-1"
+    }
+   ]
+  },
+  {
+   "label": "Ohls 2001A"
+  },
+  {
+   "label": "Ohls 2001B"
+  },
+  {
+   "label": "Ohls 2013",
+   "title": "A randomized, masked, placebo-controlled study of darbepoetin alfa in preterm infants",
+   "authors": "Ohls RK, Christensen RD, Kamath-Rayne BD, Rosenberg A, Wiedmeier SE, Roohi M, et al",
+   "year": "2013",
+   "venue": "Pediatrics",
+   "doi": "10.1542/peds.2013-0143",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082461"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized, masked, placebo-controlled study of darbepoetin alfa in preterm infants",
+     "year": "2013",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.2013-0143"
+    },
+    {
+     "title": "Darbepoetin administration to preterm infants",
+     "year": "(first posted 7 June 2006)",
+     "source": "https://clinicaltrials.gov/study/NCT00334737",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Preschool assessment of preterm infants treated with darbepoetin and erythropoietin",
+     "year": "2016",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.2015-3859"
+    },
+    {
+     "title": "Impact of erythropoiesis-stimulating agents on behavioral measures in children born preterm",
+     "year": "2017",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jpeds.2017.01.020"
+    },
+    {
+     "title": "Erythropoietin concentrations correlate with neurocognitive outcomes measured at 18-22 months",
+     "year": "2013",
+     "source": "Pediatric Academic Societies' Annual Meeting",
+     "type": "CONFERENCE_PROC",
+     "doi": null
+    },
+    {
+     "title": "Cognitive outcomes of preterm infants randomized to darbepoetin, erythropoietin, or placebo",
+     "year": "2014",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.2013-4307"
+    },
+    {
+     "title": "Neurocognitive outcomes at 18-22 months corrected age are improved in preterm infants administered darbepoetin or erythropoietin",
+     "year": "2013",
+     "source": "Pediatric Academic Societies' Annual Meeting",
+     "type": "CONFERENCE_PROC",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Peltoniemi 2017",
+   "title": "Randomized trial of early erythropoietin supplementation after preterm birth: iron metabolism and outcome",
+   "authors": "Peltoniemi OM, Anttila E, Kaukola T, Buonocore G, Hallman M",
+   "year": "2017",
+   "venue": "Early Human Development",
+   "doi": "10.1016/j.earlhumdev.2017.04.001",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067193"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomized trial of early erythropoietin supplementation after preterm birth: iron metabolism and outcome",
+     "year": "2017",
+     "source": "Early Human Development",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.earlhumdev.2017.04.001"
+    }
+   ]
+  },
+  {
+   "label": "Qiao 2017",
+   "title": "Effects of early parenteral iron combined erythropoietin in preterm infants: a randomized controlled trial",
+   "authors": "Qiao L, Tang Q, Zhu W, Zhang H, Zhu Y, Wang H",
+   "year": "2017",
+   "venue": "Medicine (Madr)",
+   "doi": "10.1097/MD.0000000000005795",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067195"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of early parenteral iron combined erythropoietin in preterm infants: a randomized controlled trial",
+     "year": "2017",
+     "source": "Medicine (Madr)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/MD.0000000000005795"
+    },
+    {
+     "title": "Effects of early short-term intravenous iron supplements combined EPO in preterm infants",
+     "year": "(first posted 9 February 2014)",
+     "source": "https://clinicaltrials.gov/study/NCT02060851",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Soubasi 1993",
+   "title": "In which neonates does early recombinant human erythropoietin treatment prevent anemia of prematurity? Results of a randomized, controlled study",
+   "authors": "Soubasi V, Kremenopoulos G, Diamandi E, Tsantali C, Tsakiris D",
+   "year": "1993",
+   "venue": "Pediatric Research",
+   "doi": "10.1203/00006450-199311000-00022",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082472"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "In which neonates does early recombinant human erythropoietin treatment prevent anemia of prematurity? Results of a randomized, controlled study",
+     "year": "1993",
+     "source": "Pediatric Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1203/00006450-199311000-00022"
+    }
+   ]
+  },
+  {
+   "label": "Soubasi 1995",
+   "title": "Follow-up of very low birth weight infants after erythropoietin treatment to prevent anemia of prematurity",
+   "authors": "Soubasi V, Kremenopoulos G, Diamanti E, Tsantali C, Sarafidis K, Tsakiris D",
+   "year": "1995",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1016/s0022-3476(95)70313-6",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082474"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Follow-up of very low birth weight infants after erythropoietin treatment to prevent anemia of prematurity",
+     "year": "1995",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/s0022-3476(95)70313-6"
+    }
+   ]
+  },
+  {
+   "label": "Yasmeen 2012",
+   "title": "Effect of short-term recombinant human erythropoietin therapy in the prevention of anemia of prematurity in very low birth weight neonates",
+   "authors": "Yasmeen BH, Chowdhury MA, Hoque MM, Hossain MM, Jahan R, Aktar S",
+   "year": "2012",
+   "venue": "Bangladesh Medical Research Council Bulletin",
+   "doi": "10.3329/bmrcb.v38i3.14340",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082478"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of short-term recombinant human erythropoietin therapy in the prevention of anemia of prematurity in very low birth weight neonates",
+     "year": "2012",
+     "source": "Bangladesh Medical Research Council Bulletin",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3329/bmrcb.v38i3.14340"
+    }
+   ]
+  },
+  {
+   "label": "Yeo 2001",
+   "title": "Effect of recombinant human erythropoietin on transfusion needs in preterm infants",
+   "authors": "Yeo CL, Choo S, Ho LY",
+   "year": "2001",
+   "venue": "Journal of Paediatrics and Child Health",
+   "doi": "10.1046/j.1440-1754.2001.00667.x",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082480"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of recombinant human erythropoietin on transfusion needs in preterm infants",
+     "year": "2001",
+     "source": "Journal of Paediatrics and Child Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1046/j.1440-1754.2001.00667.x"
+    }
+   ]
+  },
+  {
+   "label": "Juul 2020",
+   "title": "A randomized trial of erythropoietin for neuroprotection in preterm infants",
+   "authors": "Juul SE, Comstock BA, Wadhawan R, Mayock DE, Courtney SE, Robinson T, et al; PENUT Trial Consortium",
+   "year": "2020",
+   "venue": "New England Journal of Medicine",
+   "doi": "10.1056/NEJMoa1907423",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29155823"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized trial of erythropoietin for neuroprotection in preterm infants",
+     "year": "2020",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1056/NEJMoa1907423"
+    },
+    {
+     "title": "Preterm erythropoietin neuroprotection trial (PENUT Trial)",
+     "year": "(first posted 20 June 2011)",
+     "source": "https://clinicaltrials.gov/study/NCT01378273",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Preterm epo neuroprotection trial (PENUT Trial). Protocol V6.1 (updated 2019-10-14)",
+     "year": "(accessed 5 September 2025)",
+     "source": "https://cdn.clinicaltrials.gov/large-docs/73/NCT01378273/Prot_SAP_000.pdf",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Association of patent ductus arteriosus treatment in extremely low gestational age neonates with two year kidney outcomes: a secondary analysis of the preterm erythropoietin neuroprotection trial (PENUT)",
+     "year": "2025",
+     "source": "BMC Nephrology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12882-025-04065-8"
+    }
+   ]
+  },
+  {
+   "label": "Ohls 2001a",
+   "title": "Effects of early erythropoietin therapy on the transfusion requirements of preterm infants below 1250 grams birth weight: a multicenter, randomized, controlled trial",
+   "authors": "Ohls RK, Ehrenkranz RA, Wright LL, Lemons JA, Korones SB, Stoll BJ, et al",
+   "year": "2001",
+   "venue": "Pediatrics",
+   "doi": "10.1542/peds.108.4.934",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082454"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of early erythropoietin therapy on the transfusion requirements of preterm infants below 1250 grams birth weight: a multicenter, randomized, controlled trial",
+     "year": "2001",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.108.4.934"
+    },
+    {
+     "title": "Neurodevelopmental outcome and growth at 18 to 22 months' corrected age in extremely low birth weight infants treated with early erythropoietin and iron",
+     "year": "2004",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.2003-1129-L"
+    },
+    {
+     "title": "Erythropoietin concentrations and neurodevelopmental outcome in preterm infants",
+     "year": "2006",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.2005-3186"
+    },
+    {
+     "title": "Neurodevelopmental outcome and growth at 18-22 months in extremely low birth weight infants treated with early erythropoietin",
+     "year": "2002",
+     "source": "Pediatric Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "A multicenter randomized double-masked placebo-controlled trial of early erythropoietin and iron administration to preterm infants",
+     "year": "1999",
+     "source": "Pediatric Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Ohls 2001b",
+   "title": "Effects of early erythropoietin therapy on the transfusion requirements of preterm infants below 1250 grams birth weight: a multicenter, randomized, controlled trial",
+   "authors": "Ohls RK, Ehrenkranz RA, Wright LL, Lemons JA, Korones SB, Stoll BJ, et al",
+   "year": "2001",
+   "venue": "Pediatrics",
+   "doi": "10.1542/peds.108.4.934",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067189"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of early erythropoietin therapy on the transfusion requirements of preterm infants below 1250 grams birth weight: a multicenter, randomized, controlled trial",
+     "year": "2001",
+     "source": "Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1542/peds.108.4.934"
+    }
+   ]
+  },
+  {
+   "label": "Omar 2020",
+   "title": "Effect of enteral erythropoietin on feeding-related complications in preterm newborns: a pilot randomized controlled study",
+   "authors": "Omar OM, Massoud MN, Ghazal H, Hassouna H, Somaa MF",
+   "year": "2020",
+   "venue": "Arab Journal of Gastroenterology",
+   "doi": "10.1016/j.ajg.2020.01.001",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29155834",
+    "DOI": "10.1016/j.ajg.2020.01.001"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of enteral erythropoietin on feeding-related complications in preterm newborns: a pilot randomized controlled study",
+     "year": "2020",
+     "source": "Arab Journal of Gastroenterology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.ajg.2020.01.001"
+    }
+   ]
+  },
+  {
+   "label": "Wang 2020",
+   "title": "Erythropoietin prevents necrotizing enterocolitis in very preterm infants: a randomized controlled trial",
+   "authors": "Wang Y, Song J, Sun H, Xu F, Li K, Nie C, et al",
+   "year": "2020",
+   "venue": "Journal of Translational Medicine",
+   "doi": "10.1186/s12967-020-02459-w",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29155838",
+    "DOI": "10.1186/s12967-020-02459-w"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Erythropoietin prevents necrotizing enterocolitis in very preterm infants: a randomized controlled trial",
+     "year": "2020",
+     "source": "Journal of Translational Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12967-020-02459-w"
+    },
+    {
+     "title": "Erythropoietin protects very preterm infants against necrotizing enterocolitis",
+     "year": "(first posted 11 April 2019)",
+     "source": "https://clinicaltrials.gov/study/NCT03919500",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Ohls 2025",
+   "title": "Darbepoetin, red cell mass, and neuroprotection in preterm infants: a randomized clinical trial",
+   "authors": "Ohls RK, Das A, Tan S, Lowe JR, Schibler K, Beauman SS, et al; Eunice Kennedy Shriver National Institute of Child Health and Human Development Neonatal Research Network",
+   "year": "2025",
+   "venue": "JAMA Pediatrics",
+   "doi": "10.1001/jamapediatrics.2025.0807",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29155831"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Darbepoetin, red cell mass, and neuroprotection in preterm infants: a randomized clinical trial",
+     "year": "2025",
+     "source": "JAMA Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jamapediatrics.2025.0807"
+    },
+    {
+     "title": "Darbepoetin trial to improve red cell mass and neuroprotection in preterm infants (Darbe)",
+     "year": "(first posted 24 May 2017)",
+     "source": "https://clinicaltrials.gov/study/NCT03169881",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Chang 1998",
+   "title": "Preventive effect of different dosage of recombinant human erythropoietin on anemia of premature infants",
+   "authors": "Chang L, Liu W, Liao C, Zhao X",
+   "year": "1998",
+   "venue": "Journal of Tongji Medical University",
+   "doi": "10.1007/BF02886482",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082426"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Preventive effect of different dosage of recombinant human erythropoietin on anemia of premature infants",
+     "year": "1998",
+     "source": "Journal of Tongji Medical University",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/BF02886482"
+    }
+   ]
+  },
+  {
+   "label": "Kremenopoulos 1997A"
+  },
+  {
+   "label": "Kremenopoulos 1997B"
+  },
+  {
+   "label": "Meyer 2003",
+   "title": "Recombinant erythropoietin and blood transfusion in selected infants",
+   "authors": "Meyer MP, Sharma E, Carsons M",
+   "year": "2003",
+   "venue": "Archives of Disease in Childhood. Fetal and Neonatal Edition",
+   "doi": "10.1136/fn.88.1.f41",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082446"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Recombinant erythropoietin and blood transfusion in selected infants",
+     "year": "2003",
+     "source": "Archives of Disease in Childhood. Fetal and Neonatal Edition",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/fn.88.1.f41"
+    }
+   ]
+  },
+  {
+   "label": "Ohls 1995",
+   "title": "Efficacy and cost analysis of treating very low birth weight infants with erythropoietin during their first two weeks of life: a randomized, placebo-controlled trial",
+   "authors": "Ohls RK, Osborne KA, Christensen RD",
+   "year": "1995",
+   "venue": "Journal of Pediatrics",
+   "doi": "10.1016/s0022-3476(95)70462-0",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082450"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy and cost analysis of treating very low birth weight infants with erythropoietin during their first two weeks of life: a randomized, placebo-controlled trial",
+     "year": "1995",
+     "source": "Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/s0022-3476(95)70462-0"
+    }
+   ]
+  },
+  {
+   "label": "Salvado 2000",
+   "title": "Early erythropoietin use for the prevention of anemia in infant premature",
+   "authors": "Salvado A, Ramolfo P, Escobar M, Nunez A, Aguayo I, Standen J, et al",
+   "year": "2000",
+   "venue": "Revista Medica de Chile",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082468"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early erythropoietin use for the prevention of anemia in infant premature",
+     "year": "2000",
+     "source": "Revista Medica de Chile",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Soubasi 2000",
+   "title": "Use of erythropoietin and its effects on blood lactate and 2,3-diphosphoglycerate in premature neonates",
+   "authors": "Soubasi V, Kremenopoulos G, Tsantali C, Savopoulou P, Mussafiris C, Dimitrou M",
+   "year": "2000",
+   "venue": "Biology of the Neonate",
+   "doi": "10.1159/000014280",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082476"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Use of erythropoietin and its effects on blood lactate and 2,3-diphosphoglycerate in premature neonates",
+     "year": "2000",
+     "source": "Biology of the Neonate",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1159/000014280"
+    }
+   ]
+  },
+  {
+   "label": "Demetrian 2019",
+   "title": "Early administration of erythropoietin in extremely very low birth weight preterms",
+   "authors": "Demetrian M, Avramescu A, Iliescu R, Pirnuta A, Irimie AA, Dima V",
+   "year": "2019",
+   "venue": "Romanian Journal of Pediatrics",
+   "doi": "10.37897/RJP.2019.3.6",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29155814"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Early administration of erythropoietin in extremely very low birth weight preterms",
+     "year": "2019",
+     "source": "Romanian Journal of Pediatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.37897/RJP.2019.3.6"
+    }
+   ]
+  },
+  {
+   "label": "Kremenopoulos 1997",
+   "title": "The best timing of recombinant human erythropoietin administration in anemia of prematurity: a randomized controlled study",
+   "authors": "Kremenopoulos G, Soubasi V, Tsantali C, Diamanti E, Tsakiris D",
+   "year": "1997",
+   "venue": "International Journal of Pediatric Hematology/Oncology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067184"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The best timing of recombinant human erythropoietin administration in anemia of prematurity: a randomized controlled study",
+     "year": "1997",
+     "source": "International Journal of Pediatric Hematology/Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lima-Rogel 1998",
+   "title": "Efficacy of early erythropoietin use in critically ill, very-low-birthweight premature newborn infants: controlled clinical trial",
+   "authors": "Lima-Rogel V, Torres-Montes A, Espinosa Griesse S, Villegas Alvarez C, Hernandez-Sierra F, Bissett Mandeville P, et al",
+   "year": "1998",
+   "venue": "Sangre",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082438"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of early erythropoietin use in critically ill, very-low-birthweight premature newborn infants: controlled clinical trial",
+     "year": "1998",
+     "source": "Sangre",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Song 2016",
+   "title": "Recombinant human erythropoietin improves neurological outcomes in very preterm infants",
+   "authors": "Song J, Sun H, Xu F, Kang W, Gao L, Guo J",
+   "year": "2016",
+   "venue": "Annals of Neurology",
+   "doi": "10.1002/ana.24677",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7067197"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Recombinant human erythropoietin improves neurological outcomes in very preterm infants",
+     "year": "2016",
+     "source": "Annals of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1002/ana.24677"
+    },
+    {
+     "title": "Effect of erythropoietin on preterm brain injury (EPO)",
+     "year": "(first posted 10 December 2013)",
+     "source": "https://clinicaltrials.gov/study/NCT02036073",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Carnielli 1998",
+   "title": "Iron supplementation enhances response to high doses of recombinant human erythropoietin in preterm infants",
+   "authors": "Carnielli VP, Da Riol R, Montini G",
+   "year": "1998",
+   "venue": "Archives of Disease in Childhood. Fetal and Neonatal Edition",
+   "doi": "10.1136/fn.79.1.f44",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3082424"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Iron supplementation enhances response to high doses of recombinant human erythropoietin in preterm infants",
+     "year": "1998",
+     "source": "Archives of Disease in Childhood. Fetal and Neonatal Edition",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/fn.79.1.f44"
+    }
+   ]
+  }
+ ]
+}

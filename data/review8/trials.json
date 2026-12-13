@@ -1,0 +1,1019 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Ali Faisal 2016",
+   "title": "Cardiac rehabilitation referral and enrolment across an academic health sciences centre with eReferral and peer navigation: a randomised controlled pilot trial",
+   "authors": "Ali-Faisal SF, Benz Scott L, Johnston, L, Grace SL",
+   "year": "2016",
+   "venue": "BMJ Open",
+   "doi": "10.1136/bmjopen-2015-010214",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537370"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Cardiac rehabilitation referral and enrolment across an academic health sciences centre with eReferral and peer navigation: a randomised controlled pilot trial",
+     "year": "2016",
+     "source": "BMJ Open",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/bmjopen-2015-010214"
+    }
+   ]
+  },
+  {
+   "label": "Benz Scott 2013",
+   "title": "Examining the effect of a patient navigation intervention on outpatient cardiac rehabilitation awareness and enrollment",
+   "authors": "Benz Scott L, Gravely S, Sexton TR, Brzostek S, Brown DL",
+   "year": "2013",
+   "venue": "Journal of Molecular Signaling",
+   "doi": "10.1097/HCR.0b013e3182972dd6",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537377"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Examining the effect of a patient navigation intervention on outpatient cardiac rehabilitation awareness and enrollment",
+     "year": "2013",
+     "source": "Journal of Molecular Signaling",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/HCR.0b013e3182972dd6"
+    },
+    {
+     "title": "Effect of patient navigation on enrollment in cardiac rehabilitation",
+     "year": "2013",
+     "source": "JAMA Internal Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Carroll 2007",
+   "title": "The effects of a collaborative peer advisor/advanced practice nurse intervention and rehospitalization in older adults after a cardiac event",
+   "authors": "Carroll DL, Rankin SH, Cooper BA",
+   "year": "2007",
+   "venue": "Journal of Cardiovascular Nursing",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537383"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effects of a collaborative peer advisor/advanced practice nurse intervention and rehospitalization in older adults after a cardiac event",
+     "year": "2007",
+     "source": "Journal of Cardiovascular Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Cossette 2012",
+   "title": "Randomized controlled trial of tailored nursing interventions to improve cardiac rehabilitation enrollment",
+   "authors": "Cossette S, Frasure-Smith N, Dupuis J, Juneau M, Guertin MC",
+   "year": "2012",
+   "venue": "Nursing Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186954"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomized controlled trial of tailored nursing interventions to improve cardiac rehabilitation enrollment",
+     "year": "2012",
+     "source": "Nursing Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Dolansky 2011",
+   "title": "Initial efficacy of a cardiac rehabilitation transition program: Cardiac TRUST",
+   "authors": "Dolansky MA, Zullo MD, Boxer RS, Moore SM",
+   "year": "2011",
+   "venue": "Journal of Gerontological Nursing",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186958"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Initial efficacy of a cardiac rehabilitation transition program: Cardiac TRUST",
+     "year": "2011",
+     "source": "Journal of Gerontological Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Grace 2016",
+   "title": "Cardiac rehabilitation program adherence and functional capacity among women: a randomized controlled trial",
+   "authors": "Grace SL, Midence L, Oh P, Brister S, Chessex C, Stewart DE, et al",
+   "year": "2016",
+   "venue": "Mayo Clinic Proceedings",
+   "doi": "10.1016/j.mayocp.2015.10.021",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537390"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Cardiac rehabilitation program adherence and functional capacity among women: a randomized controlled trial",
+     "year": "2016",
+     "source": "Mayo Clinic Proceedings",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.mayocp.2015.10.021"
+    },
+    {
+     "title": "",
+     "year": "2015",
+     "source": "Women's Cardiac Rehabilitation Program Adherence and Health Behaviours Following Referral to Three Different Program Models: A Randomized Controlled Trial [PhD dissertation]",
+     "type": "BOOK",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jolly 1999",
+   "title": "Randomised controlled trial of follow up care in general practice of patients with myocardial infarction and angina: final results of the Southampton Heart Integrated Care Project (SHIP). The SHIP Collaborative Group",
+   "authors": "Jolly K, Bradley F, Sharp S, Smith H, Thompson S, Kinmonth AL, et al",
+   "year": "1999",
+   "venue": "BMJ",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186967"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomised controlled trial of follow up care in general practice of patients with myocardial infarction and angina: final results of the Southampton Heart Integrated Care Project (SHIP). The SHIP Collaborative Group",
+     "year": "1999",
+     "source": "BMJ",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Follow-up care in general practice of patients with myocardial infarction or angina pectoris: initial results of the SHIP trial. Southampton Heart Integrated Care Project",
+     "year": "1998",
+     "source": "Family Practice",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "McPaul 2007",
+   "title": "",
+   "authors": "McPaul J",
+   "year": "2007",
+   "venue": "Home Visit Versus Telephone Follow-up in Phase II Cardiac Rehabilitation Following Myocardial Infarction [MSc dissertation]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186970"
+   },
+   "reference_type": "BOOK",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2007",
+     "source": "Home Visit Versus Telephone Follow-up in Phase II Cardiac Rehabilitation Following Myocardial Infarction [MSc dissertation]",
+     "type": "BOOK",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Mosleh 2014",
+   "title": "Effectiveness of theory-based invitations to improve attendance at cardiac rehabilitation: a randomized controlled trial",
+   "authors": "Mosleh SM, Bond CM, Lee AJ, Kiger A, Campbell NC",
+   "year": "2014",
+   "venue": "European Journal of Cardiovascular Nursing",
+   "doi": "10.1177/1474515113491348",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537404"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effectiveness of theory-based invitations to improve attendance at cardiac rehabilitation: a randomized controlled trial",
+     "year": "2014",
+     "source": "European Journal of Cardiovascular Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1177/1474515113491348"
+    },
+    {
+     "title": "Improving uptake of cardiac rehabilitation: using theoretical modelling to design an intervention",
+     "year": "2008",
+     "source": "European Journal of Cardiovascular Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s40814-023-01304-3"
+    }
+   ]
+  },
+  {
+   "label": "Pack 2013",
+   "title": "An early appointment to outpatient cardiac rehabilitation at hospital discharge improves attendance at orientation: a randomized, single-blind, controlled trial",
+   "authors": "Pack QR, Mansour M, Barboza JS, Hibner BA, Mahan MG, Ehrman JK, et al",
+   "year": "2013",
+   "venue": "Circulation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186976"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "An early appointment to outpatient cardiac rehabilitation at hospital discharge improves attendance at orientation: a randomized, single-blind, controlled trial",
+     "year": "2013",
+     "source": "Circulation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Parry 2009",
+   "title": "Cardiac home education and support trial (CHEST): a pilot study",
+   "authors": "Parry MJ, Watt-Watson J, Hodnett E, Tranmer J, Dennis CL, Brooks D",
+   "year": "2009",
+   "venue": "Canadian Journal of Cardiology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186978"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Cardiac home education and support trial (CHEST): a pilot study",
+     "year": "2009",
+     "source": "Canadian Journal of Cardiology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Pfaeffli Dale 2015"
+  },
+  {
+   "label": "Price 2012",
+   "title": "",
+   "authors": "Price J",
+   "year": "2012",
+   "venue": "A Pilot Trial of a Coaching Intervention Designed to Increase Women's Attendance at Cardiac Rehabilitation Intake [PhD thesis]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186980"
+   },
+   "reference_type": "BOOK",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2012",
+     "source": "A Pilot Trial of a Coaching Intervention Designed to Increase Women's Attendance at Cardiac Rehabilitation Intake [PhD thesis]",
+     "type": "BOOK",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Suskin 2007",
+   "title": "Improving cardiac rehabilitation participation in women and men, the CR participation study",
+   "authors": "Suskin N, Irvine J, Arnold JM, Turner R, Zandri J, Prior P, et al",
+   "year": "2007",
+   "venue": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537410"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Improving cardiac rehabilitation participation in women and men, the CR participation study",
+     "year": "2007",
+     "source": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Varnfield 2014",
+   "title": "Smartphone-based home care model improved use of cardiac rehabilitation in post myocardial infarction patients: results from a randomised controlled trial",
+   "authors": "Varnfield M, Karunanithi M, Lee CK, Honeyman E, Arnold D, Ding H, et al",
+   "year": "2014",
+   "venue": "Heart (British Cardiac Society)",
+   "doi": "10.1136/heartjnl-2014-305783",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537412"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Smartphone-based home care model improved use of cardiac rehabilitation in post myocardial infarction patients: results from a randomised controlled trial",
+     "year": "2014",
+     "source": "Heart (British Cardiac Society)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/heartjnl-2014-305783"
+    },
+    {
+     "title": "A mobile phone-based care model for outpatient cardiac rehabilitation: the care assessment platform (CAP)",
+     "year": "2010",
+     "source": "BMC Cardiovascular Disorders",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wyer 2001",
+   "title": "Increasing attendance rates at a cardiac rehabilitation programme: an intervention study using the Theory of Planned Behaviour",
+   "authors": "Wyer SJ, Earll L, Joseph S, Harrison J, Giles M, Johnston M",
+   "year": "2001",
+   "venue": "Coronary Health Care",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186984"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Increasing attendance rates at a cardiac rehabilitation programme: an intervention study using the Theory of Planned Behaviour",
+     "year": "2001",
+     "source": "Coronary Health Care",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Britton 2023",
+   "title": "Rehabilitation support via postcard (RSVP): a randomised controlled trial of a postcard to promote uptake of cardiac rehabilitation",
+   "authors": "Britton B, Murphy M, Jansson AK, Boyle A, Duncan MJ, Collins CE, et al",
+   "year": "2023",
+   "venue": "Heart, Lung & Circulation",
+   "doi": "10.1016/j.hlc.2023.05.008",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565548"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Rehabilitation support via postcard (RSVP): a randomised controlled trial of a postcard to promote uptake of cardiac rehabilitation",
+     "year": "2023",
+     "source": "Heart, Lung & Circulation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.hlc.2023.05.008"
+    }
+   ]
+  },
+  {
+   "label": "Ögmundsdóttir Michelsen 2022",
+   "title": "Effect of a lifestyle-focused web-based application on risk factor management in patients who have had a myocardial infarction: randomized controlled trial",
+   "authors": "Ögmundsdóttir Michelsen H, Sjölin I, Bäck M, Gonzalez Garcia M, Olsson A, Sandberg C, et al",
+   "year": "2022",
+   "venue": "Journal of Medical Internet Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565574"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of a lifestyle-focused web-based application on risk factor management in patients who have had a myocardial infarction: randomized controlled trial",
+     "year": "2022",
+     "source": "Journal of Medical Internet Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Batalik 2020",
+   "title": "Benefits and effectiveness of using a wrist heart rate monitor as a telerehabilitation device in cardiac patients: a randomized controlled trial",
+   "authors": "Batalik L, Dosbaba F, Hartman M, Batalikova K, Spinar J",
+   "year": "2020",
+   "venue": "Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565546"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Benefits and effectiveness of using a wrist heart rate monitor as a telerehabilitation device in cardiac patients: a randomized controlled trial",
+     "year": "2020",
+     "source": "Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Gaalema 2019",
+   "title": "Financial incentives to increase cardiac rehabilitation participation among low-socioeconomic status patients: a randomized clinical trial",
+   "authors": "Gaalema DE, Elliott RJ, Savage PD, RengoJL, Cutler AY, Pericot-ValverdeI IE, et al",
+   "year": "2019",
+   "venue": "JACC Heart Failure",
+   "doi": "10.1016/j.jchf.2018.12.008",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565560"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Financial incentives to increase cardiac rehabilitation participation among low-socioeconomic status patients: a randomized clinical trial",
+     "year": "2019",
+     "source": "JACC Heart Failure",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jchf.2018.12.008"
+    }
+   ]
+  },
+  {
+   "label": "Indraratna 2021",
+   "title": "A smartphone-based model of care to support patients with cardiac disease transitioning from hospital to the community (teleclinical care): pilot randomized controlled trial",
+   "authors": "Indraratna P, Biswas U, McVeigh J, Mamo A, Magdy J, Vickers D, et al",
+   "year": "2022",
+   "venue": "JMIR mHealth and uHealth",
+   "doi": "10.2196/32554",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565566"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A smartphone-based model of care to support patients with cardiac disease transitioning from hospital to the community (teleclinical care): pilot randomized controlled trial",
+     "year": "2022",
+     "source": "JMIR mHealth and uHealth",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.2196/32554"
+    }
+   ]
+  },
+  {
+   "label": "Ivers 2020",
+   "title": "Interventions supporting long term adherence and decreasing cardiovascular events after myocardial infarction (ISLAND): pragmatic randomised controlled trial",
+   "authors": "Ivers NM, Schwalm J, Bouck Z, McCready T, Taljaard M, Grace SL, et al",
+   "year": "2020",
+   "venue": "BMJ",
+   "doi": "10.1136/bmj.m1731",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565568"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Interventions supporting long term adherence and decreasing cardiovascular events after myocardial infarction (ISLAND): pragmatic randomised controlled trial",
+     "year": "2020",
+     "source": "BMJ",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/bmj.m1731"
+    }
+   ]
+  },
+  {
+   "label": "LaValley 2019",
+   "title": "A motivational telephone intervention to reduce early dropouts in cardiac rehabilitation: a feasibility pilot study",
+   "authors": "LaValley G, Storer A, Szalai H, Farah M, Pack QR",
+   "year": "2019",
+   "venue": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+   "doi": "10.1097/HCR.0000000000000425",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565570"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A motivational telephone intervention to reduce early dropouts in cardiac rehabilitation: a feasibility pilot study",
+     "year": "2019",
+     "source": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/HCR.0000000000000425"
+    }
+   ]
+  },
+  {
+   "label": "Ngaage 2023",
+   "title": "A randomised controlled, feasibility study to establish the acceptability of early outpatient review and early cardiac rehabilitation compared to standard practice after cardiac surgery and viability of a future large-scale trial (FARSTER)",
+   "authors": "Ngaage DL, Mitchell N, Dean A, Mitchell A, Hinde S, Akowuah E, et al",
+   "year": "2023",
+   "venue": "Pilot and Feasibility Studies",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565572"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomised controlled, feasibility study to establish the acceptability of early outpatient review and early cardiac rehabilitation compared to standard practice after cardiac surgery and viability of a future large-scale trial (FARSTER)",
+     "year": "2023",
+     "source": "Pilot and Feasibility Studies",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Redfern 2024",
+   "title": "Integrated Text Messaging (ITM) for people attending cardiac and pulmonary rehabilitation: a multicentre randomised controlled trial",
+   "authors": "Redfern J, Singleton AC, Raeside R, Santo K, Hafiz N, Spencer L, et al",
+   "year": "2024",
+   "venue": "Annals of Physical and Rehabilitation Medicine",
+   "doi": "10.1016/j.rehab.2023.101800",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565576"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Integrated Text Messaging (ITM) for people attending cardiac and pulmonary rehabilitation: a multicentre randomised controlled trial",
+     "year": "2024",
+     "source": "Annals of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.rehab.2023.101800"
+    }
+   ]
+  },
+  {
+   "label": "Rouleau 2018",
+   "title": "The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: a randomized controlled trial",
+   "authors": "Rouleau CR, King-Shier KM, Tomfohr-Madsen LM, Bacon SL, Aggarwal S, Arena R, et al",
+   "year": "2018",
+   "venue": "Patient Education and Counseling",
+   "doi": "10.1016/j.pec.2018.06.015",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565580"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: a randomized controlled trial",
+     "year": "2018",
+     "source": "Patient Education and Counseling",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.pec.2018.06.015"
+    }
+   ]
+  },
+  {
+   "label": "Seron 2024",
+   "title": "Hybrid cardiac rehabilitation program in a low-resource setting: a randomized clinical trial",
+   "authors": "Seron P, Oliveros MJ, Marzuca-Nassr GN, Morales G, Román C, Muñoz SR, et al",
+   "year": "2024",
+   "venue": "JAMA Network Open",
+   "doi": "10.1001/jamanetworkopen.2023.50301",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565582"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Hybrid cardiac rehabilitation program in a low-resource setting: a randomized clinical trial",
+     "year": "2024",
+     "source": "JAMA Network Open",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jamanetworkopen.2023.50301"
+    }
+   ]
+  },
+  {
+   "label": "Yudi 2021",
+   "title": "SMARTphone-based, early cardiac REHABilitation in patients with acute coronary syndromes: a randomized controlled trial",
+   "authors": "Yudi M, Clark D, Tsang D, Jelinek M, Kalten K, Joshi S, et al",
+   "year": "2021",
+   "venue": "Coronary Artery Disease",
+   "doi": "10.1097/MCA.0000000000000938",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565586"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "SMARTphone-based, early cardiac REHABilitation in patients with acute coronary syndromes: a randomized controlled trial",
+     "year": "2021",
+     "source": "Coronary Artery Disease",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/MCA.0000000000000938"
+    }
+   ]
+  },
+  {
+   "label": "Ashe 1993",
+   "title": "",
+   "authors": "Ashe ED",
+   "year": "1993",
+   "venue": "Effects of a Relapse Prevention Program on Adherence to a Phase II Cardiac Exercise Program [PhD dissertation]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537372"
+   },
+   "reference_type": "BOOK",
+   "all_references": [
+    {
+     "title": "",
+     "year": "1993",
+     "source": "Effects of a Relapse Prevention Program on Adherence to a Phase II Cardiac Exercise Program [PhD dissertation]",
+     "type": "BOOK",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Beckie 2010",
+   "title": "Predicting cardiac rehabilitation attendance in a gender-tailored randomized clinical trial",
+   "authors": "Beckie TM, Beckstead JW",
+   "year": "2010",
+   "venue": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186952"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Predicting cardiac rehabilitation attendance in a gender-tailored randomized clinical trial",
+     "year": "2010",
+     "source": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "The effects of a tailored cardiac rehabilitation program on depressive symptoms in women: a randomized clinical trial",
+     "year": "2011",
+     "source": "International Journal of Nursing Studies",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "A behavior change intervention for women in cardiac rehabilitation",
+     "year": "2006",
+     "source": "Journal of Cardiovascular Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Farias-Godoy 2013"
+  },
+  {
+   "label": "Focht 2004",
+   "title": "Group-mediated activity counseling and traditional exercise therapy programs: effects on health-related quality of life among older adults in cardiac rehabilitation",
+   "authors": "Focht BC, Brawley LR, Rejeski WJ, Ambrosius WT",
+   "year": "2004",
+   "venue": "Annals of Behavioral Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537388"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Group-mediated activity counseling and traditional exercise therapy programs: effects on health-related quality of life among older adults in cardiac rehabilitation",
+     "year": "2004",
+     "source": "Annals of Behavioral Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Hwang 2017",
+   "title": "Home-based telerehabilitation is not inferior to a centre-based program in patients with chronic heart failure: a randomised trial",
+   "authors": "Hwang R, Bruning J, Morris NR, Mandrusiak A, Russell T",
+   "year": "2017",
+   "venue": "Journal of Physiotherapy",
+   "doi": "10.1016/j.jphys.2017.02.017",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537393"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Home-based telerehabilitation is not inferior to a centre-based program in patients with chronic heart failure: a randomised trial",
+     "year": "2017",
+     "source": "Journal of Physiotherapy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jphys.2017.02.017"
+    }
+   ]
+  },
+  {
+   "label": "Kraal 2014"
+  },
+  {
+   "label": "Lynggaard 2017",
+   "title": "The patient education - Learning and Coping Strategies - improves adherence in cardiac rehabilitation (LC-REHAB): a randomised controlled trial",
+   "authors": "Lynggaard V, Nielsen CV, Zwisler AD, Taylor RS, May O",
+   "year": "2017",
+   "venue": "International Journal of Cardiology",
+   "doi": "10.1016/j.ijcard.2017.02.051",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9537399"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The patient education - Learning and Coping Strategies - improves adherence in cardiac rehabilitation (LC-REHAB): a randomised controlled trial",
+     "year": "2017",
+     "source": "International Journal of Cardiology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.ijcard.2017.02.051"
+    },
+    {
+     "title": "LC-REHAB: randomised trial assessing the effect of a new patient education method - learning and coping strategies - in cardiac rehabilitation",
+     "year": "2014",
+     "source": "BMC Cardiovascular Disorders",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Keteyian 2024",
+   "title": "",
+   "authors": "Keteyian SJ, Grimshaw C, Ehrman JK, Kerrigan DJ, Abdul-Nour K, Lanfear DE, et al",
+   "year": "2024",
+   "venue": "American Journal of Cardiology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29138636",
+    "DOI": "10.1016/j.amjcard.2024.04.034"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2024",
+     "source": "American Journal of Cardiology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "De Lima 2022",
+   "title": "Cardiac telerehabilitation in a middle income country: analysis of adherence, effectiveness and cost through a randomized clinical trial",
+   "authors": "De Lima AP, Pereira DG, Nascimento IO, Martins TH, Oliveira AC, Nogueira TS, et al",
+   "year": "2022",
+   "venue": "European Journal of Physical and Rehabilitation Medicine",
+   "doi": "10.23736/s1973-9087.22.07340-3)",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565556"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Cardiac telerehabilitation in a middle income country: analysis of adherence, effectiveness and cost through a randomized clinical trial",
+     "year": "2022",
+     "source": "European Journal of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.23736/s1973-9087.22.07340-3)"
+    }
+   ]
+  },
+  {
+   "label": "Deka 2019",
+   "title": "MOVE-HF: an internet-based pilot study to improve adherence to exercise in patients with heart failure",
+   "authors": "Deka P, Pozehl B, Williams MA, Norman JF, Khazanchi D, Pathak D",
+   "year": "2019",
+   "venue": "European Journal of Cardiovascular Nursing",
+   "doi": "10.1177/1474515118796613",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565554"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "MOVE-HF: an internet-based pilot study to improve adherence to exercise in patients with heart failure",
+     "year": "2019",
+     "source": "European Journal of Cardiovascular Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1177/1474515118796613"
+    }
+   ]
+  },
+  {
+   "label": "Gaalema 2024",
+   "title": "",
+   "authors": "Gaalema DE, Khadanga S, Savage PD, Yant B, Katz BR, DeSarno M, et al",
+   "year": "2024",
+   "venue": "JAMA Internal Medicine",
+   "doi": "10.1001/jamainternmed.2024.3338",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29138634",
+    "DOI": "10.1001/jamainternmed.2024.3338"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2024",
+     "source": "JAMA Internal Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jamainternmed.2024.3338"
+    }
+   ]
+  },
+  {
+   "label": "Taylor 2020",
+   "title": "Short-term and long-term feasibility, safety, and efficacy of high-intensity interval training in cardiac rehabilitation: the FITR heart study randomized clinical trial",
+   "authors": "Taylor JL, Holland DJ, Keating SE, Leveritt MD, Gomersall SR, Rowlands AV, et al",
+   "year": "2020",
+   "venue": "JAMA Cardiology",
+   "doi": "10.1001/jamacardio.2020.3511",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565584"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Short-term and long-term feasibility, safety, and efficacy of high-intensity interval training in cardiac rehabilitation: the FITR heart study randomized clinical trial",
+     "year": "2020",
+     "source": "JAMA Cardiology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1001/jamacardio.2020.3511"
+    }
+   ]
+  },
+  {
+   "label": "Xu 2024",
+   "title": "The effectiveness of remote exercise rehabilitation based on the \"sceip\" model in homebound patients with coronary heart disease: randomized controlled trial",
+   "authors": "Xu D, Xu D, Wei L, Bao Z, Liao S, Zhang X",
+   "year": "2024",
+   "venue": "Journal of Medical Internet Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "28513478",
+    "DOI": "10.2196/56552"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effectiveness of remote exercise rehabilitation based on the \"sceip\" model in homebound patients with coronary heart disease: randomized controlled trial",
+     "year": "2024",
+     "source": "Journal of Medical Internet Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "da Cruz 2021",
+   "title": "A randomized, controlled, crossover trial of virtual reality in maintenance cardiovascular rehabilitation in a low-resource setting: impact on adherence, motivation, and engagement",
+   "authors": "da Cruz MA, Ricci-Vitor AL, Borges GLB, da Silva PF, Turri-Silva N, Takahashi C, et al",
+   "year": "2021",
+   "venue": "Physical Therapy",
+   "doi": "10.1093/ptj/pzab071",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565550"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized, controlled, crossover trial of virtual reality in maintenance cardiovascular rehabilitation in a low-resource setting: impact on adherence, motivation, and engagement",
+     "year": "2021",
+     "source": "Physical Therapy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/ptj/pzab071"
+    }
+   ]
+  },
+  {
+   "label": "Oldridge 1983",
+   "title": "Improving patient compliance in cardiac exercise rehabilitation: effects of written agreement and self-monitoring",
+   "authors": "Oldridge NB, Jones NL",
+   "year": "1983",
+   "venue": "Journal of Cardiac Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3186974"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Improving patient compliance in cardiac exercise rehabilitation: effects of written agreement and self-monitoring",
+     "year": "1983",
+     "source": "Journal of Cardiac Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Gulick 2021",
+   "title": "Effect of a virtual reality-enhanced exercise and education intervention on patient engagement and learning in cardiac rehabilitation: randomized controlled trial",
+   "authors": "Gulick V, Graves D, Ames S, Krishnamani PP",
+   "year": "2021",
+   "venue": "Journal of Medical Internet Research",
+   "doi": "10.2196/23882",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565564"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of a virtual reality-enhanced exercise and education intervention on patient engagement and learning in cardiac rehabilitation: randomized controlled trial",
+     "year": "2021",
+     "source": "Journal of Medical Internet Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.2196/23882"
+    }
+   ]
+  },
+  {
+   "label": "Rosario 2018",
+   "title": "Evaluation of an mHealth-based adjunct to outpatient cardiac rehabilitation",
+   "authors": "Rosario MB, Lovell NH, Fildes J, Holgate K, Yu J, Ferry C, et al",
+   "year": "2018",
+   "venue": "IEEE Journal of Biomedical and Health Informatics",
+   "doi": "10.1109/JBHI.2017.2782209",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565578"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Evaluation of an mHealth-based adjunct to outpatient cardiac rehabilitation",
+     "year": "2018",
+     "source": "IEEE Journal of Biomedical and Health Informatics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1109/JBHI.2017.2782209"
+    }
+   ]
+  },
+  {
+   "label": "Fukuta 2023",
+   "title": "Effects of real-time remote cardiac rehabilitation on exercise capacity and quality of life: a quasi-randomised controlled trial",
+   "authors": "Fukuta Y, Arizono S, Tanaka S, Kawaguchi T, Tsugita N, Fuseya T, et al",
+   "year": "2023",
+   "venue": "BMC Geriatrics",
+   "doi": "10.1186/s12877-023-04113-8",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26565558"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of real-time remote cardiac rehabilitation on exercise capacity and quality of life: a quasi-randomised controlled trial",
+     "year": "2023",
+     "source": "BMC Geriatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12877-023-04113-8"
+    }
+   ]
+  }
+ ]
+}

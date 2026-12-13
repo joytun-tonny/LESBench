@@ -1,0 +1,8 @@
+# never commit keys or trial texts
+api_keys.local.json
+data/*/paper_texts.json
+# local runs and run packages
+runs/
+laptop_*/
+__pycache__/
+*.pyc

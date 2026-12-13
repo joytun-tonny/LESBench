@@ -1,0 +1,11 @@
+{
+ "review_id": "review8",
+ "cases": [
+  {
+   "thread_id": "CR-adverse_events",
+   "version": "pub4",
+   "kind": "row_without_tier",
+   "note": "pub4 SoF prints an 'Adverse events' row stating that no included study reported it, with no GRADE rating."
+  }
+ ]
+}

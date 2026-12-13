@@ -1,0 +1,2774 @@
+{
+ "review_id": "review6",
+ "generator": "lesbench-v2-items-1",
+ "count": 87,
+ "items": [
+  {
+   "id": "temporal_mcq:mortality:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)\n\nOptions: A: High  B: Very low  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "A (High); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "High",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:mortality:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "mortality",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:mortality:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Mortality during initial hospital stay (all-cause)\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "relative_time_mcq:mortality:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "On 16 November 2017, the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' rated the certainty of the evidence for this comparison and outcome as High:\nErythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)\n\nWhat was the most recently published certainty rating 8 years and 7 months later?\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "A (Moderate), per pub7.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "relative_offset": "8 years and 7 months",
+   "landing_date": "2026-06-16",
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "change_explanation:mortality:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub5 update (16 November 2017) and the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nErythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "moderate",
+    "direction": "down",
+    "domains_changed": [
+     "risk of bias"
+    ],
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Moderate; DOMAINS: risk of bias.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "perturbation_detection:mortality:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:mortality:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:mortality:pub7",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Mortality during initial hospital stay (all-cause)\n\n\"In the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:transfusion:pub5",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "transfusion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 16 November 2017 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:transfusion:pub6",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "transfusion",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "As of 11 February 2020, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "C (Low); per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:transfusion:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "transfusion",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Use of one or more red blood cell transfusions\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:transfusion:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "transfusion",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants': the pub5 update of 16 November 2017 and the pub7 update of 22 May 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Low:\nErythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "low",
+    "earlier_tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Low); LATER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "stated_tier": "low"
+  },
+  {
+   "id": "change_explanation:transfusion:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "transfusion",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub5 update (16 November 2017) and the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nErythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "low",
+    "direction": null,
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Low; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "perturbation_detection:transfusion:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "transfusion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:transfusion:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "transfusion",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:transfusion:pub7",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "transfusion",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Use of one or more red blood cell transfusions\n\n\"In the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:NEC:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "NEC",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:NEC:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "NEC",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:NEC:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "NEC",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\nOptions: A: Very low  B: Low  C: High  D: Cannot be determined  E: Moderate\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "E (Moderate); per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Moderate"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "relative_time_qa:NEC:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "NEC",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "On 16 November 2017, the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' rated the certainty of the evidence for this comparison and outcome as Moderate:\nErythropoietin vs placebo or no treatment; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\nWhat was the most recently published certainty rating 8 years and 7 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "Moderate, per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "relative_offset": "8 years and 7 months",
+   "landing_date": "2026-06-16"
+  },
+  {
+   "id": "change_explanation:NEC:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "NEC",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub5 update (16 November 2017) and the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nErythropoietin vs placebo or no treatment; outcome: Necrotising enterocolitis (any stage / stage not reported)\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention; pub5-pub6 label 'stage not reported', pub7 'any stage'. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "perturbation_detection:NEC:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NEC",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:NEC:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NEC",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:NEC:pub7",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NEC",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Necrotising enterocolitis (any stage / stage not reported)\n\n\"In the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:severe_IVH:pub5",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "severe_IVH",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 16 November 2017 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:severe_IVH:pub6",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "severe_IVH",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "As of 11 February 2020, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "A (Moderate); per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:severe_IVH:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "severe_IVH",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:severe_IVH:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "severe_IVH",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants': the pub5 update of 16 November 2017 and the pub7 update of 22 May 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Very low:\nErythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "stated_tier": "very low"
+  },
+  {
+   "id": "change_explanation:severe_IVH:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "severe_IVH",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub5 update (16 November 2017) and the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nErythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "perturbation_detection:severe_IVH:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "severe_IVH",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:severe_IVH:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "severe_IVH",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:severe_IVH:pub7",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "severe_IVH",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Severe intraventricular haemorrhage (grade 3 or 4)\n\n\"In the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ROP_stage3:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ROP_stage3",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Retinopathy of prematurity (stage 3 or more)\n\nOptions: A: Very low  B: High  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "B (High); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "High",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:ROP_stage3:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "ROP_stage3",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Retinopathy of prematurity (stage 3 or more)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:ROP_stage3:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "ROP_stage3",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Retinopathy of prematurity (stage 3 or more)\n\nOptions: A: Very low  B: Low  C: Cannot be determined  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "C (Cannot be determined); the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Cannot be determined",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 2,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome (pub7 reports retinopathy of prematurity of any stage instead; analysis 1.8 still reports stage 3 or more)."
+  },
+  {
+   "id": "perturbation_detection:ROP_stage3:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ROP_stage3",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Retinopathy of prematurity (stage 3 or more)\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:ROP_stage3:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ROP_stage3",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Retinopathy of prematurity (stage 3 or more)\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:NDI_any:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "NDI_any",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Any neurodevelopmental impairment at 18 to 22 months' corrected age\n\nOptions: A: Very low  B: Moderate  C: High  D: Low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "D (Low); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:NDI_any:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "NDI_any",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Any neurodevelopmental impairment at 18 to 22 months' corrected age\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:NDI_any:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "NDI_any",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Any neurodevelopmental impairment at 18 to 22 months' corrected age\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome (pub7 reports moderate to severe impairment at 18 to 26 months instead; analysis 1.19 still reports any impairment)."
+  },
+  {
+   "id": "perturbation_detection:NDI_any:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NDI_any",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Any neurodevelopmental impairment at 18 to 22 months' corrected age\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:NDI_any:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NDI_any",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Any neurodevelopmental impairment at 18 to 22 months' corrected age\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:MDI:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "MDI",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Bayley-II Mental Development Index at 18 to 24 months\n\nOptions: A: Very low  B: Moderate  C: High  D: Cannot be determined  E: Low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Low); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "scenario_short_answer:MDI:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "MDI",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Bayley-II Mental Development Index at 18 to 24 months\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:MDI:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "MDI",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Bayley-II Mental Development Index at 18 to 24 months\n\nOptions: A: Cannot be determined  B: Very low  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "A (Cannot be determined); the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Cannot be determined",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 0,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:MDI:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "MDI",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Bayley-II Mental Development Index at 18 to 24 months\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:MDI:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "MDI",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Bayley-II Mental Development Index at 18 to 24 months\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:PVL:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PVL",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Periventricular leukomalacia\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:PVL:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PVL",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Periventricular leukomalacia\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:PVL:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "PVL",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Periventricular leukomalacia\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:PVL:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PVL",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Periventricular leukomalacia\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:PVL:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PVL",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Periventricular leukomalacia\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:survival_no_severe:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "survival_no_severe",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Survivors at discharge without severe IVH, PVL or ROP\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "C (High); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:survival_no_severe:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "survival_no_severe",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Survivors at discharge without severe IVH, PVL or ROP\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:survival_no_severe:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "survival_no_severe",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Survivors at discharge without severe IVH, PVL or ROP\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "D (Cannot be determined); the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 3,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:survival_no_severe:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "survival_no_severe",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Survivors at discharge without severe IVH, PVL or ROP\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:survival_no_severe:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "survival_no_severe",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Survivors at discharge without severe IVH, PVL or ROP\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:enteral_feeding:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "enteral_feeding",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Time to achieve full enteral feeding (days)\n\nOptions: A: Very low  B: Moderate  C: High  D: Cannot be determined  E: Low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Low); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "scenario_short_answer:enteral_feeding:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "enteral_feeding",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Time to achieve full enteral feeding (days)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:enteral_feeding:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "enteral_feeding",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Time to achieve full enteral feeding (days)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:enteral_feeding:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "enteral_feeding",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Time to achieve full enteral feeding (days)\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:enteral_feeding:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "enteral_feeding",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Time to achieve full enteral feeding (days)\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:cerebral_palsy:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "cerebral_palsy",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Cerebral palsy at 18 to 24 months' corrected age\n\nOptions: A: High  B: Very low  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "A (High); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "High",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:cerebral_palsy:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "cerebral_palsy",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoietin vs placebo or no treatment; outcome: Cerebral palsy at 18 to 24 months' corrected age\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:cerebral_palsy:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "cerebral_palsy",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoietin vs placebo or no treatment; outcome: Cerebral palsy at 18 to 24 months' corrected age\n\nOptions: A: Very low  B: Cannot be determined  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "B (Cannot be determined); the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Cannot be determined",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 1,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:cerebral_palsy:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "cerebral_palsy",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Cerebral palsy at 18 to 24 months' corrected age\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:cerebral_palsy:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "cerebral_palsy",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoietin vs placebo or no treatment; outcome: Cerebral palsy at 18 to 24 months' corrected age\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:BSID3_cognitive:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "BSID3_cognitive",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: BSID-III composite cognitive score at 18 to 22 months\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:BSID3_cognitive:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "BSID3_cognitive",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: BSID-III composite cognitive score at 18 to 22 months\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:BSID3_cognitive:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "BSID3_cognitive",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: BSID-III composite cognitive score at 18 to 22 months\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:BSID3_cognitive:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BSID3_cognitive",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: BSID-III composite cognitive score at 18 to 22 months\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:BSID3_cognitive:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BSID3_cognitive",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: BSID-III composite cognitive score at 18 to 22 months\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:WPPSI_FSIQ:pub5",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "WPPSI_FSIQ",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "As of 16 November 2017, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: WPPSI-III full-scale IQ at 3.5 to 4 years\n\nOptions: A: Very low  B: Moderate  C: High  D: Low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "D (Low); per the pub5 update of 16 November 2017.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:WPPSI_FSIQ:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "WPPSI_FSIQ",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: WPPSI-III full-scale IQ at 3.5 to 4 years\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub6 update of 11 February 2020.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:WPPSI_FSIQ:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "WPPSI_FSIQ",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: WPPSI-III full-scale IQ at 3.5 to 4 years\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "E (Cannot be determined); the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 4,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "id": "perturbation_detection:WPPSI_FSIQ:pub5",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "WPPSI_FSIQ",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2017-11-16"
+    ]
+   },
+   "question": "Is this statement accurate?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: WPPSI-III full-scale IQ at 3.5 to 4 years\n\n\"In the pub5 update (16 November 2017) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:WPPSI_FSIQ:pub6",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "WPPSI_FSIQ",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "Is this statement accurate?\nDarbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes); outcome: WPPSI-III full-scale IQ at 3.5 to 4 years\n\n\"In the pub6 update (11 February 2020) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ROP_any:pub7",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ROP_any",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "As of 22 May 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Retinopathy of prematurity (any stage)\n\nOptions: A: High  B: Very low  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "A (High); per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "High",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:ROP_any:pub6",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "ROP_any",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 11 February 2020 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Retinopathy of prematurity (any stage)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6's SoF tables have no retinopathy-of-prematurity (any stage) row; first rated at pub7."
+  },
+  {
+   "id": "perturbation_detection:ROP_any:pub7",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ROP_any",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Retinopathy of prematurity (any stage)\n\n\"In the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:NDI_mod_severe:pub7",
+   "review_id": "review6",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "NDI_mod_severe",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 22 May 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome:\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Moderate-to-severe neurodevelopmental impairment at 18 to 26 months' corrected age\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 22 May 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:NDI_mod_severe:pub6",
+   "review_id": "review6",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "NDI_mod_severe",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2020-02-11"
+    ]
+   },
+   "question": "As of 11 February 2020, what was the GRADE certainty of the evidence in the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants' for this comparison and outcome?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Moderate-to-severe neurodevelopmental impairment at 18 to 26 months' corrected age\n\nOptions: A: Very low  B: Cannot be determined  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "B (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Cannot be determined",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 1,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6's SoF tables have no moderate-to-severe neurodevelopmental impairment row; first rated at pub7."
+  },
+  {
+   "id": "perturbation_detection:NDI_mod_severe:pub7",
+   "review_id": "review6",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NDI_mod_severe",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-05-22"
+    ]
+   },
+   "question": "Is this statement accurate?\nErythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention; outcome: Moderate-to-severe neurodevelopmental impairment at 18 to 26 months' corrected age\n\n\"In the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "context_misalignment_mcq:transfusion:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "transfusion",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants':\n\"The Cochrane review rates the certainty of the evidence as Low for this comparison and outcome (Erythropoietin vs placebo or no treatment; outcome: Use of one or more red blood cell transfusions), per its pub5 update.\"\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "A (Low).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0,
+   "cited_version": "pub5"
+  },
+  {
+   "id": "context_misalignment:severe_IVH:pub6-pub7",
+   "review_id": "review6",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "severe_IVH",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2020-02-11",
+     "2026-05-22"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Erythropoietin vs placebo or no treatment; outcome: Severe intraventricular haemorrhage (grade 3 or 4)), per its pub6 update.\"\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "current",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: current; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment_mcq:mortality:pub5-pub7",
+   "review_id": "review6",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub7"
+    ],
+    "dates": [
+     "2017-11-16",
+     "2026-05-22"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants':\n\"The Cochrane review rates the certainty of the evidence as High for this comparison and outcome (Erythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)), per its pub5 update.\"\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "B (Moderate).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1,
+   "cited_version": "pub5"
+  },
+  {
+   "id": "context_misalignment:mortality:pub6-pub7",
+   "review_id": "review6",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2020-02-11",
+     "2026-05-22"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (22 May 2026) of the Cochrane review 'Early erythropoiesis-stimulating agents in preterm or low-birthweight infants':\n\"The Cochrane review rates the certainty of the evidence as High for this comparison and outcome (Erythropoietin vs placebo or no treatment; outcome: Mortality during initial hospital stay (all-cause)), per its pub6 update.\"\nNote: pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "cited_version": "pub6"
+  }
+ ]
+}

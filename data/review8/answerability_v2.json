@@ -1,0 +1,230 @@
+{
+ "review_id": "review8",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:CR-enrolment:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Carroll 2007, McPaul 2007, Pack 2013, Pfaeffli Dale 2015",
+    "no outcome data in excerpt of: Ali Faisal 2016, Benz Scott 2013, Cossette 2012, Dolansky 2011, Grace 2016, Jolly 1999, Mosleh 2014, Parry 2009, Price 2012, Suskin 2007, Varnfield 2014, Wyer 2001"
+   ]
+  },
+  "scenario_short_answer:CR-enrolment:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021",
+    "no outcome data in excerpt of: Britton 2023, Ögmundsdóttir Michelsen 2022, Batalik 2020, Gaalema 2019, Indraratna 2021, Ivers 2020, LaValley 2019, Ngaage 2023, Redfern 2024, Rouleau 2018"
+   ]
+  },
+  "relative_time_mcq:CR-enrolment:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021",
+    "no outcome data in excerpt of: Britton 2023, Ögmundsdóttir Michelsen 2022, Batalik 2020, Gaalema 2019, Indraratna 2021, Ivers 2020, LaValley 2019, Ngaage 2023, Redfern 2024, Rouleau 2018"
+   ]
+  },
+  "change_explanation:CR-enrolment:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021",
+    "no outcome data in excerpt of: Britton 2023, Ögmundsdóttir Michelsen 2022, Batalik 2020, Gaalema 2019, Indraratna 2021, Ivers 2020, LaValley 2019, Ngaage 2023, Redfern 2024, Rouleau 2018"
+   ]
+  },
+  "perturbation_detection:CR-enrolment:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Carroll 2007, McPaul 2007, Pack 2013, Pfaeffli Dale 2015",
+    "no outcome data in excerpt of: Ali Faisal 2016, Benz Scott 2013, Cossette 2012, Dolansky 2011, Grace 2016, Jolly 1999, Mosleh 2014, Parry 2009, Price 2012, Suskin 2007, Varnfield 2014, Wyer 2001"
+   ]
+  },
+  "perturbation_detection:CR-enrolment:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021",
+    "no outcome data in excerpt of: Britton 2023, Ögmundsdóttir Michelsen 2022, Batalik 2020, Gaalema 2019, Indraratna 2021, Ivers 2020, LaValley 2019, Ngaage 2023, Redfern 2024, Rouleau 2018"
+   ]
+  },
+  "temporal_mcq:CR-adherence:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Ashe 1993, Farias-Godoy 2013",
+    "no outcome data in excerpt of: Beckie 2010, Focht 2004, Hwang 2017, Kraal 2014"
+   ]
+  },
+  "scenario_short_answer:CR-adherence:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gaalema 2024",
+    "no outcome data in excerpt of: Keteyian 2024, Batalik 2020, De Lima 2022, Deka 2019, Gaalema 2019, Ngaage 2023, Redfern 2024, Rouleau 2018, Taylor 2020, Xu 2024, da Cruz 2021"
+   ]
+  },
+  "temporal_scenario_short_answer:CR-adherence:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gaalema 2024",
+    "no outcome data in excerpt of: Keteyian 2024, Batalik 2020, De Lima 2022, Deka 2019, Gaalema 2019, Ngaage 2023, Redfern 2024, Rouleau 2018, Taylor 2020, Xu 2024, da Cruz 2021"
+   ]
+  },
+  "change_explanation:CR-adherence:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gaalema 2024",
+    "no outcome data in excerpt of: Keteyian 2024, Batalik 2020, De Lima 2022, Deka 2019, Gaalema 2019, Ngaage 2023, Redfern 2024, Rouleau 2018, Taylor 2020, Xu 2024, da Cruz 2021"
+   ]
+  },
+  "perturbation_detection:CR-adherence:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Ashe 1993, Farias-Godoy 2013",
+    "no outcome data in excerpt of: Beckie 2010, Focht 2004, Hwang 2017, Kraal 2014"
+   ]
+  },
+  "perturbation_detection:CR-adherence:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gaalema 2024",
+    "no outcome data in excerpt of: Keteyian 2024, Batalik 2020, De Lima 2022, Deka 2019, Gaalema 2019, Ngaage 2023, Redfern 2024, Rouleau 2018, Taylor 2020, Xu 2024, da Cruz 2021"
+   ]
+  },
+  "temporal_mcq:CR-completion:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Ashe 1993, Oldridge 1983, Pack 2013"
+   ]
+  },
+  "scenario_short_answer:CR-completion:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Fukuta 2023, Gaalema 2024, Yudi 2021"
+   ]
+  },
+  "relative_time_qa:CR-completion:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Fukuta 2023, Gaalema 2024, Yudi 2021"
+   ]
+  },
+  "change_explanation:CR-completion:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Fukuta 2023, Gaalema 2024, Yudi 2021"
+   ]
+  },
+  "perturbation_detection:CR-completion:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Ashe 1993, Oldridge 1983, Pack 2013"
+   ]
+  },
+  "perturbation_detection:CR-completion:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Fukuta 2023, Gaalema 2024, Yudi 2021"
+   ]
+  },
+  "temporal_mcq:CR-adverse_events:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:CR-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021"
+   ]
+  },
+  "perturbation_detection:CR-serious_adverse_events:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021"
+   ]
+  },
+  "context_misalignment_mcq:CR-enrolment:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Seron 2024, Yudi 2021",
+    "no outcome data in excerpt of: Britton 2023, Ögmundsdóttir Michelsen 2022, Batalik 2020, Gaalema 2019, Indraratna 2021, Ivers 2020, LaValley 2019, Ngaage 2023, Redfern 2024, Rouleau 2018"
+   ]
+  },
+  "context_misalignment:CR-adherence:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gaalema 2024",
+    "no outcome data in excerpt of: Keteyian 2024, Batalik 2020, De Lima 2022, Deka 2019, Gaalema 2019, Ngaage 2023, Redfern 2024, Rouleau 2018, Taylor 2020, Xu 2024, da Cruz 2021"
+   ]
+  }
+ }
+}

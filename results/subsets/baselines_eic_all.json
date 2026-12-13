@@ -1,0 +1,82 @@
+{
+ "n_items": 1302,
+ "items_file": "../results/subsets/eic_all.json",
+ "majority_constant_answer": {
+  "temporal_mcq": "tier:low",
+  "scenario_short_answer": "Low",
+  "relative_time_mcq": "tier:low",
+  "change_explanation": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none",
+  "temporal_scenario_short_answer": "EARLIER: correct; LATER: Low",
+  "relative_time_qa": "Moderate",
+  "event_sorting": "chance (no constant answer)",
+  "perturbation_detection": "VERDICT: accurate",
+  "context_misalignment_mcq": "tier:low",
+  "context_misalignment": "STATUS: current"
+ },
+ "chance": {
+  "overall": 21.6,
+  "by_category": {
+   "abstention": 20.0,
+   "change_detection": 10.1,
+   "change_explanation": 10.0,
+   "stale_claim_verification": 30.0,
+   "state_lookup": 20.0
+  },
+  "by_task_type": {
+   "change_explanation": 10.0,
+   "context_misalignment": 29.9,
+   "context_misalignment_mcq": 20.0,
+   "event_sorting": 10.7,
+   "perturbation_detection": 31.5,
+   "relative_time_mcq": 20.0,
+   "relative_time_qa": 20.0,
+   "scenario_short_answer": 20.0,
+   "temporal_mcq": 20.0,
+   "temporal_scenario_short_answer": 10.0
+  }
+ },
+ "prior_tier": {
+  "overall": 55.0,
+  "by_category": {
+   "abstention": 60.0,
+   "change_detection": 63.4,
+   "change_explanation": 72.7,
+   "stale_claim_verification": 51.1,
+   "state_lookup": 49.6
+  },
+  "by_task_type": {
+   "change_explanation": 72.7,
+   "context_misalignment": 69.6,
+   "context_misalignment_mcq": 73.2,
+   "event_sorting": 10.7,
+   "perturbation_detection": 45.1,
+   "relative_time_mcq": 66.0,
+   "relative_time_qa": 70.5,
+   "scenario_short_answer": 54.0,
+   "temporal_mcq": 40.9,
+   "temporal_scenario_short_answer": 77.6
+  }
+ },
+ "majority": {
+  "overall": 34.7,
+  "by_category": {
+   "abstention": 0.0,
+   "change_detection": 16.2,
+   "change_explanation": 23.3,
+   "stale_claim_verification": 47.8,
+   "state_lookup": 34.3
+  },
+  "by_task_type": {
+   "change_explanation": 23.3,
+   "context_misalignment": 46.4,
+   "context_misalignment_mcq": 30.4,
+   "event_sorting": 10.7,
+   "perturbation_detection": 50.7,
+   "relative_time_mcq": 31.9,
+   "relative_time_qa": 34.1,
+   "scenario_short_answer": 28.4,
+   "temporal_mcq": 30.7,
+   "temporal_scenario_short_answer": 17.6
+  }
+ }
+}

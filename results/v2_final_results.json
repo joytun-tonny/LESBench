@@ -1,0 +1,3850 @@
+{
+ "status": "COMPLETE",
+ "scoring_policy": "LES-v2.0.2",
+ "prompt_version": "lesbench-v2-prompt-4",
+ "models": [
+  "claude-haiku-4.5",
+  "deepseek-v3.1",
+  "qwen3-235b-2507",
+  "gpt-5-mini"
+ ],
+ "runs_per_item": 3,
+ "n_items": 1409,
+ "provenance": {
+  "answers": "results/responses (released answers)",
+  "manifest_sha256": "84a6a5eacbba6f16f2e44b1692315a969c306682d50351d9f23b5a0d099791fc",
+  "scorer_sha256": "d8b9d267027c842154b01ebd7ac00ff93285c81df4422dc4bc5f7de69d9db254",
+  "degenerate_rule_sha256": "4a16359cf616d55b1b0fbdf0f30454295c11fafecca3de6e2b96179319d8473d",
+  "bootstrap": {
+   "B": 10000,
+   "seed": 20261126
+  },
+  "logs": {
+   "parametric/claude-haiku-4.5/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "705bce0d98bd7e481f42f64074cdd40e7ebe933312ddcd6413197035b0c28f83"
+   },
+   "parametric/claude-haiku-4.5/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "7046cc81b260b8f8c81439e84dd57d2f89c2b096fc4fbb02984942b8a099a0df"
+   },
+   "parametric/claude-haiku-4.5/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "80f3ef0c8cb6fd15d4d1f8b3d3af7694815ce875cfb5fed615f6addcf873cd89"
+   },
+   "parametric/deepseek-v3.1/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "fadfe51bb53a6815fc859c1eb158d7950c874873066923cfa9f2ced9cf6f45d2"
+   },
+   "parametric/deepseek-v3.1/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "5f02f2f37e0bd1a5ca124b8595226c8018b045550aae2741c10c0dbd11c06620"
+   },
+   "parametric/deepseek-v3.1/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "bbed310d8f8a7a9da5ab6a767eed0541e8a49101c8d172dfa1b5fcb31588ea2c"
+   },
+   "parametric/qwen3-235b-2507/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "5fae4203ce17c77d15f72116deb5598e6e3e09c5735c69006d5c305fd68ac57c"
+   },
+   "parametric/qwen3-235b-2507/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "3fb7d11ad4a7b361cee832b6b5807c951468ce587a52499200db173e0df44505"
+   },
+   "parametric/qwen3-235b-2507/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "9c792bd3a3a7112990119e1727e56b04824b21efc3b59efed323f80991ce3826"
+   },
+   "parametric/gpt-5-mini/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "28e9b30c149c03b5037dd5f0b05e8439ee0eed81f6ed4f18a351dadf15d11536"
+   },
+   "parametric/gpt-5-mini/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "eeeeb5d3ebb15648fb77607595f72c31da6546464287ea20db4206ed19a08da0"
+   },
+   "parametric/gpt-5-mini/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "a9a5bf847239da52f27885c2b02ea4e5bbd456368c252455772f1da82df33f50"
+   },
+   "gold/claude-haiku-4.5/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "9264f9a8878241a022212f253bb04fae91d5d2de6b4fe721c596fc8aab60126b"
+   },
+   "gold/claude-haiku-4.5/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "79beea8c58b046eee5c22f8871419f52c023d40d38f1fe0741cc8b80125cea28"
+   },
+   "gold/claude-haiku-4.5/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "8040363063b238d10299c1bcc69c6ddcda579f9dc7427b6e3eb55ac565a8190a"
+   },
+   "gold/deepseek-v3.1/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "62090ebd9b8adb380f0a79b21edb22e30ddbdf189e42c5b1a59f752740e3d218"
+   },
+   "gold/deepseek-v3.1/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "b30415b44368fa9cce87aac98cb6111d9123f412f357903f2182e0f43a9b5eef"
+   },
+   "gold/deepseek-v3.1/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "5e06ad27c0ab2cfae9e8d75a2802f6004aac99d77e35d2c9bdabd8bf86d841b8"
+   },
+   "gold/qwen3-235b-2507/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "fbce41f0017b7344edda9386c0d753c1fd0fef9edcd2e489cadc62e50b42471a"
+   },
+   "gold/qwen3-235b-2507/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "0f880788d921cb5332b37c226ba7feac5f841710fb7cf728d7e7aed5e1c0674a"
+   },
+   "gold/qwen3-235b-2507/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "3c1ef8fa0b17550aa77f4d73899700514ef9712c6cab0d4f06b2f97320c149f7"
+   },
+   "gold/gpt-5-mini/run1": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "0c7666f42d57691c58a0de95313d4ea0d2f5b4c1677c87e4f4e644550d8bab9a"
+   },
+   "gold/gpt-5-mini/run2": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "53d35059f79eb9e96bb3f0c6f54a82ee9898da0ce96eaa5565c84cc818ec3361"
+   },
+   "gold/gpt-5-mini/run3": {
+    "items answered": 1409,
+    "items missing": 0,
+    "file_present": true,
+    "file_sha256": "8d2cb14b1e2c471cda23d421112615c8f48c8ca5df78176158e76e1a6d52f567"
+   }
+  }
+ },
+ "missing_answers": {},
+ "broken_generations": [],
+ "settings": {
+  "parametric": {
+   "by_group": {
+    "overall": {
+     "pooled": 22.8,
+     "claude-haiku-4.5": {
+      "mean": 18.0,
+      "min": 18.0,
+      "max": 18.0,
+      "runs": [
+       18.0,
+       18.0,
+       18.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 28.5,
+      "min": 27.9,
+      "max": 29.1,
+      "runs": [
+       28.5,
+       29.1,
+       27.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 28.8,
+      "min": 28.6,
+      "max": 29.1,
+      "runs": [
+       28.6,
+       29.1,
+       28.8
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 15.8,
+      "min": 15.0,
+      "max": 16.6,
+      "runs": [
+       15.8,
+       16.6,
+       15.0
+      ]
+     }
+    },
+    "state_lookup": {
+     "pooled": 22.1,
+     "claude-haiku-4.5": {
+      "mean": 7.5,
+      "min": 7.5,
+      "max": 7.5,
+      "runs": [
+       7.5,
+       7.5,
+       7.5
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 30.0,
+      "min": 29.1,
+      "max": 30.7,
+      "runs": [
+       30.1,
+       30.7,
+       29.1
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 34.4,
+      "min": 33.9,
+      "max": 35.2,
+      "runs": [
+       34.1,
+       35.2,
+       33.9
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 16.7,
+      "min": 15.7,
+      "max": 17.9,
+      "runs": [
+       15.7,
+       17.9,
+       16.5
+      ]
+     }
+    },
+    "change_detection": {
+     "pooled": 13.3,
+     "claude-haiku-4.5": {
+      "mean": 0.9,
+      "min": 0.9,
+      "max": 0.9,
+      "runs": [
+       0.9,
+       0.9,
+       0.9
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 23.5,
+      "min": 20.4,
+      "max": 25.0,
+      "runs": [
+       25.0,
+       25.0,
+       20.4
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 17.6,
+      "min": 15.7,
+      "max": 19.4,
+      "runs": [
+       19.4,
+       15.7,
+       17.6
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 11.1,
+      "min": 9.3,
+      "max": 13.0,
+      "runs": [
+       13.0,
+       11.1,
+       9.3
+      ]
+     }
+    },
+    "change_explanation": {
+     "pooled": 9.6,
+     "claude-haiku-4.5": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "runs": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 20.3,
+      "min": 18.8,
+      "max": 22.2,
+      "runs": [
+       18.8,
+       22.2,
+       19.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 17.2,
+      "min": 16.5,
+      "max": 18.2,
+      "runs": [
+       18.2,
+       16.5,
+       17.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 0.8,
+      "min": 0.6,
+      "max": 1.1,
+      "runs": [
+       0.6,
+       1.1,
+       0.6
+      ]
+     }
+    },
+    "stale_claim_verification": {
+     "pooled": 25.3,
+     "claude-haiku-4.5": {
+      "mean": 28.6,
+      "min": 28.5,
+      "max": 28.7,
+      "runs": [
+       28.5,
+       28.5,
+       28.7
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 29.5,
+      "min": 29.1,
+      "max": 29.9,
+      "runs": [
+       29.1,
+       29.5,
+       29.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 29.6,
+      "min": 28.5,
+      "max": 30.2,
+      "runs": [
+       28.5,
+       30.2,
+       30.1
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 13.5,
+      "min": 12.5,
+      "max": 14.4,
+      "runs": [
+       13.6,
+       14.4,
+       12.5
+      ]
+     }
+    },
+    "abstention": {
+     "pooled": 49.4,
+     "claude-haiku-4.5": {
+      "mean": 71.6,
+      "min": 71.6,
+      "max": 71.6,
+      "runs": [
+       71.6,
+       71.6,
+       71.6
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 36.7,
+      "min": 34.1,
+      "max": 39.8,
+      "runs": [
+       39.8,
+       36.4,
+       34.1
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 29.2,
+      "min": 28.4,
+      "max": 29.5,
+      "runs": [
+       29.5,
+       28.4,
+       29.5
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 60.2,
+      "min": 58.0,
+      "max": 62.5,
+      "runs": [
+       62.5,
+       60.2,
+       58.0
+      ]
+     }
+    },
+    "v1 reviews": {
+     "pooled": 22.4,
+     "claude-haiku-4.5": {
+      "mean": 14.2,
+      "min": 14.2,
+      "max": 14.2,
+      "runs": [
+       14.2,
+       14.2,
+       14.2
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 28.4,
+      "min": 27.5,
+      "max": 29.2,
+      "runs": [
+       27.5,
+       28.5,
+       29.2
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 29.7,
+      "min": 29.4,
+      "max": 29.9,
+      "runs": [
+       29.4,
+       29.6,
+       29.9
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 17.3,
+      "min": 15.6,
+      "max": 18.6,
+      "runs": [
+       17.9,
+       18.6,
+       15.6
+      ]
+     }
+    },
+    "new reviews": {
+     "pooled": 23.0,
+     "claude-haiku-4.5": {
+      "mean": 20.6,
+      "min": 20.5,
+      "max": 20.6,
+      "runs": [
+       20.5,
+       20.5,
+       20.6
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 28.6,
+      "min": 27.0,
+      "max": 29.5,
+      "runs": [
+       29.2,
+       29.5,
+       27.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 28.3,
+      "min": 28.0,
+      "max": 28.8,
+      "runs": [
+       28.0,
+       28.8,
+       28.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 14.8,
+      "min": 14.3,
+      "max": 15.3,
+      "runs": [
+       14.3,
+       15.3,
+       14.7
+      ]
+     }
+    },
+    "review1": {
+     "pooled": 24.7,
+     "claude-haiku-4.5": {
+      "mean": 11.1,
+      "min": 11.1,
+      "max": 11.1,
+      "runs": [
+       11.1,
+       11.1,
+       11.1
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 32.8,
+      "min": 31.6,
+      "max": 33.6,
+      "runs": [
+       31.6,
+       33.0,
+       33.6
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 35.7,
+      "min": 34.5,
+      "max": 36.5,
+      "runs": [
+       34.5,
+       36.5,
+       36.2
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 19.4,
+      "min": 17.1,
+      "max": 20.8,
+      "runs": [
+       20.2,
+       20.8,
+       17.1
+      ]
+     }
+    },
+    "review2": {
+     "pooled": 22.0,
+     "claude-haiku-4.5": {
+      "mean": 19.1,
+      "min": 19.1,
+      "max": 19.1,
+      "runs": [
+       19.1,
+       19.1,
+       19.1
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 28.5,
+      "min": 27.3,
+      "max": 29.1,
+      "runs": [
+       27.3,
+       29.1,
+       29.1
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 23.3,
+      "min": 21.8,
+      "max": 24.5,
+      "runs": [
+       24.5,
+       21.8,
+       23.6
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 17.0,
+      "min": 14.5,
+      "max": 19.1,
+      "runs": [
+       19.1,
+       17.3,
+       14.5
+      ]
+     }
+    },
+    "review3": {
+     "pooled": 15.4,
+     "claude-haiku-4.5": {
+      "mean": 19.1,
+      "min": 19.1,
+      "max": 19.1,
+      "runs": [
+       19.1,
+       19.1,
+       19.1
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 14.5,
+      "min": 13.6,
+      "max": 15.5,
+      "runs": [
+       14.5,
+       13.6,
+       15.5
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 16.7,
+      "min": 15.5,
+      "max": 18.2,
+      "runs": [
+       18.2,
+       15.5,
+       16.4
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 11.2,
+      "min": 9.1,
+      "max": 12.7,
+      "runs": [
+       9.1,
+       12.7,
+       11.8
+      ]
+     }
+    },
+    "review4": {
+     "pooled": 23.0,
+     "claude-haiku-4.5": {
+      "mean": 18.5,
+      "min": 18.4,
+      "max": 18.8,
+      "runs": [
+       18.4,
+       18.4,
+       18.8
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 27.8,
+      "min": 26.5,
+      "max": 29.4,
+      "runs": [
+       29.4,
+       26.5,
+       27.3
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 28.8,
+      "min": 27.8,
+      "max": 30.6,
+      "runs": [
+       28.2,
+       27.8,
+       30.6
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 16.7,
+      "min": 16.3,
+      "max": 17.6,
+      "runs": [
+       16.3,
+       17.6,
+       16.3
+      ]
+     }
+    },
+    "review5": {
+     "pooled": 16.1,
+     "claude-haiku-4.5": {
+      "mean": 16.3,
+      "min": 16.3,
+      "max": 16.3,
+      "runs": [
+       16.3,
+       16.3,
+       16.3
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 19.3,
+      "min": 16.3,
+      "max": 22.2,
+      "runs": [
+       19.3,
+       22.2,
+       16.3
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 20.7,
+      "min": 20.0,
+      "max": 22.2,
+      "runs": [
+       20.0,
+       22.2,
+       20.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 8.1,
+      "min": 7.4,
+      "max": 8.9,
+      "runs": [
+       8.1,
+       8.9,
+       7.4
+      ]
+     }
+    },
+    "review6": {
+     "pooled": 24.7,
+     "claude-haiku-4.5": {
+      "mean": 26.4,
+      "min": 26.4,
+      "max": 26.4,
+      "runs": [
+       26.4,
+       26.4,
+       26.4
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 28.4,
+      "min": 27.6,
+      "max": 29.9,
+      "runs": [
+       27.6,
+       29.9,
+       27.6
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 27.6,
+      "min": 25.3,
+      "max": 29.9,
+      "runs": [
+       25.3,
+       29.9,
+       27.6
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 16.5,
+      "min": 13.8,
+      "max": 18.4,
+      "runs": [
+       18.4,
+       13.8,
+       17.2
+      ]
+     }
+    },
+    "review7": {
+     "pooled": 15.7,
+     "claude-haiku-4.5": {
+      "mean": 16.7,
+      "min": 16.7,
+      "max": 16.7,
+      "runs": [
+       16.7,
+       16.7,
+       16.7
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 17.0,
+      "min": 14.6,
+      "max": 18.8,
+      "runs": [
+       18.8,
+       14.6,
+       17.7
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 17.0,
+      "min": 15.6,
+      "max": 18.8,
+      "runs": [
+       18.8,
+       15.6,
+       16.7
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 12.2,
+      "min": 10.4,
+      "max": 13.5,
+      "runs": [
+       10.4,
+       13.5,
+       12.5
+      ]
+     }
+    },
+    "review8": {
+     "pooled": 19.2,
+     "claude-haiku-4.5": {
+      "mean": 8.7,
+      "min": 8.7,
+      "max": 8.7,
+      "runs": [
+       8.7,
+       8.7,
+       8.7
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 30.4,
+      "min": 26.1,
+      "max": 34.8,
+      "runs": [
+       30.4,
+       34.8,
+       26.1
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 26.1,
+      "min": 21.7,
+      "max": 30.4,
+      "runs": [
+       30.4,
+       26.1,
+       21.7
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 11.6,
+      "min": 8.7,
+      "max": 13.0,
+      "runs": [
+       13.0,
+       13.0,
+       8.7
+      ]
+     }
+    },
+    "review9": {
+     "pooled": 30.8,
+     "claude-haiku-4.5": {
+      "mean": 32.7,
+      "min": 32.7,
+      "max": 32.7,
+      "runs": [
+       32.7,
+       32.7,
+       32.7
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 34.0,
+      "min": 29.9,
+      "max": 41.1,
+      "runs": [
+       30.8,
+       41.1,
+       29.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 30.5,
+      "min": 26.2,
+      "max": 32.7,
+      "runs": [
+       32.7,
+       32.7,
+       26.2
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 26.2,
+      "min": 25.2,
+      "max": 27.1,
+      "runs": [
+       25.2,
+       26.2,
+       27.1
+      ]
+     }
+    },
+    "review10": {
+     "pooled": 28.3,
+     "claude-haiku-4.5": {
+      "mean": 20.0,
+      "min": 20.0,
+      "max": 20.0,
+      "runs": [
+       20.0,
+       20.0,
+       20.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 42.1,
+      "min": 40.0,
+      "max": 44.8,
+      "runs": [
+       44.8,
+       41.4,
+       40.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 40.9,
+      "min": 39.3,
+      "max": 42.1,
+      "runs": [
+       39.3,
+       42.1,
+       41.4
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 10.3,
+      "min": 9.0,
+      "max": 11.7,
+      "runs": [
+       9.0,
+       11.7,
+       10.3
+      ]
+     }
+    },
+    "task:change_explanation": {
+     "pooled": 9.6,
+     "claude-haiku-4.5": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "runs": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 20.3,
+      "min": 18.8,
+      "max": 22.2,
+      "runs": [
+       18.8,
+       22.2,
+       19.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 17.2,
+      "min": 16.5,
+      "max": 18.2,
+      "runs": [
+       18.2,
+       16.5,
+       17.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 0.8,
+      "min": 0.6,
+      "max": 1.1,
+      "runs": [
+       0.6,
+       1.1,
+       0.6
+      ]
+     }
+    },
+    "task:context_misalignment": {
+     "pooled": 23.1,
+     "claude-haiku-4.5": {
+      "mean": 5.4,
+      "min": 5.4,
+      "max": 5.4,
+      "runs": [
+       5.4,
+       5.4,
+       5.4
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 35.1,
+      "min": 28.6,
+      "max": 42.9,
+      "runs": [
+       42.9,
+       33.9,
+       28.6
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 29.8,
+      "min": 26.8,
+      "max": 33.9,
+      "runs": [
+       26.8,
+       33.9,
+       28.6
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 22.0,
+      "min": 19.6,
+      "max": 23.2,
+      "runs": [
+       23.2,
+       23.2,
+       19.6
+      ]
+     }
+    },
+    "task:context_misalignment_mcq": {
+     "pooled": 8.9,
+     "claude-haiku-4.5": {
+      "mean": 5.4,
+      "min": 5.4,
+      "max": 5.4,
+      "runs": [
+       5.4,
+       5.4,
+       5.4
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 14.9,
+      "min": 12.5,
+      "max": 17.9,
+      "runs": [
+       14.3,
+       12.5,
+       17.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 7.1,
+      "min": 7.1,
+      "max": 7.1,
+      "runs": [
+       7.1,
+       7.1,
+       7.1
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 8.3,
+      "min": 7.1,
+      "max": 10.7,
+      "runs": [
+       7.1,
+       10.7,
+       7.1
+      ]
+     }
+    },
+    "task:event_sorting": {
+     "pooled": 15.9,
+     "claude-haiku-4.5": {
+      "mean": 4.3,
+      "min": 4.3,
+      "max": 4.3,
+      "runs": [
+       4.3,
+       4.3,
+       4.3
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 18.8,
+      "min": 13.0,
+      "max": 21.7,
+      "runs": [
+       21.7,
+       21.7,
+       13.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 20.3,
+      "min": 13.0,
+      "max": 26.1,
+      "runs": [
+       26.1,
+       13.0,
+       21.7
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 20.3,
+      "min": 13.0,
+      "max": 30.4,
+      "runs": [
+       30.4,
+       17.4,
+       13.0
+      ]
+     }
+    },
+    "task:perturbation_detection": {
+     "pooled": 27.8,
+     "claude-haiku-4.5": {
+      "mean": 34.9,
+      "min": 34.8,
+      "max": 35.0,
+      "runs": [
+       34.8,
+       34.8,
+       35.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 30.7,
+      "min": 29.3,
+      "max": 31.7,
+      "runs": [
+       29.3,
+       31.2,
+       31.7
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 32.6,
+      "min": 31.7,
+      "max": 33.3,
+      "runs": [
+       31.7,
+       32.9,
+       33.3
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 13.0,
+      "min": 12.2,
+      "max": 13.7,
+      "runs": [
+       13.2,
+       13.7,
+       12.2
+      ]
+     }
+    },
+    "task:relative_time_mcq": {
+     "pooled": 20.0,
+     "claude-haiku-4.5": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "runs": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 27.7,
+      "min": 23.4,
+      "max": 31.9,
+      "runs": [
+       27.7,
+       23.4,
+       31.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 44.0,
+      "min": 40.4,
+      "max": 48.9,
+      "runs": [
+       48.9,
+       40.4,
+       42.6
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 8.5,
+      "min": 6.4,
+      "max": 10.6,
+      "runs": [
+       10.6,
+       8.5,
+       6.4
+      ]
+     }
+    },
+    "task:relative_time_qa": {
+     "pooled": 20.3,
+     "claude-haiku-4.5": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "runs": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 18.2,
+      "min": 13.6,
+      "max": 22.7,
+      "runs": [
+       13.6,
+       22.7,
+       18.2
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 61.4,
+      "min": 54.5,
+      "max": 68.2,
+      "runs": [
+       61.4,
+       68.2,
+       54.5
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 1.5,
+      "min": 0.0,
+      "max": 2.3,
+      "runs": [
+       0.0,
+       2.3,
+       2.3
+      ]
+     }
+    },
+    "task:scenario_short_answer": {
+     "pooled": 25.0,
+     "claude-haiku-4.5": {
+      "mean": 21.1,
+      "min": 21.1,
+      "max": 21.1,
+      "runs": [
+       21.1,
+       21.1,
+       21.1
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 28.3,
+      "min": 27.9,
+      "max": 28.7,
+      "runs": [
+       28.3,
+       28.7,
+       27.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 28.6,
+      "min": 27.9,
+      "max": 29.1,
+      "runs": [
+       28.7,
+       29.1,
+       27.9
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 22.0,
+      "min": 21.1,
+      "max": 22.7,
+      "runs": [
+       21.1,
+       22.3,
+       22.7
+      ]
+     }
+    },
+    "task:temporal_mcq": {
+     "pooled": 29.4,
+     "claude-haiku-4.5": {
+      "mean": 19.0,
+      "min": 19.0,
+      "max": 19.0,
+      "runs": [
+       19.0,
+       19.0,
+       19.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 36.3,
+      "min": 33.3,
+      "max": 38.4,
+      "runs": [
+       38.4,
+       37.2,
+       33.3
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 31.8,
+      "min": 30.2,
+      "max": 32.9,
+      "runs": [
+       30.2,
+       32.2,
+       32.9
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 30.6,
+      "min": 29.1,
+      "max": 32.6,
+      "runs": [
+       30.2,
+       32.6,
+       29.1
+      ]
+     }
+    },
+    "task:temporal_scenario_short_answer": {
+     "pooled": 12.5,
+     "claude-haiku-4.5": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "runs": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 24.7,
+      "min": 22.4,
+      "max": 25.9,
+      "runs": [
+       25.9,
+       25.9,
+       22.4
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 16.9,
+      "min": 16.5,
+      "max": 17.6,
+      "runs": [
+       17.6,
+       16.5,
+       16.5
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 8.6,
+      "min": 8.2,
+      "max": 9.4,
+      "runs": [
+       8.2,
+       9.4,
+       8.2
+      ]
+     }
+    }
+   },
+   "n_items": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "change_detection": 108,
+    "change_explanation": 176,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "v1 reviews": 571,
+    "new reviews": 838,
+    "review1": 351,
+    "review2": 110,
+    "review3": 110,
+    "review4": 245,
+    "review5": 135,
+    "review6": 87,
+    "review7": 96,
+    "review8": 23,
+    "review9": 107,
+    "review10": 145,
+    "task:change_explanation": 176,
+    "task:context_misalignment": 56,
+    "task:context_misalignment_mcq": 56,
+    "task:event_sorting": 23,
+    "task:perturbation_detection": 417,
+    "task:relative_time_mcq": 47,
+    "task:relative_time_qa": 44,
+    "task:scenario_short_answer": 247,
+    "task:temporal_mcq": 258,
+    "task:temporal_scenario_short_answer": 85
+   },
+   "change_explanation_balanced": {
+    "claude-haiku-4.5": {
+     "changed": 0.0,
+     "unchanged": 0.0,
+     "balanced": 0.0
+    },
+    "deepseek-v3.1": {
+     "changed": 13.9,
+     "unchanged": 22.7,
+     "balanced": 18.3
+    },
+    "qwen3-235b-2507": {
+     "changed": 6.2,
+     "unchanged": 21.4,
+     "balanced": 13.8
+    },
+    "gpt-5-mini": {
+     "changed": 0.0,
+     "unchanged": 1.0,
+     "balanced": 0.5
+    },
+    "pooled": {
+     "changed": 5.0,
+     "unchanged": 11.3,
+     "balanced": 8.1
+    },
+    "n_changed": 48,
+    "n_unchanged": 128
+   },
+   "run_agreement": {
+    "claude-haiku-4.5": 99.9,
+    "deepseek-v3.1": 71.8,
+    "qwen3-235b-2507": 78.0,
+    "gpt-5-mini": 86.2
+   }
+  },
+  "gold": {
+   "by_group": {
+    "overall": {
+     "pooled": 99.8,
+     "claude-haiku-4.5": {
+      "mean": 99.9,
+      "min": 99.9,
+      "max": 99.9,
+      "runs": [
+       99.9,
+       99.9,
+       99.9
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.5,
+      "min": 99.4,
+      "max": 99.5,
+      "runs": [
+       99.5,
+       99.4,
+       99.5
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.9,
+      "min": 99.8,
+      "max": 99.9,
+      "runs": [
+       99.9,
+       99.8,
+       99.9
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "state_lookup": {
+     "pooled": 99.7,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 98.8,
+      "min": 98.4,
+      "max": 99.2,
+      "runs": [
+       98.8,
+       98.4,
+       99.2
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.9,
+      "min": 99.8,
+      "max": 100.0,
+      "runs": [
+       99.8,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "change_detection": {
+     "pooled": 99.9,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.7,
+      "min": 99.1,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       99.1,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "change_explanation": {
+     "pooled": 99.9,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.8,
+      "min": 99.4,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       99.4
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.6,
+      "min": 99.4,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       99.4,
+       99.4
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "stale_claim_verification": {
+     "pooled": 99.8,
+     "claude-haiku-4.5": {
+      "mean": 99.6,
+      "min": 99.6,
+      "max": 99.6,
+      "runs": [
+       99.6,
+       99.6,
+       99.6
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.7,
+      "min": 99.6,
+      "max": 99.8,
+      "runs": [
+       99.8,
+       99.8,
+       99.6
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.9,
+      "min": 99.8,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       99.8,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "abstention": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "v1 reviews": {
+     "pooled": 99.7,
+     "claude-haiku-4.5": {
+      "mean": 99.8,
+      "min": 99.8,
+      "max": 99.8,
+      "runs": [
+       99.8,
+       99.8,
+       99.8
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.2,
+      "min": 99.1,
+      "max": 99.3,
+      "runs": [
+       99.3,
+       99.1,
+       99.3
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.7,
+      "min": 99.5,
+      "max": 99.8,
+      "runs": [
+       99.8,
+       99.5,
+       99.8
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "new reviews": {
+     "pooled": 99.9,
+     "claude-haiku-4.5": {
+      "mean": 99.9,
+      "min": 99.9,
+      "max": 99.9,
+      "runs": [
+       99.9,
+       99.9,
+       99.9
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.6,
+      "min": 99.5,
+      "max": 99.6,
+      "runs": [
+       99.6,
+       99.5,
+       99.6
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review1": {
+     "pooled": 99.7,
+     "claude-haiku-4.5": {
+      "mean": 99.7,
+      "min": 99.7,
+      "max": 99.7,
+      "runs": [
+       99.7,
+       99.7,
+       99.7
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.2,
+      "min": 99.1,
+      "max": 99.4,
+      "runs": [
+       99.1,
+       99.1,
+       99.4
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.8,
+      "min": 99.7,
+      "max": 100.0,
+      "runs": [
+       99.7,
+       99.7,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review2": {
+     "pooled": 99.4,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 98.5,
+      "min": 98.2,
+      "max": 99.1,
+      "runs": [
+       99.1,
+       98.2,
+       98.2
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.1,
+      "min": 98.2,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       98.2,
+       99.1
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review3": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review4": {
+     "pooled": 99.9,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.6,
+      "min": 99.2,
+      "max": 100.0,
+      "runs": [
+       99.2,
+       99.6,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review5": {
+     "pooled": 99.7,
+     "claude-haiku-4.5": {
+      "mean": 99.3,
+      "min": 99.3,
+      "max": 99.3,
+      "runs": [
+       99.3,
+       99.3,
+       99.3
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.5,
+      "min": 99.3,
+      "max": 100.0,
+      "runs": [
+       99.3,
+       99.3,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review6": {
+     "pooled": 99.9,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.6,
+      "min": 98.9,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       98.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review7": {
+     "pooled": 99.7,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.0,
+      "min": 97.9,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       97.9,
+       99.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review8": {
+     "pooled": 99.6,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 98.6,
+      "min": 95.7,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       95.7
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review9": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "review10": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:change_explanation": {
+     "pooled": 99.9,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 99.8,
+      "min": 99.4,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       99.4
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.6,
+      "min": 99.4,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       99.4,
+       99.4
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:context_misalignment": {
+     "pooled": 98.4,
+     "claude-haiku-4.5": {
+      "mean": 96.4,
+      "min": 96.4,
+      "max": 96.4,
+      "runs": [
+       96.4,
+       96.4,
+       96.4
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 97.6,
+      "min": 96.4,
+      "max": 98.2,
+      "runs": [
+       98.2,
+       98.2,
+       96.4
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.4,
+      "min": 98.2,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       98.2,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:context_misalignment_mcq": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:event_sorting": {
+     "pooled": 99.6,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 98.6,
+      "min": 95.7,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       95.7,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:perturbation_detection": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:relative_time_mcq": {
+     "pooled": 99.1,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 97.2,
+      "min": 93.6,
+      "max": 100.0,
+      "runs": [
+       93.6,
+       97.9,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 99.3,
+      "min": 97.9,
+      "max": 100.0,
+      "runs": [
+       97.9,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:relative_time_qa": {
+     "pooled": 97.3,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 89.4,
+      "min": 84.1,
+      "max": 93.2,
+      "runs": [
+       93.2,
+       84.1,
+       90.9
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:scenario_short_answer": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:temporal_mcq": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    },
+    "task:temporal_scenario_short_answer": {
+     "pooled": 100.0,
+     "claude-haiku-4.5": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "deepseek-v3.1": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "qwen3-235b-2507": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     },
+     "gpt-5-mini": {
+      "mean": 100.0,
+      "min": 100.0,
+      "max": 100.0,
+      "runs": [
+       100.0,
+       100.0,
+       100.0
+      ]
+     }
+    }
+   },
+   "n_items": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "change_detection": 108,
+    "change_explanation": 176,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "v1 reviews": 571,
+    "new reviews": 838,
+    "review1": 351,
+    "review2": 110,
+    "review3": 110,
+    "review4": 245,
+    "review5": 135,
+    "review6": 87,
+    "review7": 96,
+    "review8": 23,
+    "review9": 107,
+    "review10": 145,
+    "task:change_explanation": 176,
+    "task:context_misalignment": 56,
+    "task:context_misalignment_mcq": 56,
+    "task:event_sorting": 23,
+    "task:perturbation_detection": 417,
+    "task:relative_time_mcq": 47,
+    "task:relative_time_qa": 44,
+    "task:scenario_short_answer": 247,
+    "task:temporal_mcq": 258,
+    "task:temporal_scenario_short_answer": 85
+   },
+   "change_explanation_balanced": {
+    "claude-haiku-4.5": {
+     "changed": 100.0,
+     "unchanged": 100.0,
+     "balanced": 100.0
+    },
+    "deepseek-v3.1": {
+     "changed": 100.0,
+     "unchanged": 99.7,
+     "balanced": 99.9
+    },
+    "qwen3-235b-2507": {
+     "changed": 98.6,
+     "unchanged": 100.0,
+     "balanced": 99.3
+    },
+    "gpt-5-mini": {
+     "changed": 100.0,
+     "unchanged": 100.0,
+     "balanced": 100.0
+    },
+    "pooled": {
+     "changed": 99.7,
+     "unchanged": 99.9,
+     "balanced": 99.8
+    },
+    "n_changed": 48,
+    "n_unchanged": 128
+   },
+   "run_agreement": {
+    "claude-haiku-4.5": 100.0,
+    "deepseek-v3.1": 98.8,
+    "qwen3-235b-2507": 99.6,
+    "gpt-5-mini": 100.0
+   }
+  }
+ },
+ "per_run_summary": {
+  "parametric/claude-haiku-4.5/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 18.0,
+    "state_lookup": 7.5,
+    "v1 reviews": 14.2,
+    "change_explanation": 0.0,
+    "change_detection": 0.9,
+    "stale_claim_verification": 28.5,
+    "abstention": 71.6,
+    "new reviews": 20.5
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 82.3,
+   "false_abstention_rate": 83.9
+  },
+  "parametric/claude-haiku-4.5/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 18.0,
+    "state_lookup": 7.5,
+    "v1 reviews": 14.2,
+    "change_explanation": 0.0,
+    "change_detection": 0.9,
+    "stale_claim_verification": 28.5,
+    "abstention": 71.6,
+    "new reviews": 20.5
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 82.4,
+   "false_abstention_rate": 84.0
+  },
+  "parametric/claude-haiku-4.5/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 18.0,
+    "state_lookup": 7.5,
+    "v1 reviews": 14.2,
+    "change_explanation": 0.0,
+    "change_detection": 0.9,
+    "stale_claim_verification": 28.7,
+    "abstention": 71.6,
+    "new reviews": 20.6
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 82.3,
+   "false_abstention_rate": 83.9
+  },
+  "parametric/deepseek-v3.1/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 28.5,
+    "state_lookup": 30.1,
+    "v1 reviews": 27.5,
+    "change_explanation": 18.8,
+    "change_detection": 25.0,
+    "stale_claim_verification": 29.1,
+    "abstention": 39.8,
+    "new reviews": 29.2
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 24.6,
+   "false_abstention_rate": 24.0
+  },
+  "parametric/deepseek-v3.1/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 29.1,
+    "state_lookup": 30.7,
+    "v1 reviews": 28.5,
+    "change_explanation": 22.2,
+    "change_detection": 25.0,
+    "stale_claim_verification": 29.5,
+    "abstention": 36.4,
+    "new reviews": 29.5
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 9.4,
+   "n_reason": 32,
+   "abstention_rate": 23.6,
+   "false_abstention_rate": 23.1
+  },
+  "parametric/deepseek-v3.1/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 27.9,
+    "state_lookup": 29.1,
+    "v1 reviews": 29.2,
+    "change_explanation": 19.9,
+    "change_detection": 20.4,
+    "stale_claim_verification": 29.9,
+    "abstention": 34.1,
+    "new reviews": 27.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 9.4,
+   "n_reason": 32,
+   "abstention_rate": 22.8,
+   "false_abstention_rate": 22.4
+  },
+  "parametric/qwen3-235b-2507/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 28.6,
+    "state_lookup": 34.1,
+    "v1 reviews": 29.4,
+    "change_explanation": 18.2,
+    "change_detection": 19.4,
+    "stale_claim_verification": 28.5,
+    "abstention": 29.5,
+    "new reviews": 28.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 13.8,
+   "false_abstention_rate": 12.9
+  },
+  "parametric/qwen3-235b-2507/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 29.1,
+    "state_lookup": 35.2,
+    "v1 reviews": 29.6,
+    "change_explanation": 16.5,
+    "change_detection": 15.7,
+    "stale_claim_verification": 30.2,
+    "abstention": 28.4,
+    "new reviews": 28.8
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 3.1,
+   "n_reason": 32,
+   "abstention_rate": 14.3,
+   "false_abstention_rate": 13.6
+  },
+  "parametric/qwen3-235b-2507/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 28.8,
+    "state_lookup": 33.9,
+    "v1 reviews": 29.9,
+    "change_explanation": 17.0,
+    "change_detection": 17.6,
+    "stale_claim_verification": 30.1,
+    "abstention": 29.5,
+    "new reviews": 28.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 14.7,
+   "false_abstention_rate": 13.9
+  },
+  "parametric/gpt-5-mini/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 15.8,
+    "state_lookup": 15.7,
+    "v1 reviews": 17.9,
+    "change_explanation": 0.6,
+    "change_detection": 13.0,
+    "stale_claim_verification": 13.6,
+    "abstention": 62.5,
+    "new reviews": 14.3
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 36.3,
+   "false_abstention_rate": 35.2
+  },
+  "parametric/gpt-5-mini/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 16.6,
+    "state_lookup": 17.9,
+    "v1 reviews": 18.6,
+    "change_explanation": 1.1,
+    "change_detection": 11.1,
+    "stale_claim_verification": 14.4,
+    "abstention": 60.2,
+    "new reviews": 15.3
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 37.0,
+   "false_abstention_rate": 36.1
+  },
+  "parametric/gpt-5-mini/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 15.0,
+    "state_lookup": 16.5,
+    "v1 reviews": 15.6,
+    "change_explanation": 0.6,
+    "change_detection": 9.3,
+    "stale_claim_verification": 12.5,
+    "abstention": 58.0,
+    "new reviews": 14.7
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 0.0,
+   "n_reason": 32,
+   "abstention_rate": 34.1,
+   "false_abstention_rate": 33.1
+  },
+  "gold/claude-haiku-4.5/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.9,
+    "state_lookup": 100.0,
+    "v1 reviews": 99.8,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 99.6,
+    "abstention": 100.0,
+    "new reviews": 99.9
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 96.9,
+   "n_reason": 32,
+   "abstention_rate": 6.7,
+   "false_abstention_rate": 0.5
+  },
+  "gold/claude-haiku-4.5/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.9,
+    "state_lookup": 100.0,
+    "v1 reviews": 99.8,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 99.6,
+    "abstention": 100.0,
+    "new reviews": 99.9
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 96.9,
+   "n_reason": 32,
+   "abstention_rate": 6.7,
+   "false_abstention_rate": 0.5
+  },
+  "gold/claude-haiku-4.5/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.9,
+    "state_lookup": 100.0,
+    "v1 reviews": 99.8,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 99.6,
+    "abstention": 100.0,
+    "new reviews": 99.9
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 96.9,
+   "n_reason": 32,
+   "abstention_rate": 6.7,
+   "false_abstention_rate": 0.5
+  },
+  "gold/deepseek-v3.1/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.5,
+    "state_lookup": 98.8,
+    "v1 reviews": 99.3,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 99.8,
+    "abstention": 100.0,
+    "new reviews": 99.6
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 90.6,
+   "n_reason": 32,
+   "abstention_rate": 7.1,
+   "false_abstention_rate": 0.9
+  },
+  "gold/deepseek-v3.1/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.4,
+    "state_lookup": 98.4,
+    "v1 reviews": 99.1,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 99.8,
+    "abstention": 100.0,
+    "new reviews": 99.5
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 84.4,
+   "n_reason": 32,
+   "abstention_rate": 7.2,
+   "false_abstention_rate": 1.0
+  },
+  "gold/deepseek-v3.1/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.5,
+    "state_lookup": 99.2,
+    "v1 reviews": 99.3,
+    "change_explanation": 99.4,
+    "change_detection": 100.0,
+    "stale_claim_verification": 99.6,
+    "abstention": 100.0,
+    "new reviews": 99.6
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 81.2,
+   "n_reason": 32,
+   "abstention_rate": 6.7,
+   "false_abstention_rate": 0.5
+  },
+  "gold/qwen3-235b-2507/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.9,
+    "state_lookup": 99.8,
+    "v1 reviews": 99.8,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 100.0,
+    "abstention": 100.0,
+    "new reviews": 100.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 75.0,
+   "n_reason": 32,
+   "abstention_rate": 6.3,
+   "false_abstention_rate": 0.1
+  },
+  "gold/qwen3-235b-2507/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.8,
+    "state_lookup": 100.0,
+    "v1 reviews": 99.5,
+    "change_explanation": 99.4,
+    "change_detection": 99.1,
+    "stale_claim_verification": 99.8,
+    "abstention": 100.0,
+    "new reviews": 100.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 68.8,
+   "n_reason": 32,
+   "abstention_rate": 6.2,
+   "false_abstention_rate": 0.0
+  },
+  "gold/qwen3-235b-2507/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 99.9,
+    "state_lookup": 100.0,
+    "v1 reviews": 99.8,
+    "change_explanation": 99.4,
+    "change_detection": 100.0,
+    "stale_claim_verification": 100.0,
+    "abstention": 100.0,
+    "new reviews": 100.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 65.6,
+   "n_reason": 32,
+   "abstention_rate": 6.2,
+   "false_abstention_rate": 0.0
+  },
+  "gold/gpt-5-mini/run1": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 100.0,
+    "state_lookup": 100.0,
+    "v1 reviews": 100.0,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 100.0,
+    "abstention": 100.0,
+    "new reviews": 100.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 81.2,
+   "n_reason": 32,
+   "abstention_rate": 6.2,
+   "false_abstention_rate": 0.0
+  },
+  "gold/gpt-5-mini/run2": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 100.0,
+    "state_lookup": 100.0,
+    "v1 reviews": 100.0,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 100.0,
+    "abstention": 100.0,
+    "new reviews": 100.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 84.4,
+   "n_reason": 32,
+   "abstention_rate": 6.2,
+   "false_abstention_rate": 0.0
+  },
+  "gold/gpt-5-mini/run3": {
+   "n": 1409,
+   "missing": 0,
+   "accuracy": {
+    "overall": 100.0,
+    "state_lookup": 100.0,
+    "v1 reviews": 100.0,
+    "change_explanation": 100.0,
+    "change_detection": 100.0,
+    "stale_claim_verification": 100.0,
+    "abstention": 100.0,
+    "new reviews": 100.0
+   },
+   "n_by": {
+    "overall": 1409,
+    "state_lookup": 508,
+    "v1 reviews": 571,
+    "change_explanation": 176,
+    "change_detection": 108,
+    "stale_claim_verification": 529,
+    "abstention": 88,
+    "new reviews": 838
+   },
+   "reason_accuracy": 78.1,
+   "n_reason": 32,
+   "abstention_rate": 6.2,
+   "false_abstention_rate": 0.0
+  }
+ },
+ "health": {
+  "parametric/claude-haiku-4.5": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 152.1,
+   "completion_tokens_max": 306,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "Amazon Bedrock": 4227
+   },
+   "models_returned": {
+    "anthropic/claude-haiku-4.5": 4227
+   },
+   "cost_usd": 4.2863
+  },
+  "parametric/deepseek-v3.1": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 112.7,
+   "completion_tokens_max": 235,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "DeepInfra": 1946,
+    "CoreWeave": 2270,
+    "SiliconFlow": 11
+   },
+   "models_returned": {
+    "deepseek/deepseek-chat-v3.1": 4227
+   },
+   "cost_usd": 0.8755
+  },
+  "parametric/qwen3-235b-2507": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 1,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 132.0,
+   "completion_tokens_max": 458,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "Parasail": 2527,
+    "Venice": 1700
+   },
+   "models_returned": {
+    "qwen/qwen3-235b-a22b-2507": 4227
+   },
+   "cost_usd": 0.5585
+  },
+  "parametric/gpt-5-mini": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 108.9,
+   "completion_tokens_max": 201,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "OpenAI": 4227
+   },
+   "models_returned": {
+    "openai/gpt-5-mini": 4227
+   },
+   "cost_usd": 1.1563
+  },
+  "gold/claude-haiku-4.5": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 113.0,
+   "completion_tokens_max": 242,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "Amazon Bedrock": 4226,
+    "Azure": 1
+   },
+   "models_returned": {
+    "anthropic/claude-haiku-4.5": 4227
+   },
+   "cost_usd": 4.1338
+  },
+  "gold/deepseek-v3.1": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 83.0,
+   "completion_tokens_max": 215,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "DeepInfra": 2147,
+    "CoreWeave": 2054,
+    "SiliconFlow": 26
+   },
+   "models_returned": {
+    "deepseek/deepseek-chat-v3.1": 4227
+   },
+   "cost_usd": 0.8844
+  },
+  "gold/qwen3-235b-2507": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 103.1,
+   "completion_tokens_max": 338,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "Venice": 1942,
+    "Parasail": 2285
+   },
+   "models_returned": {
+    "qwen/qwen3-235b-a22b-2507": 4227
+   },
+   "cost_usd": 0.5497
+  },
+  "gold/gpt-5-mini": {
+   "answers": 4227,
+   "status": {
+    "ok": 4227
+   },
+   "no_final_answer": 0,
+   "within_50_tokens_of_cap": 0,
+   "completion_tokens_mean": 89.1,
+   "completion_tokens_max": 249,
+   "reasoning_tokens_max": 0,
+   "providers": {
+    "OpenAI": 4227
+   },
+   "models_returned": {
+    "openai/gpt-5-mini": 4227
+   },
+   "cost_usd": 1.1331
+  }
+ },
+ "gold_minus_parametric": {
+  "claude-haiku-4.5": {
+   "diff_pts": 81.9,
+   "gold_only_majority": 1154,
+   "parametric_only_majority": 0,
+   "mcnemar_exact_p_majority": 0.0
+  },
+  "deepseek-v3.1": {
+   "diff_pts": 70.9,
+   "gold_only_majority": 1035,
+   "parametric_only_majority": 0,
+   "mcnemar_exact_p_majority": 5.43230922487e-312
+  },
+  "qwen3-235b-2507": {
+   "diff_pts": 71.0,
+   "gold_only_majority": 1016,
+   "parametric_only_majority": 0,
+   "mcnemar_exact_p_majority": 2.848094538889218e-306
+  },
+  "gpt-5-mini": {
+   "diff_pts": 84.2,
+   "gold_only_majority": 1198,
+   "parametric_only_majority": 0,
+   "mcnemar_exact_p_majority": 0.0
+  },
+  "pooled": {
+   "diff_pts": 77.0,
+   "gold_only_majority": 4403,
+   "parametric_only_majority": 0,
+   "mcnemar_exact_p_majority": 0.0
+  }
+ },
+ "ci95": {
+  "items": {
+   "parametric": [
+    21.4,
+    24.2
+   ],
+   "parametric/claude-haiku-4.5": [
+    16.0,
+    20.0
+   ],
+   "parametric/deepseek-v3.1": [
+    26.6,
+    30.5
+   ],
+   "parametric/qwen3-235b-2507": [
+    26.8,
+    30.9
+   ],
+   "parametric/gpt-5-mini": [
+    14.1,
+    17.5
+   ],
+   "gold": [
+    99.7,
+    99.9
+   ],
+   "gold/claude-haiku-4.5": [
+    99.6,
+    100.0
+   ],
+   "gold/deepseek-v3.1": [
+    99.2,
+    99.7
+   ],
+   "gold/qwen3-235b-2507": [
+    99.8,
+    100.0
+   ],
+   "gold/gpt-5-mini": [
+    100.0,
+    100.0
+   ],
+   "gold - parametric": [
+    75.6,
+    78.4
+   ],
+   "gold - parametric/claude-haiku-4.5": [
+    79.9,
+    83.9
+   ],
+   "gold - parametric/deepseek-v3.1": [
+    68.9,
+    72.9
+   ],
+   "gold - parametric/qwen3-235b-2507": [
+    68.9,
+    73.1
+   ],
+   "gold - parametric/gpt-5-mini": [
+    82.5,
+    85.9
+   ],
+   "n_clusters": 1409
+  },
+  "hops": {
+   "parametric": [
+    21.1,
+    24.6
+   ],
+   "parametric/claude-haiku-4.5": [
+    15.8,
+    20.3
+   ],
+   "parametric/deepseek-v3.1": [
+    26.0,
+    31.1
+   ],
+   "parametric/qwen3-235b-2507": [
+    26.3,
+    31.4
+   ],
+   "parametric/gpt-5-mini": [
+    14.0,
+    17.7
+   ],
+   "gold": [
+    99.7,
+    99.9
+   ],
+   "gold/claude-haiku-4.5": [
+    99.6,
+    100.0
+   ],
+   "gold/deepseek-v3.1": [
+    99.2,
+    99.7
+   ],
+   "gold/qwen3-235b-2507": [
+    99.8,
+    100.0
+   ],
+   "gold/gpt-5-mini": [
+    100.0,
+    100.0
+   ],
+   "gold - parametric": [
+    75.2,
+    78.7
+   ],
+   "gold - parametric/claude-haiku-4.5": [
+    79.6,
+    84.0
+   ],
+   "gold - parametric/deepseek-v3.1": [
+    68.3,
+    73.5
+   ],
+   "gold - parametric/qwen3-235b-2507": [
+    68.4,
+    73.5
+   ],
+   "gold - parametric/gpt-5-mini": [
+    82.3,
+    86.0
+   ],
+   "n_clusters": 505
+  },
+  "threads": {
+   "parametric": [
+    20.8,
+    24.7
+   ],
+   "parametric/claude-haiku-4.5": [
+    16.1,
+    20.3
+   ],
+   "parametric/deepseek-v3.1": [
+    25.1,
+    31.8
+   ],
+   "parametric/qwen3-235b-2507": [
+    25.6,
+    32.0
+   ],
+   "parametric/gpt-5-mini": [
+    13.4,
+    18.3
+   ],
+   "gold": [
+    99.7,
+    99.9
+   ],
+   "gold/claude-haiku-4.5": [
+    99.6,
+    100.0
+   ],
+   "gold/deepseek-v3.1": [
+    99.2,
+    99.7
+   ],
+   "gold/qwen3-235b-2507": [
+    99.8,
+    100.0
+   ],
+   "gold/gpt-5-mini": [
+    100.0,
+    100.0
+   ],
+   "gold - parametric": [
+    75.1,
+    79.0
+   ],
+   "gold - parametric/claude-haiku-4.5": [
+    79.5,
+    83.9
+   ],
+   "gold - parametric/deepseek-v3.1": [
+    67.7,
+    74.3
+   ],
+   "gold - parametric/qwen3-235b-2507": [
+    67.9,
+    74.3
+   ],
+   "gold - parametric/gpt-5-mini": [
+    81.7,
+    86.6
+   ],
+   "n_clusters": 223
+  }
+ },
+ "baselines": {
+  "n_items": 1409,
+  "majority_constant_answer": {
+   "temporal_mcq": "tier:low",
+   "scenario_short_answer": "Low",
+   "relative_time_mcq": "tier:low",
+   "change_explanation": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none",
+   "temporal_scenario_short_answer": "EARLIER: correct; LATER: Low",
+   "relative_time_qa": "Moderate",
+   "event_sorting": "chance (no constant answer)",
+   "perturbation_detection": "VERDICT: accurate",
+   "context_misalignment_mcq": "tier:low",
+   "context_misalignment": "STATUS: current"
+  },
+  "chance": {
+   "overall": 21.8,
+   "by_category": {
+    "abstention": 20.0,
+    "change_detection": 10.1,
+    "change_explanation": 10.0,
+    "stale_claim_verification": 30.1,
+    "state_lookup": 20.0
+   },
+   "by_task_type": {
+    "change_explanation": 10.0,
+    "context_misalignment": 29.9,
+    "context_misalignment_mcq": 20.0,
+    "event_sorting": 10.7,
+    "perturbation_detection": 31.5,
+    "relative_time_mcq": 20.0,
+    "relative_time_qa": 20.0,
+    "scenario_short_answer": 20.0,
+    "temporal_mcq": 20.0,
+    "temporal_scenario_short_answer": 10.0
+   }
+  },
+  "prior_tier": {
+   "overall": 52.2,
+   "by_category": {
+    "abstention": 67.0,
+    "change_detection": 63.4,
+    "change_explanation": 72.7,
+    "stale_claim_verification": 47.1,
+    "state_lookup": 45.5
+   },
+   "by_task_type": {
+    "change_explanation": 72.7,
+    "context_misalignment": 69.6,
+    "context_misalignment_mcq": 73.2,
+    "event_sorting": 10.7,
+    "perturbation_detection": 40.5,
+    "relative_time_mcq": 66.0,
+    "relative_time_qa": 70.5,
+    "scenario_short_answer": 51.0,
+    "temporal_mcq": 39.5,
+    "temporal_scenario_short_answer": 77.6
+   }
+  },
+  "majority": {
+   "overall": 34.7,
+   "by_category": {
+    "abstention": 0.0,
+    "change_detection": 16.2,
+    "change_explanation": 23.3,
+    "stale_claim_verification": 48.0,
+    "state_lookup": 34.6
+   },
+   "by_task_type": {
+    "change_explanation": 23.3,
+    "context_misalignment": 46.4,
+    "context_misalignment_mcq": 30.4,
+    "event_sorting": 10.7,
+    "perturbation_detection": 50.6,
+    "relative_time_mcq": 31.9,
+    "relative_time_qa": 34.1,
+    "scenario_short_answer": 27.9,
+    "temporal_mcq": 29.8,
+    "temporal_scenario_short_answer": 17.6
+   }
+  }
+ }
+}

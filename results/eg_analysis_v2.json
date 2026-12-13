@@ -1,0 +1,332 @@
+{
+ "states": {
+  "hops": 440,
+  "with_published_tier": 375,
+  "deferred_where_published": 8,
+  "resolved": 367,
+  "correct": 213,
+  "too_high": 84,
+  "too_low": 70,
+  "by_path": {
+   "grade_from_scratch": {
+    "n": 150,
+    "correct": 53,
+    "too high": 54,
+    "too low": 43
+   },
+   "reproduce_revise": {
+    "n": 217,
+    "too high": 30,
+    "correct": 160,
+    "too low": 27
+   }
+  },
+  "without_published_tier": 65,
+  "deferred_where_none_published": 39
+ },
+ "sets": {
+  "eic_all": {
+   "n_items": 1302,
+   "eic_eg": 60.3,
+   "eic": 46.7,
+   "heuristic_prior_tier": 55.0,
+   "heuristic_estimated_tier": 59.8,
+   "items_on_a_right_estimate": 61.8,
+   "pass_when_estimate_right": 96.3,
+   "pass_when_estimate_wrong": 2.1,
+   "eic_pass_when_estimate_right": 62.9,
+   "eic_pass_when_estimate_wrong": 20.6,
+   "share_of_eic_eg_failures_on_a_wrong_estimate": 94.3,
+   "wrong_estimate_answers_stating_it": {
+    "n_items": 303,
+    "pct": 87.5,
+    "eic_answers_stating_it": 27.3
+   },
+   "paired": {
+    "eic_eg - eic": {
+     "diff": 13.6,
+     "items": [
+      11.3,
+      15.8
+     ],
+     "hops": [
+      9.4,
+      17.8
+     ]
+    },
+    "eic_eg - prior_tier heuristic": {
+     "diff": 5.3,
+     "items": [
+      3.1,
+      7.5
+     ],
+     "hops": [
+      1.4,
+      9.3
+     ]
+    },
+    "eic_eg - estimated_tier heuristic": {
+     "diff": 0.5,
+     "items": [
+      -0.2,
+      1.2
+     ],
+     "hops": [
+      -0.2,
+      1.2
+     ]
+    },
+    "eic_eg - eic/claude-haiku-4.5": {
+     "diff": 22.2,
+     "items": [
+      19.3,
+      25.1
+     ],
+     "hops": [
+      17.1,
+      27.4
+     ]
+    },
+    "eic_eg - eic/deepseek-v3.1": {
+     "diff": 17.2,
+     "items": [
+      14.6,
+      19.8
+     ],
+     "hops": [
+      12.6,
+      21.8
+     ]
+    },
+    "eic_eg - eic/qwen3-235b-2507": {
+     "diff": 11.5,
+     "items": [
+      8.9,
+      14.2
+     ],
+     "hops": [
+      7.0,
+      16.0
+     ]
+    },
+    "eic_eg - eic/gpt-5-mini": {
+     "diff": 3.3,
+     "items": [
+      0.9,
+      5.8
+     ],
+     "hops": [
+      -0.6,
+      7.1
+     ]
+    }
+   },
+   "model_spread": {
+    "eic": 21.6,
+    "eic_eg": 2.7
+   }
+  },
+  "text_complete": {
+   "n_items": 967,
+   "eic_eg": 60.8,
+   "eic": 52.0,
+   "heuristic_prior_tier": 59.0,
+   "heuristic_estimated_tier": 60.0,
+   "items_on_a_right_estimate": 61.4,
+   "pass_when_estimate_right": 97.4,
+   "pass_when_estimate_wrong": 2.6,
+   "eic_pass_when_estimate_right": 71.1,
+   "eic_pass_when_estimate_wrong": 21.5,
+   "share_of_eic_eg_failures_on_a_wrong_estimate": 95.9,
+   "wrong_estimate_answers_stating_it": {
+    "n_items": 231,
+    "pct": 87.3,
+    "eic_answers_stating_it": 29.9
+   },
+   "paired": {
+    "eic_eg - eic": {
+     "diff": 8.9,
+     "items": [
+      6.4,
+      11.3
+     ],
+     "hops": [
+      4.4,
+      13.5
+     ]
+    },
+    "eic_eg - prior_tier heuristic": {
+     "diff": 1.9,
+     "items": [
+      -0.5,
+      4.3
+     ],
+     "hops": [
+      -2.5,
+      6.3
+     ]
+    },
+    "eic_eg - estimated_tier heuristic": {
+     "diff": 0.9,
+     "items": [
+      0.1,
+      1.7
+     ],
+     "hops": [
+      0.1,
+      1.6
+     ]
+    },
+    "eic_eg - eic/claude-haiku-4.5": {
+     "diff": 16.5,
+     "items": [
+      13.3,
+      19.8
+     ],
+     "hops": [
+      11.0,
+      22.2
+     ]
+    },
+    "eic_eg - eic/deepseek-v3.1": {
+     "diff": 10.8,
+     "items": [
+      8.1,
+      13.5
+     ],
+     "hops": [
+      6.0,
+      15.9
+     ]
+    },
+    "eic_eg - eic/qwen3-235b-2507": {
+     "diff": 7.4,
+     "items": [
+      4.4,
+      10.4
+     ],
+     "hops": [
+      2.4,
+      12.5
+     ]
+    },
+    "eic_eg - eic/gpt-5-mini": {
+     "diff": 0.7,
+     "items": [
+      -1.8,
+      3.2
+     ],
+     "hops": [
+      -3.3,
+      4.7
+     ]
+    }
+   },
+   "model_spread": {
+    "eic": 18.3,
+    "eic_eg": 2.4
+   }
+  },
+  "inputs_complete": {
+   "n_items": 645,
+   "eic_eg": 71.3,
+   "eic": 63.4,
+   "heuristic_prior_tier": 69.8,
+   "heuristic_estimated_tier": 70.4,
+   "items_on_a_right_estimate": 71.3,
+   "pass_when_estimate_right": 99.0,
+   "pass_when_estimate_wrong": 2.5,
+   "eic_pass_when_estimate_right": 77.7,
+   "eic_pass_when_estimate_wrong": 27.9,
+   "share_of_eic_eg_failures_on_a_wrong_estimate": 97.5,
+   "wrong_estimate_answers_stating_it": {
+    "n_items": 122,
+    "pct": 88.9,
+    "eic_answers_stating_it": 28.7
+   },
+   "paired": {
+    "eic_eg - eic": {
+     "diff": 7.9,
+     "items": [
+      5.0,
+      10.8
+     ],
+     "hops": [
+      2.7,
+      13.1
+     ]
+    },
+    "eic_eg - prior_tier heuristic": {
+     "diff": 1.6,
+     "items": [
+      -1.3,
+      4.3
+     ],
+     "hops": [
+      -3.5,
+      6.6
+     ]
+    },
+    "eic_eg - estimated_tier heuristic": {
+     "diff": 0.9,
+     "items": [
+      -0.0,
+      2.0
+     ],
+     "hops": [
+      0.1,
+      1.9
+     ]
+    },
+    "eic_eg - eic/claude-haiku-4.5": {
+     "diff": 15.1,
+     "items": [
+      11.4,
+      19.0
+     ],
+     "hops": [
+      8.8,
+      21.3
+     ]
+    },
+    "eic_eg - eic/deepseek-v3.1": {
+     "diff": 8.4,
+     "items": [
+      5.3,
+      11.6
+     ],
+     "hops": [
+      2.9,
+      13.9
+     ]
+    },
+    "eic_eg - eic/qwen3-235b-2507": {
+     "diff": 6.4,
+     "items": [
+      2.9,
+      9.9
+     ],
+     "hops": [
+      0.6,
+      12.4
+     ]
+    },
+    "eic_eg - eic/gpt-5-mini": {
+     "diff": 1.7,
+     "items": [
+      -1.3,
+      4.7
+     ],
+     "hops": [
+      -3.1,
+      6.5
+     ]
+    }
+   },
+   "model_spread": {
+    "eic": 15.4,
+    "eic_eg": 2.0
+   }
+  }
+ }
+}

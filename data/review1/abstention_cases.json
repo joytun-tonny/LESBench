@@ -1,0 +1,17 @@
+{
+ "review_id": "review1",
+ "cases": [
+  {
+   "thread_id": "RQ3-cessation",
+   "version": "pub2",
+   "kind": "not_yet_rated",
+   "note": "pub2 SoF table has cessation rows only for EC vs placebo EC and EC vs NRT; no row for EC vs behavioural support / no support"
+  },
+  {
+   "thread_id": "RQ3-cessation",
+   "version": "pub3",
+   "kind": "not_yet_rated",
+   "note": "pub3 SoF table has cessation rows only for EC vs placebo EC and EC vs NRT"
+  }
+ ]
+}

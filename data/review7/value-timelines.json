@@ -1,0 +1,503 @@
+{
+ "review": "Clinically indicated versus routine removal of peripheral venous catheters",
+ "cochrane_id": "CD007798",
+ "pub_version_dates": {
+  "pub2": "2010-03-17",
+  "pub3": "2013-04-30",
+  "pub4": "2015-08-14",
+  "pub5": "2019-01-23",
+  "pub6": "2026-01-27"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub2": "10.1002/14651858.CD007798.pub2",
+  "pub3": "10.1002/14651858.CD007798.pub3",
+  "pub4": "10.1002/14651858.CD007798.pub4",
+  "pub5": "10.1002/14651858.CD007798.pub5",
+  "pub6": "10.1002/14651858.CD007798.pub6"
+ },
+ "republications": [],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "CRBSI",
+   "rq": "CI",
+   "outcome": "Catheter-related bloodstream infection",
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2010-03-17",
+     "effect": "OR 0.57 (95% CI: 0.17 to 1.94)",
+     "participants": 3408,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub3",
+     "date": "2013-04-30",
+     "effect": "RR 0.61 (95% CI: 0.08 to 4.68)",
+     "participants": 4806,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same",
+     "comparability_note": "pub2 names the outcome 'catheter related bacteraemia' and reports an odds ratio; from pub3 'catheter-related bloodstream infection' with a stated definition and a risk ratio"
+    },
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "effect": "RR 0.61 (95% CI: 0.08 to 4.68)",
+     "participants": 4806,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgrade reasons not given per domain; see the cited review version.",
+     "grade_reason_note": "pub4 footnote 4: 'Confidence intervals were wide for this outcome'; no downgrade level is stated anywhere in pub4.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "RR 0.61 (95% CI: 0.08 to 4.68)",
+     "participants": 7323,
+     "n_studies": 7,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for inconsistency.",
+     "grade_reason_note": "pub5 footnote 1, as printed: 'Downgraded two levels for very serious inconsistency.'",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 0.61 (95% CI: 0.08 to 4.68)",
+     "participants": 10208,
+     "n_studies": 10,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "phlebitis",
+   "rq": "CI",
+   "outcome": "Phlebitis / thrombophlebitis (any definition used by the trial authors)",
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2010-03-17",
+     "effect": "OR 1.24 (95% CI: 0.97 to 1.6)",
+     "participants": 3455,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub3",
+     "date": "2013-04-30",
+     "effect": "RR 1.14 (95% CI: 0.93 to 1.39)",
+     "participants": 4806,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same",
+     "comparability_note": "pub2 reports an odds ratio, pub3 a risk ratio"
+    },
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "effect": "RR 1.14 (95% CI: 0.93 to 1.39)",
+     "participants": 4806,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "RR 1.07 (95% CI: 0.93 to 1.25)",
+     "participants": 7323,
+     "n_studies": 7,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same",
+     "comparability_note": "renamed 'Thrombophlebitis' from pub5; same outcome (the pub5 comment refers to 'the incidence of phlebitis')"
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 1.31 (95% CI: 0.94 to 1.82)",
+     "participants": 10780,
+     "n_studies": 14,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for inconsistency. Downgraded one level for imprecision.",
+     "grade_reason_note": "pub6 footnotes b, c, d: four levels stated; the tier floor is Very low.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "rq": "CI",
+   "outcome": "Phlebitis / thrombophlebitis per 1000 device-days",
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2010-03-17",
+     "effect": "OR 1.04 (95% CI: 0.81 to 1.32)",
+     "participants": null,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub3",
+     "date": "2013-04-30",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated High at pub2; pub3's SoF table has no per-device-days row (forest plot 1.3 exists)."
+     }
+    },
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated High at pub2; pub4's SoF table has no per-device-days row (forest plot 1.3 exists)."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "RR 0.90 (95% CI: 0.76 to 1.08)",
+     "participants": null,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub5; pub6's SoF table has no per-1000-catheter-days row (analysis 1.6 exists)."
+     }
+    }
+   ],
+   "thread_note": "SoF row at pub2 and pub5 only; the next hop after pub2 is taken from pub2."
+  },
+  {
+   "thread_id": "cost",
+   "rq": "CI",
+   "outcome": "Cost of catheter-related care (Australian dollars)",
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2010-03-17",
+     "effect": "MD 6.21 lower (95% CI: 9.32 lower to 3.11 lower)",
+     "participants": 961,
+     "n_studies": 2,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "source_note": "Cost in Australian dollars per participant (catheter-related care)."
+    },
+    {
+     "version": "pub3",
+     "date": "2013-04-30",
+     "effect": "MD 6.96 lower (95% CI: 9.05 lower to 4.86 lower)",
+     "participants": 4244,
+     "n_studies": 3,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "source_note": "Cost in Australian dollars per participant (catheter-related care).",
+     "comparability": "same"
+    },
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "effect": "MD 6.96 lower (95% CI: 9.05 lower to 4.86 lower)",
+     "participants": 4244,
+     "n_studies": 3,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "source_note": "Cost in Australian dollars per participant (catheter-related care).",
+     "comparability": "same"
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "MD, 95% CI AUD 9.05 lower to AUD 4.86 lower (mean cost AUD 44.14 with clinically indicated vs AUD 51.02 routine)",
+     "participants": 4244,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "source_note": "Cost in Australian dollars per participant (catheter-related care). The pub5 SoF prints the CI and group means but no point estimate.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub5; pub6's SoF table has no cost row (analysis 1.11 exists)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "rq": "CI",
+   "outcome": "All-cause bloodstream infection",
+   "history": [
+    {
+     "version": "pub2",
+     "date": "2010-03-17",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub2's SoF table has no all-cause bloodstream infection row; first rated at pub3."
+     }
+    },
+    {
+     "version": "pub3",
+     "date": "2013-04-30",
+     "effect": "RR 0.47 (95% CI: 0.15 to 1.53)",
+     "participants": 3283,
+     "n_studies": 1,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "effect": "RR 0.47 (95% CI: 0.15 to 1.53)",
+     "participants": 3283,
+     "n_studies": 1,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "RR 0.47 (95% CI: 0.15 to 1.53)",
+     "participants": 3283,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "grade_reason_note": "pub5 footnote 3, as printed: 'Downgraded one level for serious inconsistency' (one trial).",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub5; pub6's SoF table has no all-cause bloodstream infection row (it reports primary bloodstream infection, a different definition)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "infiltration",
+   "rq": "CI",
+   "outcome": "Infiltration",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF table has no infiltration row (forest plot 1.6 exists); first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "RR 1.16 (95% CI: 1.06 to 1.26)",
+     "participants": 7123,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 1.24 (95% CI: 1.01 to 1.53)",
+     "participants": 10491,
+     "n_studies": 11,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "occlusion",
+   "rq": "CI",
+   "outcome": "Catheter blockage / occlusion",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2015-08-14",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF table has no catheter blockage row (forest plot 1.7 exists); first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "effect": "RR 1.14 (95% CI: 1.01 to 1.29)",
+     "participants": 7323,
+     "n_studies": 7,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 1.46 (95% CI: 1.06 to 1.99)",
+     "participants": 10691,
+     "n_studies": 12,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "comparability": "same",
+     "comparability_note": "pub5 'Catheter blockage'; pub6 'Catheter occlusion: the inability to infuse fluids'"
+    }
+   ]
+  },
+  {
+   "thread_id": "primary_BSI",
+   "rq": "CI",
+   "outcome": "Primary bloodstream infection (laboratory-confirmed, no other identified source)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub5's SoF table has no primary bloodstream infection row; first rated at pub6."
+     }
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 0.55 (95% CI: 0.22 to 1.38)",
+     "participants": 6370,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "local_infection",
+   "rq": "CI",
+   "outcome": "Local infection",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub5's SoF table has no local infection row (forest plot 1.8 exists); first rated at pub6."
+     }
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 2.91 (95% CI: 0.46 to 18.39)",
+     "participants": 8993,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "mortality",
+   "rq": "CI",
+   "outcome": "All-cause mortality",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2019-01-23",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub5's SoF table has no mortality row (forest plot 1.9 exists); first rated at pub6."
+     }
+    },
+    {
+     "version": "pub6",
+     "date": "2026-01-27",
+     "effect": "RR 1.01 (95% CI: 0.36 to 2.89)",
+     "participants": 6170,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "review": "Interventions to promote patient utilisation of cardiac rehabilitation",
+ "cochrane_id": "CD007131",
+ "pub_version_dates": {
+  "pub4": "2019-02-01",
+  "pub5": "2026-02-24"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub4": "10.1002/14651858.CD007131.pub4",
+  "pub5": "10.1002/14651858.CD007131.pub5"
+ },
+ "republications": [],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "CR-enrolment",
+   "rq": "CR",
+   "outcome": "Enrolment in cardiac rehabilitation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-02-01",
+     "effect": "RR 1.27 (95% CI: 1.13 to 1.42)",
+     "participants": 3096,
+     "n_studies": 19,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for indirectness.",
+     "source_note": "pub4 SoF prints '19 RCTs': 19 comparisons from 16 trials (forest plot 1.1)."
+    },
+    {
+     "version": "pub5",
+     "date": "2026-02-24",
+     "effect": "RR 1.19 (95% CI: 1.11 to 1.29)",
+     "participants": 7216,
+     "n_studies": 27,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for publication bias.",
+     "source_note": "pub5 SoF prints '27 RCTs: 31 comparisons'.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "CR-adherence",
+   "rq": "CR",
+   "outcome": "Adherence to cardiac rehabilitation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-02-01",
+     "effect": "SMD 0.38 SD higher (95% CI: 0.20 higher to 0.55 higher)",
+     "participants": 1654,
+     "n_studies": 9,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for indirectness.",
+     "source_note": "pub4 SoF prints '9 RCTs': 9 comparisons from 8 trials (forest plot 1.15)."
+    },
+    {
+     "version": "pub5",
+     "date": "2026-02-24",
+     "effect": "SMD 0.32 SD higher (95% CI: 0.15 higher to 0.49 higher)",
+     "participants": 3024,
+     "n_studies": 18,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "source_note": "pub5 SoF prints '18 RCTs: 21 comparisons'.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "CR-completion",
+   "rq": "CR",
+   "outcome": "Completion of cardiac rehabilitation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-02-01",
+     "effect": "RR 1.13 (95% CI: 1.02 to 1.25)",
+     "participants": 1565,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness.",
+     "source_note": "pub4 SoF prints '8 RCTs': 8 comparisons from 7 trials (forest plot 1.24)."
+    },
+    {
+     "version": "pub5",
+     "date": "2026-02-24",
+     "effect": "RR 1.22 (95% CI: 1.10 to 1.35)",
+     "participants": 5432,
+     "n_studies": 19,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "source_note": "pub5 SoF prints '19 RCTs: 23 comparisons'.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "CR-adverse_events",
+   "rq": "CR",
+   "outcome": "Adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not reported by any of the included studies",
+     "n_studies": 0,
+     "source_note": "pub4 SoF row 'Adverse events: This outcome was not reported by any of the included studies'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF prints an 'Adverse events' row stating that no included study reported it, with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "CR-serious_adverse_events",
+   "rq": "CR",
+   "outcome": "Serious adverse events (SAEs)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2026-02-24",
+     "effect": "RR 0.82 (95% CI: 0.44 to 1.51)",
+     "participants": 716,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for publication bias.",
+     "grade_reason_note": "Footnote c: 'Over 25% of studies did not report data on adverse events ... one level due to publication bias'."
+    }
+   ]
+  }
+ ]
+}

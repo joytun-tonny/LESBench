@@ -1,0 +1,3543 @@
+{
+ "review_id": "review3",
+ "generator": "lesbench-v2-items-1",
+ "count": 110,
+ "items": [
+  {
+   "id": "temporal_mcq:RQ1-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "A (Moderate); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:RQ1-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "relative_time_mcq:RQ1-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "On 12 September 2013, the Cochrane review 'Exercise for depression' rated the certainty of the evidence for this comparison and outcome as Moderate:\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment\n\nWhat was the most recently published certainty rating 12 years and 4 months later?\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "A (Low), per pub7.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "12 years and 4 months",
+   "landing_date": "2026-01-12",
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "change_explanation:RQ1-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "low",
+    "direction": "down",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ1-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:RQ1-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ1-symptoms_follow_up:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Low); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:RQ1-symptoms_follow_up:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:RQ1-symptoms_follow_up:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Exercise for depression': the pub6 update of 12 September 2013 and the pub7 update of 8 January 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Low:\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "very low",
+    "earlier_tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Low); LATER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "low"
+  },
+  {
+   "id": "change_explanation:RQ1-symptoms_follow_up:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "very low",
+    "direction": "down",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Very low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ1-symptoms_follow_up:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:RQ1-symptoms_follow_up:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ1-completed_intervention:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:RQ1-completed_intervention:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "relative_time_qa:RQ1-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "On 12 September 2013, the Cochrane review 'Exercise for depression' rated the certainty of the evidence for this comparison and outcome as Moderate:\nExercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)\n\nWhat was the most recently published certainty rating 12 years and 4 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "Moderate, per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "12 years and 4 months",
+   "landing_date": "2026-01-12"
+  },
+  {
+   "id": "change_explanation:RQ1-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ1-completed_intervention:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:RQ1-completed_intervention:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ1-adverse_events:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs control (placebo/no intervention); outcome: Adverse events\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:RQ1-adverse_events:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs control (placebo/no intervention); outcome: Adverse events\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:RQ1-adverse_events:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Exercise for depression': the pub6 update of 12 September 2013 and the pub7 update of 8 January 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Very low:\nExercise vs control (placebo/no intervention); outcome: Adverse events\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "very low"
+  },
+  {
+   "id": "change_explanation:RQ1-adverse_events:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs control (placebo/no intervention); outcome: Adverse events\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ1-adverse_events:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Adverse events\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:RQ1-adverse_events:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Adverse events\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ1-quality_of_life_mental:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-quality_of_life_mental",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs control (placebo/no intervention); outcome: Quality of life - mental\n\nOptions: A: Low  B: Moderate  C: High  D: Cannot be determined  E: Very low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Very low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "perturbation_detection:RQ1-quality_of_life_mental:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-quality_of_life_mental",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Quality of life - mental\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ1-quality_of_life_physical:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ1-quality_of_life_physical",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs control (placebo/no intervention); outcome: Quality of life - physical\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:RQ1-quality_of_life_physical:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-quality_of_life_physical",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Quality of life - physical\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ1-quality_of_life_other:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ1-quality_of_life_other",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs control (placebo/no intervention); outcome: Quality of life (third quality-of-life row; no domain name printed)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "perturbation_detection:RQ1-quality_of_life_other:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ1-quality_of_life_other",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs control (placebo/no intervention); outcome: Quality of life (third quality-of-life row; no domain name printed)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ2-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:RQ2-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "relative_time_mcq:RQ2-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "On 12 September 2013, the Cochrane review 'Exercise for depression' rated the certainty of the evidence for this comparison and outcome as Moderate:\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment\n\nWhat was the most recently published certainty rating 12 years and 4 months later?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "B (Moderate), per pub7.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "12 years and 4 months",
+   "landing_date": "2026-01-12",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "change_explanation:RQ2-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ2-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:RQ2-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ2-symptoms_follow_up:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ2-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, follow-up\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:RQ2-symptoms_follow_up:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "RQ2-symptoms_follow_up",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, follow-up\n\nOptions: A: Very low  B: Low  C: Cannot be determined  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "C (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Cannot be determined",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 2,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 SoF2 (vs psychological treatments) has rows for symptoms post-treatment, acceptability and quality of life only"
+  },
+  {
+   "id": "perturbation_detection:RQ2-symptoms_follow_up:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Reduction in depressive symptoms, follow-up\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ2-completed_intervention:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:RQ2-completed_intervention:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:RQ2-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Exercise for depression': the pub6 update of 12 September 2013 and the pub7 update of 8 January 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Moderate:\nExercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "moderate"
+  },
+  {
+   "id": "change_explanation:RQ2-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ2-completed_intervention:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:RQ2-completed_intervention:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ2-adverse_events:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ2-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs psychological therapies; outcome: Adverse events\n\nOptions: A: Very low  B: Moderate  C: High  D: Cannot be determined  E: Low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "scenario_short_answer:RQ2-adverse_events:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "RQ2-adverse_events",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Adverse events\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 SoF2 has no adverse-events row"
+  },
+  {
+   "id": "perturbation_detection:RQ2-adverse_events:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Adverse events\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ2-quality_of_life_physical:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ2-quality_of_life_physical",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Quality of life - physical\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:RQ2-quality_of_life_physical:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-quality_of_life_physical",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Quality of life - physical\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ2-quality_of_life_mental:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ2-quality_of_life_mental",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs psychological therapies; outcome: Quality of life - mental\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "perturbation_detection:RQ2-quality_of_life_mental:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-quality_of_life_mental",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Quality of life - mental\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ2-quality_of_life_other:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ2-quality_of_life_other",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Quality of life (third quality-of-life row; no domain name printed)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:RQ2-quality_of_life_other:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-quality_of_life_other",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Quality of life (third quality-of-life row; no domain name printed)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ3-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, post-treatment\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:RQ3-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, post-treatment\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "relative_time_qa:RQ3-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "On 12 September 2013, the Cochrane review 'Exercise for depression' rated the certainty of the evidence for this comparison and outcome as Moderate:\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, post-treatment\n\nWhat was the most recently published certainty rating 12 years and 4 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "Low, per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "12 years and 4 months",
+   "landing_date": "2026-01-12"
+  },
+  {
+   "id": "change_explanation:RQ3-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, post-treatment\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "low",
+    "direction": "down",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ3-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:RQ3-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ3-symptoms_follow_up:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, follow-up\n\nOptions: A: Low  B: Moderate  C: Very low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "C (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "Very low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "temporal_mcq:RQ3-symptoms_follow_up:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "RQ3-symptoms_follow_up",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, follow-up\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "D (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 3,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 SoF4 (vs pharmacological treatments) has rows for symptoms post-treatment, acceptability, quality of life and adverse events; no follow-up row"
+  },
+  {
+   "id": "perturbation_detection:RQ3-symptoms_follow_up:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Reduction in depressive symptoms, follow-up\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ3-completed_intervention:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:RQ3-completed_intervention:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)\n\nOptions: A: Very low  B: Moderate  C: High  D: Cannot be determined  E: Low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "temporal_scenario_short_answer:RQ3-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Exercise for depression': the pub6 update of 12 September 2013 and the pub7 update of 8 January 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Low:\nExercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "low",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Moderate); LATER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "low"
+  },
+  {
+   "id": "change_explanation:RQ3-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "low",
+    "direction": "down",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ3-completed_intervention:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:RQ3-completed_intervention:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ3-quality_of_life_mental:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ3-quality_of_life_mental",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs pharmacological treatment (antidepressants); outcome: Quality of life - mental\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:RQ3-quality_of_life_mental:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-quality_of_life_mental",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Quality of life - mental\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ3-quality_of_life_physical:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-quality_of_life_physical",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Quality of life - physical\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "perturbation_detection:RQ3-quality_of_life_physical:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-quality_of_life_physical",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Quality of life - physical\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ3-adverse_events:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs pharmacological treatment (antidepressants); outcome: Adverse events\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:RQ3-adverse_events:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Adverse events\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "relative_time_mcq:RQ3-adverse_events:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "On 12 September 2013, the Cochrane review 'Exercise for depression' rated the certainty of the evidence for this comparison and outcome as Moderate:\nExercise vs pharmacological treatment (antidepressants); outcome: Adverse events\n\nWhat was the most recently published certainty rating 12 years and 4 months later?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "low",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "C (Low), per pub7.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "12 years and 4 months",
+   "landing_date": "2026-01-12",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "change_explanation:RQ3-adverse_events:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (12 September 2013) and the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nExercise vs pharmacological treatment (antidepressants); outcome: Adverse events\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "low",
+    "direction": "down",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:RQ3-adverse_events:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Adverse events\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:RQ3-adverse_events:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Adverse events\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ4-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ4-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs bright light therapy; outcome: Reduction in depressive symptoms, post-treatment\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:RQ4-symptoms_post_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "RQ4-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs bright light therapy; outcome: Reduction in depressive symptoms, post-treatment\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub7 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Very Low at pub6; at pub7 the comparison has no SoF table (bright light therapy moved to an ungraded 'other interventions' comparison)."
+  },
+  {
+   "id": "perturbation_detection:RQ4-symptoms_post_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ4-symptoms_post_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs bright light therapy; outcome: Reduction in depressive symptoms, post-treatment\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ5-control_placebo:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ5-control_placebo",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - placebo)\n\nOptions: A: Low  B: Moderate  C: Very low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "C (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "Very low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "temporal_mcq:RQ5-control_placebo:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "RQ5-control_placebo",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - placebo)\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "D (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 3,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "id": "perturbation_detection:RQ5-control_placebo:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ5-control_placebo",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - placebo)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ5-control_no_treatment_waitlist:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ5-control_no_treatment_waitlist",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - no treatment, waiting list, usual care, self monitoring)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:RQ5-control_no_treatment_waitlist:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "RQ5-control_no_treatment_waitlist",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - no treatment, waiting list, usual care, self monitoring)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "id": "perturbation_detection:RQ5-control_no_treatment_waitlist:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ5-control_no_treatment_waitlist",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - no treatment, waiting list, usual care, self monitoring)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ5-control_exercise_plus_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ5-control_exercise_plus_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - exercise plus treatment vs treatment alone)\n\nOptions: A: Low  B: Moderate  C: High  D: Cannot be determined  E: Very low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Very low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "temporal_mcq:RQ5-control_exercise_plus_treatment:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "RQ5-control_exercise_plus_treatment",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - exercise plus treatment vs treatment alone)\n\nOptions: A: Cannot be determined  B: Very low  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "A (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Cannot be determined",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 0,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "id": "perturbation_detection:RQ5-control_exercise_plus_treatment:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ5-control_exercise_plus_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - exercise plus treatment vs treatment alone)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ5-control_stretching_meditation:pub7",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ5-control_stretching_meditation",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 8 January 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - stretching, meditation or relaxation)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:RQ5-control_stretching_meditation:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "RQ5-control_stretching_meditation",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - stretching, meditation or relaxation)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "id": "perturbation_detection:RQ5-control_stretching_meditation:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ5-control_stretching_meditation",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - stretching, meditation or relaxation)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ5-control_social_conversation:pub7",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ5-control_social_conversation",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "As of 8 January 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - social/casual conversation)\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Very low); per the pub7 update of 8 January 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "temporal_mcq:RQ5-control_social_conversation:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "RQ5-control_social_conversation",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - social/casual conversation)\n\nOptions: A: Very low  B: Low  C: Cannot be determined  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "C (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Cannot be determined",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 2,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "id": "perturbation_detection:RQ5-control_social_conversation:pub7",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ5-control_social_conversation",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2026-01-08"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs type of control (subgroup analyses); outcome: Reduction in depressive symptoms, post-treatment (type of control - social/casual conversation)\n\n\"In the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ2-quality_of_life_combined:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "RQ2-quality_of_life_combined",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs psychological therapies; outcome: Quality of life (combined, as printed at pub6)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:RQ2-quality_of_life_combined:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ2-quality_of_life_combined",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs psychological therapies; outcome: Quality of life (combined, as printed at pub6)\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:RQ3-quality_of_life_combined:pub6",
+   "review_id": "review3",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "RQ3-quality_of_life_combined",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "As of 12 September 2013, what was the GRADE certainty of the evidence in the Cochrane review 'Exercise for depression' for this comparison and outcome?\nExercise vs pharmacological treatment (antidepressants); outcome: Quality of life (combined, as printed at pub6)\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub6 update of 12 September 2013.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "perturbation_detection:RQ3-quality_of_life_combined:pub6",
+   "review_id": "review3",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "RQ3-quality_of_life_combined",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "Is this statement accurate?\nExercise vs pharmacological treatment (antidepressants); outcome: Quality of life (combined, as printed at pub6)\n\n\"In the pub6 update (12 September 2013) of the Cochrane review 'Exercise for depression', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:RQ1-quality_of_life_combined:pub6",
+   "review_id": "review3",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "RQ1-quality_of_life_combined",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2013-09-12"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 12 September 2013 and needs the GRADE certainty rating published at that time in the Cochrane review 'Exercise for depression' for this comparison and outcome:\nExercise vs control (placebo/no intervention); outcome: Quality of life (combined, as printed at pub6)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub6 SoF1 'Quality of life' row (4 studies) has 'See comment' and no GRADE rating; pub7 reports domain rows instead"
+  },
+  {
+   "id": "context_misalignment_mcq:RQ1-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "RQ1-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs control (placebo/no intervention); outcome: Completed intervention or control (acceptability of treatment)), per its pub6 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "A (Moderate).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0,
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment:RQ1-adverse_events:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "RQ1-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs control (placebo/no intervention); outcome: Adverse events), per its pub6 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "current",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: current; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment_mcq:RQ2-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "RQ2-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs psychological therapies; outcome: Reduction in depressive symptoms, post-treatment), per its pub6 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "B (Moderate).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1,
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment:RQ2-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "RQ2-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs psychological therapies; outcome: Completed exercise or psychological therapies (acceptability)), per its pub6 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "current",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: current; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment_mcq:RQ1-symptoms_post_treatment:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "RQ1-symptoms_post_treatment",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, post-treatment), per its pub6 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "low",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "C (Low).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2,
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment:RQ1-symptoms_follow_up:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "RQ1-symptoms_follow_up",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Low for this comparison and outcome (Exercise vs control (placebo/no intervention); outcome: Reduction in depressive symptoms, follow-up (long-term)), per its pub6 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "very low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment_mcq:RQ3-completed_intervention:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "RQ3-completed_intervention",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs pharmacological treatment (antidepressants); outcome: Completed exercise or antidepressants (acceptability)), per its pub6 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Moderate  C: High  D: Low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "low",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "D (Low).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3,
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment:RQ3-adverse_events:pub6-pub7",
+   "review_id": "review3",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "RQ3-adverse_events",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2013-09-12",
+     "2026-01-08"
+    ]
+   },
+   "question": "This passage is cited today, after the pub7 update (8 January 2026) of the Cochrane review 'Exercise for depression':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Exercise vs pharmacological treatment (antidepressants); outcome: Adverse events), per its pub6 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "low",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub6"
+  }
+ ]
+}

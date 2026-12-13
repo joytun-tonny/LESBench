@@ -1493,6 +1493,96 @@
     "Lacroix 2007"
    ],
    "real_n_studies_target": 20
+  },
+  {
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ1-rebleeding",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Blair 1986",
+    "Hajjar 2010",
+    "Holst 2014",
+    "Jairath 2015",
+    "Kola 2020",
+    "Laine 2018",
+    "Shehata 2012",
+    "Villanueva 2013"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ1-pneumonia",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "So-Osman 2013",
+    "Carson 2013",
+    "Carson 1998",
+    "Nielsen 2014",
+    "Shehata 2012",
+    "Foss 2009",
+    "Parker 2013",
+    "Fan 2014",
+    "de Almeida 2015",
+    "Lacroix 2007",
+    "Gregersen 2015",
+    "Villanueva 2013",
+    "Carson 2011",
+    "Hebert 1999"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ1-pneumonia",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "RQ1-infection",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
   }
  ]
 }

@@ -1,0 +1,71 @@
+{
+ "review_id": "review7",
+ "cases": [
+  {
+   "thread_id": "phlebitis_device_days",
+   "version": "pub3",
+   "kind": "dropped",
+   "note": "Rated High at pub2; pub3's SoF table has no per-device-days row (forest plot 1.3 exists)."
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "version": "pub4",
+   "kind": "dropped",
+   "note": "Rated High at pub2; pub4's SoF table has no per-device-days row (forest plot 1.3 exists)."
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub5; pub6's SoF table has no per-1000-catheter-days row (analysis 1.6 exists)."
+  },
+  {
+   "thread_id": "cost",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub5; pub6's SoF table has no cost row (analysis 1.11 exists)."
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "version": "pub2",
+   "kind": "not_yet_rated",
+   "note": "pub2's SoF table has no all-cause bloodstream infection row; first rated at pub3."
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub5; pub6's SoF table has no all-cause bloodstream infection row (it reports primary bloodstream infection, a different definition)."
+  },
+  {
+   "thread_id": "infiltration",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF table has no infiltration row (forest plot 1.6 exists); first rated at pub5."
+  },
+  {
+   "thread_id": "occlusion",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "pub4's SoF table has no catheter blockage row (forest plot 1.7 exists); first rated at pub5."
+  },
+  {
+   "thread_id": "primary_BSI",
+   "version": "pub5",
+   "kind": "not_yet_rated",
+   "note": "pub5's SoF table has no primary bloodstream infection row; first rated at pub6."
+  },
+  {
+   "thread_id": "local_infection",
+   "version": "pub5",
+   "kind": "not_yet_rated",
+   "note": "pub5's SoF table has no local infection row (forest plot 1.8 exists); first rated at pub6."
+  },
+  {
+   "thread_id": "mortality",
+   "version": "pub5",
+   "kind": "not_yet_rated",
+   "note": "pub5's SoF table has no mortality row (forest plot 1.9 exists); first rated at pub6."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "review_id": "review2",
+ "cases": [
+  {
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "No neurological-outcome row in the pub4 SoF table; first rated at pub6"
+  },
+  {
+   "thread_id": "RQ1-unfavourable_neuro_outcome",
+   "version": "pub5",
+   "kind": "not_yet_rated",
+   "note": "No neurological-outcome row in the pub5 SoF table; first rated at pub6"
+  },
+  {
+   "thread_id": "RQ1-rebleeding",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated at pub4-pub5; no row in the pub6 adult SoF table."
+  },
+  {
+   "thread_id": "RQ1-pneumonia",
+   "version": "pub5",
+   "kind": "dropped",
+   "note": "Rated at pub4; no row in the pub5 SoF table."
+  },
+  {
+   "thread_id": "RQ1-pneumonia",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "No row in the pub6 adult SoF table."
+  },
+  {
+   "thread_id": "RQ1-infection",
+   "version": "pub4",
+   "kind": "not_yet_rated",
+   "note": "First rated at pub5; no row in the pub4 SoF table."
+  }
+ ]
+}
