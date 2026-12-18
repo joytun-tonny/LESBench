@@ -1,0 +1,1194 @@
+{
+ "review": "Convalescent plasma for people with COVID-19",
+ "cochrane_id": "CD013600",
+ "pub_version_dates": {
+  "pub4": "2021-05-20",
+  "pub5": "2023-02-01",
+  "pub6": "2023-05-10",
+  "pub7": "2026-05-12"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub4": "10.1002/14651858.CD013600.pub4",
+  "pub5": "10.1002/14651858.CD013600.pub5",
+  "pub6": "10.1002/14651858.CD013600.pub6",
+  "pub7": "10.1002/14651858.CD013600.pub7"
+ },
+ "republications": [
+  "pub6"
+ ],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "MS_SOC-mortality28",
+   "rq": "MS_SOC",
+   "outcome": "All-cause mortality at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 0.98 (95% CI: 0.92 to 1.05)",
+     "participants": 12646,
+     "n_studies": 7,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 0.98 (95% CI: 0.92 to 1.03)",
+     "participants": 19021,
+     "n_studies": 21,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 0.98 (95% CI: 0.92 to 1.03)",
+     "participants": 19021,
+     "n_studies": 21,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.96 (95% CI: 0.90 to 1.03)",
+     "participants": 20798,
+     "n_studies": 31,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-improvement_resp_support",
+   "rq": "MS_SOC",
+   "outcome": "Clinical improvement: liberation from respiratory support",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: data not poolable; no study suggested a difference in clinical improvement",
+     "participants": 12682,
+     "n_studies": 8,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('participants discharged from hospital')."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-weaning_IMV",
+   "rq": "MS_SOC",
+   "outcome": "Clinical improvement: weaning or liberation from invasive mechanical ventilation (participants on IMV at baseline)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 1.04 (95% CI: 0.57 to 1.93)",
+     "participants": 630,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Low at pub4; pub5's SoF tables have no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-need_IMV",
+   "rq": "MS_SOC",
+   "outcome": "Clinical worsening: need for invasive mechanical ventilation (participants not on IMV at baseline)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 0.98 (95% CI: 0.89 to 1.08)",
+     "participants": 11765,
+     "n_studies": 4,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('need for invasive mechanical ventilation or death at up to day 28', all participants)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "rq": "MS_SOC",
+   "outcome": "Clinical worsening: need for invasive mechanical ventilation or death at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.03 (95% CI: 0.97 to 1.11)",
+     "participants": 14477,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.03 (95% CI: 0.97 to 1.11)",
+     "participants": 14477,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.03 (95% CI: 0.98 to 1.08)",
+     "participants": 15189,
+     "n_studies": 8,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-discharged",
+   "rq": "MS_SOC",
+   "outcome": "Clinical improvement: participants discharged from hospital (up to day 28)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.00 (95% CI: 0.97 to 1.02)",
+     "participants": 12721,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.00 (95% CI: 0.97 to 1.02)",
+     "participants": 12721,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.00 (95% CI: 0.97 to 1.02)",
+     "participants": 13930,
+     "n_studies": 9,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-qol",
+   "rq": "MS_SOC",
+   "outcome": "Quality of life (standardised scales)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: no standardised-scale data; one study reported resolution of fatigue on day 7 (RR 1.21, 95% CI 1.02 to 1.42)",
+     "participants": 309,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for indirectness. Downgraded one level for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "MD 1 higher (95% CI: 2.14 lower to 4.14 higher)",
+     "participants": 483,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same",
+     "comparability_note": "pub4 found no standardised quality-of-life data and reported resolution of fatigue narratively; from pub5 EQ-5D-5L at day 28"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "MD 1 higher (95% CI: 2.14 lower to 4.14 higher)",
+     "participants": 483,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "MD 1 higher (95% CI: 2.14 lower to 4.14 higher)",
+     "participants": 483,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-G34_AE",
+   "rq": "MS_SOC",
+   "outcome": "Grade 3 and 4 adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 0.90 (95% CI: 0.58 to 1.41)",
+     "participants": 905,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for publication bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.17 (95% CI: 0.96 to 1.42)",
+     "participants": 2392,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for publication bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.17 (95% CI: 0.96 to 1.42)",
+     "participants": 2392,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for publication bias."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.17 (95% CI: 0.96 to 1.42)",
+     "participants": 2392,
+     "n_studies": 6,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for publication bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SOC-SAE",
+   "rq": "MS_SOC",
+   "outcome": "Serious adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 1.24 (95% CI: 0.81 to 1.90)",
+     "participants": 414,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for publication bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.14 (95% CI: 0.91 to 1.44)",
+     "participants": 3901,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for publication bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.14 (95% CI: 0.91 to 1.44)",
+     "participants": 3901,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for publication bias."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.19 (95% CI: 1.02 to 1.38)",
+     "participants": 5298,
+     "n_studies": 11,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for publication bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SP-mortality28",
+   "rq": "MS_SP",
+   "outcome": "All-cause mortality at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 0.95 (95% CI: 0.17 to 5.29)",
+     "participants": 252,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 0.73 (95% CI: 0.45 to 1.19)",
+     "participants": 484,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 0.73 (95% CI: 0.45 to 1.19)",
+     "participants": 484,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.77 (95% CI: 0.53 to 1.10)",
+     "participants": 604,
+     "n_studies": 5,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SP-improvement",
+   "rq": "MS_SP",
+   "outcome": "Clinical improvement",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: one study reported improvement on a six-point scale (OR 1.5, 95% CI 0.83 to 2.68); another reported oxygenation measures",
+     "participants": 252,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Very low at pub4; pub5's SoF table for this comparison has no clinical improvement row."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SP-need_IMV",
+   "rq": "MS_SP",
+   "outcome": "Clinical worsening: need for invasive mechanical ventilation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 3.21 (95% CI: 0.38 to 27.40)",
+     "participants": 29,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('need for invasive mechanical ventilation or death at up to day 28')."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "rq": "MS_SP",
+   "outcome": "Clinical worsening: need for invasive mechanical ventilation or death at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 5.59 (95% CI: 0.29 to 108.38)",
+     "participants": 34,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 5.59 (95% CI: 0.29 to 108.38)",
+     "participants": 34,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 5.59 (95% CI: 0.29 to 108.38)",
+     "participants": 34,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SP-G34_AE",
+   "rq": "MS_SP",
+   "outcome": "Grade 3 and 4 adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: grade 3 (27/147 vs 17/72) and grade 4 (26/147 vs 15/72) events in one study",
+     "participants": 248,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "Narrative: grade 3 (27/147 vs 17/72) and grade 4 (26/147 vs 15/72) events",
+     "participants": 248,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "Narrative: grade 3 (27/147 vs 17/72) and grade 4 (26/147 vs 15/72) events",
+     "participants": 248,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "Narrative: grade 3 (27/147 vs 17/72) and grade 4 (26/147 vs 15/72) events",
+     "participants": 248,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for indirectness.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_SP-SAE",
+   "rq": "MS_SP",
+   "outcome": "Serious adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 0.73 (95% CI: 0.49 to 1.11)",
+     "participants": 219,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 0.80 (95% CI: 0.55 to 1.15)",
+     "participants": 327,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for publication bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 0.80 (95% CI: 0.55 to 1.15)",
+     "participants": 327,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for publication bias."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.82 (95% CI: 0.57 to 1.17)",
+     "participants": 447,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for publication bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MS_IG-mortality28",
+   "rq": "MS_IG",
+   "outcome": "All-cause mortality at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4 has no SoF table for convalescent plasma vs human immunoglobulin; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.07 (95% CI: 0.76 to 1.50)",
+     "participants": 190,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.07 (95% CI: 0.76 to 1.50)",
+     "participants": 190,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.07 (95% CI: 0.76 to 1.50)",
+     "participants": 190,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-mortality28",
+   "rq": "MILD_SOC",
+   "outcome": "All-cause mortality at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "RR 0.50 (95% CI: 0.09 to 2.65)",
+     "participants": 160,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "OR 0.36 (95% CI: 0.09 to 1.46)",
+     "participants": 536,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "comparability": "same",
+     "comparability_note": "pub4 'individuals with mild disease', from pub5 'outpatients with mild disease'"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "OR 0.36 (95% CI: 0.09 to 1.46)",
+     "participants": 536,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "OR 1.24 (95% CI: 0.33 to 4.60)",
+     "participants": 1004,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-worsening_pub4",
+   "rq": "MILD_SOC",
+   "outcome": "Clinical worsening: development of severe symptoms (as reported at pub4)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: one study reported severe respiratory disease (RR 0.52, 95% CI 0.29 to 0.94) and life-threatening disease (RR 0.83, 95% CI 0.27 to 2.62)",
+     "participants": 160,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub4; from pub5 the SoF tables report a different outcome definition instead ('admission to hospital or death within 28 days')."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-admission_or_death",
+   "rq": "MILD_SOC",
+   "outcome": "Admission to hospital or death within 28 days",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.05 (95% CI: 0.60 to 1.84)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.05 (95% CI: 0.60 to 1.84)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.45 (95% CI: 0.04 to 4.81)",
+     "participants": 493,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "rq": "MILD_SOC",
+   "outcome": "Time to symptom resolution",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4's SoF tables have no row for this outcome; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "HR 1.05 (95% CI: 0.85 to 1.30)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "HR 1.05 (95% CI: 0.85 to 1.30)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "HR 1.05 (95% CI: 0.85 to 1.30)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "rq": "MILD_SOC",
+   "outcome": "Quality of life (standardised scales)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "No study reported this outcome",
+     "n_studies": 0,
+     "source_note": "pub4 SoF 3 prints 'Quality of life ... (0 studies)', no grade: 'We did not identify any study reporting this outcome'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF 3 prints 'Quality of life ... (0 studies)', no grade: 'We did not identify any study reporting this outcome'.."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "No study reported this outcome",
+     "n_studies": 0,
+     "source_note": "pub5 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub5 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.."
+     }
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "No study reported this outcome",
+     "n_studies": 0,
+     "source_note": "pub6 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub6 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.."
+     }
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "No study reported this outcome",
+     "n_studies": 0,
+     "source_note": "pub7 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub7 SoF 4 prints a quality-of-life row with no grade: 'We did not identify any study reporting this outcome'.."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-G34_AE",
+   "rq": "MILD_SOC",
+   "outcome": "Grade 3 and 4 adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: no study reported grade 3 or 4 adverse events; one study reported no solicited adverse events in either group",
+     "participants": 160,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.29 (95% CI: 0.75 to 2.19)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.29 (95% CI: 0.75 to 2.19)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.29 (95% CI: 0.75 to 2.19)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SOC-SAE",
+   "rq": "MILD_SOC",
+   "outcome": "Serious adverse events",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "effect": "Narrative: no study reported serious adverse events; one study reported no serious solicited adverse events in either group",
+     "participants": 160,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "source_note": "Narrative SoF row: the review did not pool this outcome."
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.14 (95% CI: 0.66 to 1.94)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.14 (95% CI: 0.66 to 1.94)",
+     "participants": 376,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.84 (95% CI: 0.56 to 1.26)",
+     "participants": 494,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SP-mortality28",
+   "rq": "MILD_SP",
+   "outcome": "All-cause mortality at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4 has no SoF table for convalescent plasma vs standard plasma in mild disease; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "OR 0.30 (95% CI: 0.05 to 1.75)",
+     "participants": 1597,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "OR 0.30 (95% CI: 0.05 to 1.75)",
+     "participants": 1597,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.41 (95% CI: 0.05 to 3.06)",
+     "participants": 1597,
+     "n_studies": 2,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for imprecision.",
+     "comparability_note": "effect measure: Peto OR at pub5-pub6, RR at pub7",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SP-admission_or_death",
+   "rq": "MILD_SP",
+   "outcome": "Admission to hospital or death within 28 days",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4 has no SoF table for convalescent plasma vs standard plasma in mild disease; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 0.49 (95% CI: 0.31 to 0.75)",
+     "participants": 1595,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 0.49 (95% CI: 0.31 to 0.75)",
+     "participants": 1595,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 0.50 (95% CI: 0.32 to 0.78)",
+     "participants": 1597,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "MILD_SP-symptoms_resolved",
+   "rq": "MILD_SP",
+   "outcome": "All initial symptoms resolved at up to day 28",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2021-05-20",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub4 has no SoF table for convalescent plasma vs standard plasma in mild disease; first rated at pub5."
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2023-02-01",
+     "effect": "RR 1.12 (95% CI: 0.98 to 1.27)",
+     "participants": 416,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2023-05-10",
+     "effect": "RR 1.12 (95% CI: 0.98 to 1.27)",
+     "participants": 416,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-12",
+     "effect": "RR 1.12 (95% CI: 0.82 to 1.54)",
+     "participants": 416,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,824 @@
+{
+ "review_id": "review7",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:CRBSI:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Rickard 2008, Rickard 2009"
+   ]
+  },
+  "scenario_short_answer:CRBSI:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:CRBSI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:CRBSI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018"
+   ]
+  },
+  "temporal_mcq:CRBSI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "relative_time_mcq:CRBSI:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:CRBSI:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:CRBSI:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:CRBSI:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:CRBSI:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018"
+   ]
+  },
+  "change_explanation:CRBSI:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018"
+   ]
+  },
+  "temporal_scenario_short_answer:CRBSI:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "change_explanation:CRBSI:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "perturbation_detection:CRBSI:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Rickard 2008, Rickard 2009"
+   ]
+  },
+  "perturbation_detection:CRBSI:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:CRBSI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:CRBSI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018"
+   ]
+  },
+  "perturbation_detection:CRBSI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "scenario_short_answer:phlebitis:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Rickard 2008, Rickard 2009",
+    "no outcome data in excerpt of: Van Donk 2009"
+   ]
+  },
+  "temporal_mcq:phlebitis:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "scenario_short_answer:phlebitis:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:phlebitis:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Xu 2017"
+   ]
+  },
+  "scenario_short_answer:phlebitis:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014, Nishanth 2009",
+    "no outcome data in excerpt of: Chin 2018, Lin 2021, Lu 2021"
+   ]
+  },
+  "relative_time_mcq:phlebitis:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "change_explanation:phlebitis:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "temporal_scenario_short_answer:phlebitis:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:phlebitis:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:phlebitis:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Xu 2017"
+   ]
+  },
+  "change_explanation:phlebitis:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Xu 2017"
+   ]
+  },
+  "temporal_scenario_short_answer:phlebitis:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014, Nishanth 2009",
+    "no outcome data in excerpt of: Chin 2018, Lin 2021, Lu 2021"
+   ]
+  },
+  "change_explanation:phlebitis:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014, Nishanth 2009",
+    "no outcome data in excerpt of: Chin 2018, Lin 2021, Lu 2021"
+   ]
+  },
+  "event_sorting:phlebitis:pub2-pub3-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub2,pub3",
+    "no text for: Hosseinzadeh 2014, Nishanth 2009",
+    "no outcome data in excerpt of: Chin 2018, Lin 2021, Lu 2021"
+   ]
+  },
+  "perturbation_detection:phlebitis:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Rickard 2008, Rickard 2009",
+    "no outcome data in excerpt of: Van Donk 2009"
+   ]
+  },
+  "perturbation_detection:phlebitis:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "perturbation_detection:phlebitis:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:phlebitis:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Xu 2017"
+   ]
+  },
+  "perturbation_detection:phlebitis:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014, Nishanth 2009",
+    "no outcome data in excerpt of: Chin 2018, Lin 2021, Lu 2021"
+   ]
+  },
+  "temporal_mcq:phlebitis_device_days:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Rickard 2008, Rickard 2009",
+    "no outcome data in excerpt of: Van Donk 2009"
+   ]
+  },
+  "scenario_short_answer:phlebitis_device_days:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "temporal_mcq:phlebitis_device_days:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "scenario_short_answer:phlebitis_device_days:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "temporal_mcq:phlebitis_device_days:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:phlebitis_device_days:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Rickard 2008, Rickard 2009",
+    "no outcome data in excerpt of: Van Donk 2009"
+   ]
+  },
+  "perturbation_detection:phlebitis_device_days:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "temporal_mcq:cost:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Webster 2007, Webster 2008"
+   ]
+  },
+  "scenario_short_answer:cost:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "temporal_mcq:cost:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:cost:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:cost:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "relative_time_mcq:cost:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "change_explanation:cost:pub2-pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "temporal_scenario_short_answer:cost:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:cost:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:cost:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:cost:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:cost:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Webster 2007, Webster 2008"
+   ]
+  },
+  "perturbation_detection:cost:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "perturbation_detection:cost:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:cost:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:all_cause_BSI:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:all_cause_BSI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:all_cause_BSI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:all_cause_BSI:pub2": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:all_cause_BSI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "temporal_scenario_short_answer:all_cause_BSI:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:all_cause_BSI:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:all_cause_BSI:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:all_cause_BSI:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:all_cause_BSI:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:all_cause_BSI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:all_cause_BSI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:infiltration:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "temporal_mcq:infiltration:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018"
+   ]
+  },
+  "temporal_mcq:infiltration:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:infiltration:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018"
+   ]
+  },
+  "change_explanation:infiltration:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018"
+   ]
+  },
+  "perturbation_detection:infiltration:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Rickard 2012"
+   ]
+  },
+  "perturbation_detection:infiltration:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018"
+   ]
+  },
+  "scenario_short_answer:occlusion:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Rickard 2010, Rickard 2012, Van Donk 2009, Webster 2007, Webster 2008, Xu 2017"
+   ]
+  },
+  "temporal_mcq:occlusion:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018, Li 2021, Lin 2021, Lu 2021, Vendramim 2020"
+   ]
+  },
+  "scenario_short_answer:occlusion:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:occlusion:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018, Li 2021, Lin 2021, Lu 2021, Vendramim 2020"
+   ]
+  },
+  "change_explanation:occlusion:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018, Li 2021, Lin 2021, Lu 2021, Vendramim 2020"
+   ]
+  },
+  "perturbation_detection:occlusion:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Vendramim 2018",
+    "no outcome data in excerpt of: Rickard 2010, Rickard 2012, Van Donk 2009, Webster 2007, Webster 2008, Xu 2017"
+   ]
+  },
+  "perturbation_detection:occlusion:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014",
+    "no outcome data in excerpt of: Chin 2018, Li 2021, Lin 2021, Lu 2021, Vendramim 2020"
+   ]
+  },
+  "scenario_short_answer:primary_BSI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:primary_BSI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:primary_BSI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:local_infection:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "scenario_short_answer:local_infection:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:local_infection:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "scenario_short_answer:mortality:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:mortality:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:mortality:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:CRBSI:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Hosseinzadeh 2014"
+   ]
+  },
+  "context_misalignment:CRBSI:pub2-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub2",
+    "no text for: Hosseinzadeh 2014"
+   ]
+  }
+ }
+}

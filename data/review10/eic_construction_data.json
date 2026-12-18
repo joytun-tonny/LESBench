@@ -1,0 +1,1347 @@
+{
+ "hops": [
+  {
+   "thread_id": "P-E-qol",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Ridder 2013",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "new_papers": [
+    "Ridder 2013",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "P-E-qol",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Ridder 2013",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "target_papers": [
+    "Ridder 2013",
+    "Raglio 2015",
+    "Hsu 2015",
+    "Cooke 2010",
+    "Narme 2012-study 1a",
+    "Narme 2012-study 1",
+    "Narme 2014",
+    "Liesk 2015",
+    "Cho 2016"
+   ],
+   "new_papers": [
+    "Raglio 2015",
+    "Hsu 2015",
+    "Cho 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "P-E-dep",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "P-E-dep",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Raglio 2015",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014",
+    "Thornley 2016"
+   ],
+   "new_papers": [
+    "Raglio 2015",
+    "Thornley 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "P-E-anx",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sung 2012",
+    "Sakamoto 2013",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sung 2012",
+    "Sakamoto 2013",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "P-E-anx",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sung 2012",
+    "Sakamoto 2013",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Raglio 2010a",
+    "Sung 2012",
+    "Sakamoto 2013",
+    "Raglio 2015",
+    "Guétin 2009",
+    "Cooke 2010",
+    "Narme 2012-study 1",
+    "Narme 2012-study 1a",
+    "Vink 2013",
+    "Narme 2014",
+    "Thornley 2016"
+   ],
+   "new_papers": [
+    "Raglio 2015",
+    "Thornley 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 13
+  },
+  {
+   "thread_id": "P-E-agit",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Clark 1998",
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Sung 2012",
+    "Ceccato 2012",
+    "Sakamoto 2013",
+    "Ridder 2013",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Clark 1998",
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Sung 2012",
+    "Ceccato 2012",
+    "Sakamoto 2013",
+    "Ridder 2013",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 12
+  },
+  {
+   "thread_id": "P-E-agit",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Clark 1998",
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Sung 2012",
+    "Ceccato 2012",
+    "Sakamoto 2013",
+    "Ridder 2013",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Clark 1998",
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Sung 2012",
+    "Ridder 2013",
+    "Sakamoto 2013",
+    "Raglio 2015",
+    "Cooke 2010",
+    "Vink 2013",
+    "Narme 2014",
+    "Thornley 2016"
+   ],
+   "new_papers": [
+    "Raglio 2015",
+    "Thornley 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 14
+  },
+  {
+   "thread_id": "P-E-beh",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sakamoto 2013",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sakamoto 2013",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "P-E-beh",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sakamoto 2013",
+    "Vink 2013",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Sakamoto 2013",
+    "Lyu 2014",
+    "Raglio 2015",
+    "Hsu 2015",
+    "Vink 2013",
+    "Narme 2014",
+    "Thornley 2016"
+   ],
+   "new_papers": [
+    "Lyu 2014",
+    "Raglio 2015",
+    "Hsu 2015",
+    "Thornley 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "P-E-cog",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Raglio 2010a",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Guétin 2009",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "new_papers": [
+    "Raglio 2010a",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Guétin 2009",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "P-E-cog",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Raglio 2010a",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Guétin 2009",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "target_papers": [
+    "Raglio 2010b",
+    "Lin 2011",
+    "Ceccato 2012",
+    "Lyu 2014",
+    "Guétin 2009",
+    "Narme 2014",
+    "Liesk 2015"
+   ],
+   "new_papers": [
+    "Raglio 2010b",
+    "Lyu 2014"
+   ],
+   "dropped_papers": [
+    "Raglio 2010a"
+   ],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "OA-E-social",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2012-study 1",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2012-study 1",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "OA-E-social",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2012-study 1",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2012-study 1",
+    "Narme 2014"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "OA-E-social",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2012-study 1",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Narme 2012-study 1",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Reschke-Hernández 2019"
+   ],
+   "new_papers": [
+    "Narme 2012-study 2",
+    "Reschke-Hernández 2019"
+   ],
+   "dropped_papers": [
+    "Narme 2012-study 1a"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "P-L-qol",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "P-L-qol",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Raglio 2015",
+    "Hsu 2015",
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Raglio 2015",
+    "Hsu 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "P-L-dep",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Guétin 2009",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Guétin 2009",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "P-L-dep",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Guétin 2009",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Raglio 2015",
+    "Guétin 2009",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Raglio 2010a",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [
+    "Raglio 2010b"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "P-L-anx",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Guétin 2009",
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Guétin 2009",
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "P-L-anx",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Guétin 2009",
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Guétin 2009",
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Raglio 2010a",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [
+    "Raglio 2010b"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "P-L-agit",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "P-L-agit",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Lin 2011",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Lin 2011",
+    "Raglio 2015",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Raglio 2010a",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [
+    "Raglio 2010b"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "P-L-beh",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "P-L-beh",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010b",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Svansdottir 2006",
+    "Raglio 2010a",
+    "Lyu 2014",
+    "Raglio 2015",
+    "Hsu 2015",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Raglio 2010a",
+    "Lyu 2014",
+    "Raglio 2015",
+    "Hsu 2015"
+   ],
+   "dropped_papers": [
+    "Raglio 2010b"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "UC-L-cog-pub3",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lin 2011"
+   ],
+   "new_papers": [
+    "Lin 2011"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "P-L-cog",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lin 2011",
+    "Lyu 2014"
+   ],
+   "new_papers": [
+    "Lin 2011",
+    "Lyu 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "OA-L-social",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "OA-L-social",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "OA-L-social",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Narme 2012-study 1a",
+    "Narme 2014"
+   ],
+   "target_papers": [
+    "Narme 2012-study 2",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Narme 2012-study 2"
+   ],
+   "dropped_papers": [
+    "Narme 2012-study 1a"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "UC-E-qol",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Hsu 2015",
+    "Raglio 2015",
+    "Ridder 2013"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Hsu 2015",
+    "Raglio 2015",
+    "Ridder 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "UC-E-dep",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Ceccato 2012",
+    "Giovagnoli 2018",
+    "Gómez-Gallego 2021",
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Ceccato 2012",
+    "Giovagnoli 2018",
+    "Gómez-Gallego 2021",
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "UC-E-anx",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Giovagnoli 2018",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Sung 2012",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Giovagnoli 2018",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Sung 2012",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "UC-E-agit",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Ceccato 2012",
+    "Clark 1998",
+    "Giovagnoli 2018",
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Ridder 2013",
+    "Sakamoto 2013",
+    "Sung 2012",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Ceccato 2012",
+    "Clark 1998",
+    "Giovagnoli 2018",
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Ridder 2013",
+    "Sakamoto 2013",
+    "Sung 2012",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "UC-E-beh",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Giovagnoli 2018",
+    "Gómez-Gallego 2021",
+    "Hsu 2015",
+    "Lyu 2014",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Giovagnoli 2018",
+    "Gómez-Gallego 2021",
+    "Hsu 2015",
+    "Lyu 2014",
+    "Raglio 2010a",
+    "Raglio 2010b",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "UC-E-social",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Giovagnoli 2018",
+    "Tang 2018"
+   ],
+   "new_papers": [
+    "Giovagnoli 2018",
+    "Tang 2018"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "UC-E-cog",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Ceccato 2012",
+    "Giovagnoli 2018",
+    "Gómez-Gallego 2021",
+    "Lin 2011",
+    "Lyu 2014",
+    "Raglio 2010b",
+    "Tang 2018"
+   ],
+   "new_papers": [
+    "Ceccato 2012",
+    "Giovagnoli 2018",
+    "Gómez-Gallego 2021",
+    "Lin 2011",
+    "Lyu 2014",
+    "Raglio 2010b",
+    "Tang 2018"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "UC-L-qol",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Hsu 2015",
+    "Raglio 2015"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Hsu 2015",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "UC-L-dep",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "UC-L-anx",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "UC-L-agit",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Lin 2011",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "UC-L-beh",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Hsu 2015",
+    "Lyu 2014",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Hsu 2015",
+    "Lyu 2014",
+    "Raglio 2010a",
+    "Raglio 2015",
+    "Svansdottir 2006"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "UC-L-social",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "UC-L-cog",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lin 2011",
+    "Lyu 2014"
+   ],
+   "new_papers": [
+    "Lin 2011",
+    "Lyu 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "OA-E-qol",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Cho 2016",
+    "Cooke 2010",
+    "Liesk 2015",
+    "Narme 2012-study 1",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015",
+    "Reschke-Hernández 2019"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Cho 2016",
+    "Cooke 2010",
+    "Liesk 2015",
+    "Narme 2012-study 1",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015",
+    "Reschke-Hernández 2019"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "OA-E-dep",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Cooke 2010",
+    "Guétin 2009",
+    "Gómez-Gallego 2021",
+    "Liu 2021",
+    "Narme 2014",
+    "Raglio 2015",
+    "Thornley 2016",
+    "Vink 2013",
+    "Werner 2017"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Cooke 2010",
+    "Guétin 2009",
+    "Gómez-Gallego 2021",
+    "Liu 2021",
+    "Narme 2014",
+    "Raglio 2015",
+    "Thornley 2016",
+    "Vink 2013",
+    "Werner 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "OA-E-anx",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Cooke 2010",
+    "Guétin 2009",
+    "Liu 2021",
+    "Narme 2012-study 1",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Thornley 2016",
+    "Vink 2013"
+   ],
+   "new_papers": [
+    "Cooke 2010",
+    "Guétin 2009",
+    "Liu 2021",
+    "Narme 2012-study 1",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Thornley 2016",
+    "Vink 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "OA-E-agit",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Cooke 2010",
+    "Narme 2014",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Thornley 2016",
+    "Vink 2013"
+   ],
+   "new_papers": [
+    "Cooke 2010",
+    "Narme 2014",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Thornley 2016",
+    "Vink 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "OA-E-beh",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Gómez-Gallego 2021",
+    "Lyu 2014",
+    "Narme 2014",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Thornley 2016",
+    "Vink 2013"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Gómez-Gallego 2021",
+    "Lyu 2014",
+    "Narme 2014",
+    "Raglio 2015",
+    "Sakamoto 2013",
+    "Thornley 2016",
+    "Vink 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "OA-E-cog",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Guétin 2009",
+    "Gómez-Gallego 2021",
+    "Liesk 2015",
+    "Lyu 2014",
+    "Narme 2014"
+   ],
+   "new_papers": [
+    "Guétin 2009",
+    "Gómez-Gallego 2021",
+    "Liesk 2015",
+    "Lyu 2014",
+    "Narme 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "OA-L-qol",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "OA-L-dep",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Guétin 2009",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Guétin 2009",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "OA-L-anx",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Guétin 2009",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "new_papers": [
+    "Guétin 2009",
+    "Narme 2012-study 2",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "OA-L-agit",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "new_papers": [
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "OA-L-beh",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Baker 2022",
+    "Lyu 2014",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "new_papers": [
+    "Baker 2022",
+    "Lyu 2014",
+    "Narme 2014",
+    "Raglio 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "OA-L-cog",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lyu 2014"
+   ],
+   "new_papers": [
+    "Lyu 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  }
+ ]
+}

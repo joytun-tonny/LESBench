@@ -1,0 +1,372 @@
+{
+ "stats": {
+  "review1": {
+   "cochrane_id": "CD010216",
+   "title": "Electronic cigarettes for smoking cessation",
+   "graded_versions": 10,
+   "span": "2014--26",
+   "first": "2014-12-17",
+   "last": "2026-08-26",
+   "threads": 9,
+   "transitions": 67,
+   "changed": 10,
+   "up": 8,
+   "down": 2,
+   "scope_changed": 0,
+   "items": 351,
+   "by_category": {
+    "state_lookup": 110,
+    "change_explanation": 67,
+    "change_detection": 40,
+    "stale_claim_verification": 132,
+    "abstention": 2
+   },
+   "eic": true
+  },
+  "review2": {
+   "cochrane_id": "CD002042",
+   "title": "Transfusion thresholds and other strategies for guiding red blood cell transfusion",
+   "graded_versions": 3,
+   "span": "2016--25",
+   "first": "2016-10-12",
+   "last": "2025-10-20",
+   "threads": 16,
+   "transitions": 14,
+   "changed": 5,
+   "up": 3,
+   "down": 2,
+   "scope_changed": 7,
+   "items": 110,
+   "by_category": {
+    "state_lookup": 37,
+    "change_explanation": 14,
+    "change_detection": 13,
+    "stale_claim_verification": 40,
+    "abstention": 6
+   },
+   "eic": true
+  },
+  "review3": {
+   "cochrane_id": "CD004366",
+   "title": "Exercise for depression",
+   "graded_versions": 2,
+   "span": "2013--26",
+   "first": "2013-09-12",
+   "last": "2026-01-08",
+   "threads": 29,
+   "transitions": 9,
+   "changed": 5,
+   "up": 0,
+   "down": 5,
+   "scope_changed": 0,
+   "items": 110,
+   "by_category": {
+    "state_lookup": 42,
+    "change_explanation": 9,
+    "stale_claim_verification": 45,
+    "change_detection": 4,
+    "abstention": 10
+   },
+   "eic": true
+  },
+  "review4": {
+   "cochrane_id": "CD013600",
+   "title": "Convalescent plasma for people with COVID-19",
+   "graded_versions": 4,
+   "span": "2021--26",
+   "first": "2021-05-20",
+   "last": "2026-05-12",
+   "threads": 26,
+   "transitions": 29,
+   "changed": 7,
+   "up": 4,
+   "down": 3,
+   "scope_changed": 0,
+   "items": 245,
+   "by_category": {
+    "state_lookup": 88,
+    "change_explanation": 29,
+    "change_detection": 20,
+    "stale_claim_verification": 89,
+    "abstention": 19
+   },
+   "eic": true
+  },
+  "review5": {
+   "cochrane_id": "CD005343",
+   "title": "Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer",
+   "graded_versions": 5,
+   "span": "2019--26",
+   "first": "2019-10-31",
+   "last": "2026-07-29",
+   "threads": 10,
+   "transitions": 20,
+   "changed": 4,
+   "up": 3,
+   "down": 1,
+   "scope_changed": 3,
+   "items": 135,
+   "by_category": {
+    "state_lookup": 49,
+    "change_explanation": 20,
+    "change_detection": 13,
+    "stale_claim_verification": 49,
+    "abstention": 4
+   },
+   "eic": true
+  },
+  "review6": {
+   "cochrane_id": "CD004863",
+   "title": "Early erythropoiesis-stimulating agents in preterm or low-birthweight infants",
+   "graded_versions": 3,
+   "span": "2017--26",
+   "first": "2017-11-16",
+   "last": "2026-05-22",
+   "threads": 15,
+   "transitions": 4,
+   "changed": 1,
+   "up": 0,
+   "down": 1,
+   "scope_changed": 4,
+   "items": 87,
+   "by_category": {
+    "state_lookup": 34,
+    "change_explanation": 4,
+    "stale_claim_verification": 36,
+    "change_detection": 2,
+    "abstention": 11
+   },
+   "eic": true
+  },
+  "review7": {
+   "cochrane_id": "CD007798",
+   "title": "Clinically indicated versus routine removal of peripheral venous catheters",
+   "graded_versions": 5,
+   "span": "2010--26",
+   "first": "2010-03-17",
+   "last": "2026-01-27",
+   "threads": 10,
+   "transitions": 15,
+   "changed": 8,
+   "up": 0,
+   "down": 8,
+   "scope_changed": 0,
+   "items": 96,
+   "by_category": {
+    "state_lookup": 34,
+    "change_explanation": 15,
+    "change_detection": 8,
+    "stale_claim_verification": 28,
+    "abstention": 11
+   },
+   "eic": true
+  },
+  "review8": {
+   "cochrane_id": "CD007131",
+   "title": "Interventions to promote patient utilisation of cardiac rehabilitation",
+   "graded_versions": 2,
+   "span": "2019--26",
+   "first": "2019-02-01",
+   "last": "2026-02-24",
+   "threads": 5,
+   "transitions": 3,
+   "changed": 1,
+   "up": 1,
+   "down": 0,
+   "scope_changed": 0,
+   "items": 23,
+   "by_category": {
+    "state_lookup": 9,
+    "change_explanation": 3,
+    "stale_claim_verification": 9,
+    "change_detection": 1,
+    "abstention": 1
+   },
+   "eic": true
+  },
+  "review9": {
+   "cochrane_id": "CD000323",
+   "title": "Swallowing therapy for dysphagia in acute and subacute stroke",
+   "graded_versions": 2,
+   "span": "2018--26",
+   "first": "2018-10-30",
+   "last": "2026-08-10",
+   "threads": 62,
+   "transitions": 0,
+   "changed": 0,
+   "up": 0,
+   "down": 0,
+   "scope_changed": 0,
+   "items": 107,
+   "by_category": {
+    "state_lookup": 42,
+    "abstention": 23,
+    "stale_claim_verification": 42
+   },
+   "eic": false
+  },
+  "review10": {
+   "cochrane_id": "CD003477",
+   "title": "Music-based therapeutic interventions for people with dementia",
+   "graded_versions": 3,
+   "span": "2017--25",
+   "first": "2017-05-02",
+   "last": "2025-03-07",
+   "threads": 41,
+   "transitions": 15,
+   "changed": 7,
+   "up": 7,
+   "down": 0,
+   "scope_changed": 0,
+   "items": 145,
+   "by_category": {
+    "state_lookup": 63,
+    "change_explanation": 15,
+    "stale_claim_verification": 59,
+    "change_detection": 7,
+    "abstention": 1
+   },
+   "eic": true
+  }
+ },
+ "total": {
+  "graded_versions": 39,
+  "threads": 223,
+  "transitions": 176,
+  "changed": 48,
+  "up": 26,
+  "down": 22,
+  "scope_changed": 14,
+  "items": 1409,
+  "by_category": {
+   "state_lookup": 508,
+   "change_explanation": 176,
+   "change_detection": 108,
+   "stale_claim_verification": 529,
+   "abstention": 88
+  },
+  "reviews_with_change": 9,
+  "reviews_with_down": 7,
+  "max_changes_one_review": 10
+ },
+ "abstention_all_items": {
+  "parametric": {
+   "pooled": [
+    49.4,
+    38.8
+   ],
+   "by_model": {
+    "claude-haiku-4.5": [
+     71.6,
+     83.9
+    ],
+    "deepseek-v3.1": [
+     36.7,
+     23.2
+    ],
+    "qwen3-235b-2507": [
+     29.2,
+     13.5
+    ],
+    "gpt-5-mini": [
+     60.2,
+     34.8
+    ]
+   },
+   "n_no_rating": 88,
+   "n_rated_tier_questions": 1298
+  },
+  "gold": {
+   "pooled": [
+    100.0,
+    0.3
+   ],
+   "by_model": {
+    "claude-haiku-4.5": [
+     100.0,
+     0.5
+    ],
+    "deepseek-v3.1": [
+     100.0,
+     0.8
+    ],
+    "qwen3-235b-2507": [
+     100.0,
+     0.0
+    ],
+    "gpt-5-mini": [
+     100.0,
+     0.0
+    ]
+   },
+   "n_no_rating": 88,
+   "n_rated_tier_questions": 1298
+  }
+ },
+ "contamination": {
+  "cutoff": "2025-10-15",
+  "n_before": 344,
+  "n_after": 164,
+  "parametric_before": 25.5,
+  "parametric_after": 15.0,
+  "gold_before": 99.8,
+  "gold_after": 99.5,
+  "gold_state_lookup": 99.7
+ },
+ "prior_split": {
+  "eic_all": {
+   "with_prior": {
+    "items": 949,
+    "share": 73,
+    "hops": 244,
+    "eic": 54.0,
+    "eic_eg": 68.2
+   },
+   "no_prior": {
+    "items": 353,
+    "hops": 196,
+    "eic": 27.2,
+    "eic_eg": 38.8
+   }
+  },
+  "text_complete": {
+   "with_prior": {
+    "items": 738,
+    "share": 76,
+    "hops": 205,
+    "eic": 58.0,
+    "eic_eg": 67.3
+   },
+   "no_prior": {
+    "items": 229,
+    "hops": 134,
+    "eic": 32.4,
+    "eic_eg": 40.1
+   }
+  },
+  "inputs_complete": {
+   "with_prior": {
+    "items": 536,
+    "share": 83,
+    "hops": 151,
+    "eic": 66.0,
+    "eic_eg": 73.9
+   },
+   "no_prior": {
+    "items": 109,
+    "hops": 74,
+    "eic": 50.8,
+    "eic_eg": 58.6
+   }
+  }
+ },
+ "all_items": {
+  "parametric": 22.8,
+  "gold": 99.8
+ },
+ "baselines_all_items": {
+  "chance": 21.8,
+  "majority": 34.7,
+  "prior_tier": 52.2
+ }
+}

@@ -1,0 +1,1340 @@
+{
+ "review_id": "review10",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:P-E-qol:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1, Narme 2012-study 1a, Liesk 2015",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "scenario_short_answer:P-E-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Cho 2016"
+   ]
+  },
+  "relative_time_mcq:P-E-qol:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Cho 2016"
+   ]
+  },
+  "change_explanation:P-E-qol:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Cho 2016"
+   ]
+  },
+  "perturbation_detection:P-E-qol:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1, Narme 2012-study 1a, Liesk 2015",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-E-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Cho 2016"
+   ]
+  },
+  "temporal_mcq:P-E-dep:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a",
+    "no outcome data in excerpt of: Svansdottir 2006, Lin 2011, Vink 2013, Narme 2014"
+   ]
+  },
+  "scenario_short_answer:P-E-dep:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "temporal_scenario_short_answer:P-E-dep:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "change_explanation:P-E-dep:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "perturbation_detection:P-E-dep:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a",
+    "no outcome data in excerpt of: Svansdottir 2006, Lin 2011, Vink 2013, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-E-dep:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "temporal_mcq:P-E-anx:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a, Narme 2012-study 1, Narme 2012-study 1a",
+    "no outcome data in excerpt of: Raglio 2010b, Sakamoto 2013, Cooke 2010, Narme 2014"
+   ]
+  },
+  "scenario_short_answer:P-E-anx:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "relative_time_qa:P-E-anx:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "change_explanation:P-E-anx:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "perturbation_detection:P-E-anx:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a, Narme 2012-study 1, Narme 2012-study 1a",
+    "no outcome data in excerpt of: Raglio 2010b, Sakamoto 2013, Cooke 2010, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-E-anx:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "temporal_mcq:P-E-agit:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Clark 1998, Raglio 2010a",
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Lin 2011, Ceccato 2012, Sakamoto 2013, Ridder 2013, Cooke 2010, Vink 2013, Narme 2014"
+   ]
+  },
+  "scenario_short_answer:P-E-agit:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "temporal_scenario_short_answer:P-E-agit:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "change_explanation:P-E-agit:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "perturbation_detection:P-E-agit:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Clark 1998, Raglio 2010a",
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Lin 2011, Ceccato 2012, Sakamoto 2013, Ridder 2013, Cooke 2010, Vink 2013, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-E-agit:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "temporal_mcq:P-E-beh:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a",
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Sakamoto 2013, Vink 2013, Narme 2014"
+   ]
+  },
+  "scenario_short_answer:P-E-beh:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "relative_time_mcq:P-E-beh:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "change_explanation:P-E-beh:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "perturbation_detection:P-E-beh:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a",
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Sakamoto 2013, Vink 2013, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-E-beh:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Thornley 2016"
+   ]
+  },
+  "temporal_mcq:P-E-cog:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a, Liesk 2015",
+    "no outcome data in excerpt of: Lin 2011, Guétin 2009"
+   ]
+  },
+  "scenario_short_answer:P-E-cog:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b, Lyu 2014"
+   ]
+  },
+  "temporal_scenario_short_answer:P-E-cog:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b, Lyu 2014"
+   ]
+  },
+  "change_explanation:P-E-cog:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b, Lyu 2014"
+   ]
+  },
+  "perturbation_detection:P-E-cog:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010a, Liesk 2015",
+    "no outcome data in excerpt of: Lin 2011, Guétin 2009"
+   ]
+  },
+  "perturbation_detection:P-E-cog:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b, Lyu 2014"
+   ]
+  },
+  "temporal_mcq:OA-E-social:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a, Narme 2012-study 1",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "scenario_short_answer:OA-E-social:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:OA-E-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Reschke-Hernández 2019"
+   ]
+  },
+  "relative_time_qa:OA-E-social:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:OA-E-social:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:OA-E-social:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Reschke-Hernández 2019"
+   ]
+  },
+  "change_explanation:OA-E-social:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Reschke-Hernández 2019"
+   ]
+  },
+  "perturbation_detection:OA-E-social:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a, Narme 2012-study 1",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:OA-E-social:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:OA-E-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Reschke-Hernández 2019"
+   ]
+  },
+  "scenario_short_answer:P-L-qol:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "temporal_mcq:P-L-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:P-L-qol:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:P-L-qol:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:P-L-qol:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-L-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:P-L-dep:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Svansdottir 2006, Lin 2011, Narme 2014"
+   ]
+  },
+  "temporal_mcq:P-L-dep:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:P-L-dep:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:P-L-dep:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:P-L-dep:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Svansdottir 2006, Lin 2011, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-L-dep:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:P-L-anx:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a",
+    "no outcome data in excerpt of: Raglio 2010b, Narme 2014"
+   ]
+  },
+  "temporal_mcq:P-L-anx:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a"
+   ]
+  },
+  "relative_time_qa:P-L-anx:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a"
+   ]
+  },
+  "change_explanation:P-L-anx:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a"
+   ]
+  },
+  "perturbation_detection:P-L-anx:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a",
+    "no outcome data in excerpt of: Raglio 2010b, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-L-anx:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a"
+   ]
+  },
+  "scenario_short_answer:P-L-agit:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Lin 2011, Narme 2014"
+   ]
+  },
+  "temporal_mcq:P-L-agit:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "temporal_scenario_short_answer:P-L-agit:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "change_explanation:P-L-agit:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "perturbation_detection:P-L-agit:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Lin 2011, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-L-agit:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "scenario_short_answer:P-L-beh:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Narme 2014"
+   ]
+  },
+  "temporal_mcq:P-L-beh:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "relative_time_mcq:P-L-beh:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "change_explanation:P-L-beh:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "perturbation_detection:P-L-beh:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Svansdottir 2006, Raglio 2010b, Narme 2014"
+   ]
+  },
+  "perturbation_detection:P-L-beh:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015"
+   ]
+  },
+  "scenario_short_answer:UC-L-cog-pub3:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Lin 2011"
+   ]
+  },
+  "perturbation_detection:UC-L-cog-pub3:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Lin 2011"
+   ]
+  },
+  "temporal_mcq:P-L-cog:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Lin 2011"
+   ]
+  },
+  "perturbation_detection:P-L-cog:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Lin 2011"
+   ]
+  },
+  "scenario_short_answer:OA-L-social:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "temporal_mcq:OA-L-social:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:OA-L-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2"
+   ]
+  },
+  "temporal_scenario_short_answer:OA-L-social:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:OA-L-social:pub3-pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:OA-L-social:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2"
+   ]
+  },
+  "change_explanation:OA-L-social:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2"
+   ]
+  },
+  "perturbation_detection:OA-L-social:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1a",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:OA-L-social:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:OA-L-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2"
+   ]
+  },
+  "temporal_mcq:UC-E-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:UC-E-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:UC-E-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b",
+    "no outcome data in excerpt of: Lin 2011, Svansdottir 2006"
+   ]
+  },
+  "perturbation_detection:UC-E-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b",
+    "no outcome data in excerpt of: Lin 2011, Svansdottir 2006"
+   ]
+  },
+  "temporal_mcq:UC-E-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b",
+    "no outcome data in excerpt of: Raglio 2010a, Sakamoto 2013"
+   ]
+  },
+  "perturbation_detection:UC-E-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Raglio 2010b",
+    "no outcome data in excerpt of: Raglio 2010a, Sakamoto 2013"
+   ]
+  },
+  "scenario_short_answer:UC-E-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Clark 1998, Raglio 2010b",
+    "no outcome data in excerpt of: Ceccato 2012, Giovagnoli 2018, Lin 2011, Raglio 2010a, Ridder 2013, Sakamoto 2013, Svansdottir 2006"
+   ]
+  },
+  "perturbation_detection:UC-E-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Clark 1998, Raglio 2010b",
+    "no outcome data in excerpt of: Ceccato 2012, Giovagnoli 2018, Lin 2011, Raglio 2010a, Ridder 2013, Sakamoto 2013, Svansdottir 2006"
+   ]
+  },
+  "temporal_mcq:UC-E-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014, Raglio 2010b",
+    "no outcome data in excerpt of: Gómez-Gallego 2021, Raglio 2010a, Sakamoto 2013, Svansdottir 2006"
+   ]
+  },
+  "perturbation_detection:UC-E-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014, Raglio 2010b",
+    "no outcome data in excerpt of: Gómez-Gallego 2021, Raglio 2010a, Sakamoto 2013, Svansdottir 2006"
+   ]
+  },
+  "scenario_short_answer:UC-E-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Giovagnoli 2018, Tang 2018"
+   ]
+  },
+  "perturbation_detection:UC-E-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Giovagnoli 2018, Tang 2018"
+   ]
+  },
+  "temporal_mcq:UC-E-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014, Raglio 2010b",
+    "no outcome data in excerpt of: Lin 2011, Tang 2018"
+   ]
+  },
+  "perturbation_detection:UC-E-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014, Raglio 2010b",
+    "no outcome data in excerpt of: Lin 2011, Tang 2018"
+   ]
+  },
+  "scenario_short_answer:UC-L-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:UC-L-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:UC-L-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Lin 2011, Svansdottir 2006"
+   ]
+  },
+  "perturbation_detection:UC-L-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Lin 2011, Svansdottir 2006"
+   ]
+  },
+  "scenario_short_answer:UC-L-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a"
+   ]
+  },
+  "perturbation_detection:UC-L-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Raglio 2010a"
+   ]
+  },
+  "temporal_mcq:UC-L-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Lin 2011, Raglio 2010a, Raglio 2015, Svansdottir 2006"
+   ]
+  },
+  "perturbation_detection:UC-L-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Lin 2011, Raglio 2010a, Raglio 2015, Svansdottir 2006"
+   ]
+  },
+  "scenario_short_answer:UC-L-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015, Svansdottir 2006"
+   ]
+  },
+  "perturbation_detection:UC-L-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Raglio 2010a, Raglio 2015, Svansdottir 2006"
+   ]
+  },
+  "temporal_mcq:UC-L-social:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:UC-L-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Lin 2011"
+   ]
+  },
+  "perturbation_detection:UC-L-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Lin 2011"
+   ]
+  },
+  "scenario_short_answer:OA-E-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Cho 2016, Liesk 2015, Narme 2012-study 1, Narme 2012-study 2",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:OA-E-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Cho 2016, Liesk 2015, Narme 2012-study 1, Narme 2012-study 2",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "temporal_mcq:OA-E-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Narme 2014, Thornley 2016, Vink 2013"
+   ]
+  },
+  "perturbation_detection:OA-E-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Narme 2014, Thornley 2016, Vink 2013"
+   ]
+  },
+  "scenario_short_answer:OA-E-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1, Narme 2012-study 2",
+    "no outcome data in excerpt of: Cooke 2010, Narme 2014, Sakamoto 2013, Thornley 2016"
+   ]
+  },
+  "perturbation_detection:OA-E-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 1, Narme 2012-study 2",
+    "no outcome data in excerpt of: Cooke 2010, Narme 2014, Sakamoto 2013, Thornley 2016"
+   ]
+  },
+  "temporal_mcq:OA-E-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Cooke 2010, Narme 2014, Sakamoto 2013, Thornley 2016, Vink 2013"
+   ]
+  },
+  "perturbation_detection:OA-E-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Cooke 2010, Narme 2014, Sakamoto 2013, Thornley 2016, Vink 2013"
+   ]
+  },
+  "scenario_short_answer:OA-E-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Gómez-Gallego 2021, Narme 2014, Sakamoto 2013, Thornley 2016, Vink 2013"
+   ]
+  },
+  "perturbation_detection:OA-E-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Gómez-Gallego 2021, Narme 2014, Sakamoto 2013, Thornley 2016, Vink 2013"
+   ]
+  },
+  "temporal_mcq:OA-E-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Liesk 2015, Lyu 2014",
+    "no outcome data in excerpt of: Guétin 2009"
+   ]
+  },
+  "perturbation_detection:OA-E-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Liesk 2015, Lyu 2014",
+    "no outcome data in excerpt of: Guétin 2009"
+   ]
+  },
+  "scenario_short_answer:OA-L-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:OA-L-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "temporal_mcq:OA-L-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:OA-L-dep:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "scenario_short_answer:OA-L-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "perturbation_detection:OA-L-anx:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Narme 2014"
+   ]
+  },
+  "temporal_mcq:OA-L-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Narme 2014, Raglio 2015"
+   ]
+  },
+  "perturbation_detection:OA-L-agit:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Narme 2014, Raglio 2015"
+   ]
+  },
+  "scenario_short_answer:OA-L-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Narme 2014, Raglio 2015"
+   ]
+  },
+  "perturbation_detection:OA-L-beh:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014",
+    "no outcome data in excerpt of: Narme 2014, Raglio 2015"
+   ]
+  },
+  "temporal_mcq:OA-L-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014"
+   ]
+  },
+  "perturbation_detection:OA-L-cog:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lyu 2014"
+   ]
+  },
+  "context_misalignment_mcq:OA-L-social:pub3-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub3",
+    "no text for: Narme 2012-study 2"
+   ]
+  },
+  "context_misalignment:OA-L-social:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2"
+   ]
+  },
+  "context_misalignment_mcq:OA-E-social:pub3-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub3",
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Reschke-Hernández 2019"
+   ]
+  },
+  "context_misalignment:OA-E-social:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Narme 2012-study 2",
+    "no outcome data in excerpt of: Reschke-Hernández 2019"
+   ]
+  }
+ }
+}

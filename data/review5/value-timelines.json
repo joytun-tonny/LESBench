@@ -1,0 +1,559 @@
+{
+ "review": "Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer",
+ "cochrane_id": "CD005343",
+ "pub_version_dates": {
+  "pub4": "2019-10-31",
+  "pub5": "2021-02-05",
+  "pub6": "2021-07-30",
+  "pub7": "2025-02-10",
+  "pub8": "2026-07-29"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub4": "10.1002/14651858.CD005343.pub4",
+  "pub5": "10.1002/14651858.CD005343.pub5",
+  "pub6": "10.1002/14651858.CD005343.pub6",
+  "pub7": "10.1002/14651858.CD005343.pub7",
+  "pub8": "10.1002/14651858.CD005343.pub8"
+ },
+ "republications": [
+  "pub5"
+ ],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "OS",
+   "rq": "NACT",
+   "outcome": "Overall survival",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "HR 1.06 (95% CI: 0.94 to 1.19)",
+     "participants": 1521,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "HR 0.95 (95% CI: 0.84 to 1.07)",
+     "participants": 1521,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "source_note": "pub5 corrects the pub4 hazard ratio (1.06 -> 0.95)."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "HR 0.96 (95% CI: 0.86 to 1.08)",
+     "participants": 2000,
+     "n_studies": 4,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "HR 0.96 (95% CI: 0.86 to 1.08)",
+     "participants": 1692,
+     "n_studies": 4,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "HR 1.00 (95% CI: 0.91 to 1.10)",
+     "participants": 2380,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "PFS",
+   "rq": "NACT",
+   "outcome": "Progression-free survival",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "HR 1.02 (95% CI: 0.92 to 1.13)",
+     "participants": 1631,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "HR 0.97 (95% CI: 0.87 to 1.07)",
+     "participants": 1631,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "source_note": "pub5 corrects the pub4 hazard ratio (1.02 -> 0.97)."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "HR 0.98 (95% CI: 0.88 to 1.08)",
+     "participants": 1847,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "HR 0.98 (95% CI: 0.88 to 1.08)",
+     "participants": 1692,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "HR 1.03 (95% CI: 0.92 to 1.15)",
+     "participants": 2380,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "transfusion",
+   "rq": "NACT",
+   "outcome": "Severe adverse effects (grade 3+): need for blood transfusion",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "RR 0.80 (95% CI: 0.65 to 0.99)",
+     "participants": 1490,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "RR 0.80 (95% CI: 0.65 to 0.99)",
+     "participants": 1085,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Low at pub4-pub5; pub6's SoF table has no need-for-transfusion row (forest plot 1.6 still reports it)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "VTE",
+   "rq": "NACT",
+   "outcome": "Severe adverse effects (grade 3+): venous thromboembolism",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "RR 0.28 (95% CI: 0.09 to 0.90)",
+     "participants": 1490,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "RR 0.28 (95% CI: 0.09 to 0.90)",
+     "participants": 1490,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Low at pub4-pub5; pub6's SoF table has no venous thromboembolism row (forest plot 1.6 still reports it)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "infection",
+   "rq": "NACT",
+   "outcome": "Severe adverse effects (grade 3+): infection",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "RR 0.30 (95% CI: 0.16 to 0.56)",
+     "participants": 1490,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "RR 0.30 (95% CI: 0.16 to 0.56)",
+     "participants": 1490,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub4-pub5; pub6's SoF table has no infection row (forest plot 1.6 still reports it)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "stoma",
+   "rq": "NACT",
+   "outcome": "Stoma formation (at or within 30 days of surgery)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "RR 0.43 (95% CI: 0.26 to 0.72)",
+     "participants": 581,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "RR 0.43 (95% CI: 0.26 to 0.72)",
+     "participants": 581,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "RR 0.29 (95% CI: 0.12 to 0.74)",
+     "participants": 632,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "RR 0.29 (95% CI: 0.12 to 0.74)",
+     "participants": 632,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "RR 0.34 (95% CI: 0.20 to 0.57)",
+     "participants": 1291,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "bowel",
+   "rq": "NACT",
+   "outcome": "Bowel resection (at or within 30 days of surgery)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "RR 0.49 (95% CI: 0.26 to 0.92)",
+     "participants": 1213,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "RR 0.49 (95% CI: 0.26 to 0.92)",
+     "participants": 1213,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "RR 0.49 (95% CI: 0.30 to 0.79)",
+     "participants": 1565,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for unnamed domain.",
+     "grade_reason_note": "Tier printed with no footnote marker: the implied level is recorded under 'unnamed domain'.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "RR 0.47 (95% CI: 0.27 to 0.81)",
+     "participants": 1578,
+     "n_studies": 4,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for unnamed domain.",
+     "grade_reason_note": "Tier printed with no footnote marker: the implied level is recorded under 'unnamed domain'.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "RR 0.49 (95% CI: 0.35 to 0.69)",
+     "participants": 2237,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "G3_postop",
+   "rq": "NACT",
+   "outcome": "Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub5's SoF table has no overall postoperative G3+ events row; first rated at pub6."
+     }
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "RR 0.22 (95% CI: 0.13 to 0.38)",
+     "participants": 435,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "RR 0.22 (95% CI: 0.13 to 0.38)",
+     "participants": 435,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "RR 0.34 (95% CI: 0.14 to 0.82)",
+     "participants": 1094,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "mortality",
+   "rq": "NACT",
+   "outcome": "Postoperative mortality",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "RR 0.18 (95% CI: 0.06 to 0.54)",
+     "participants": 1571,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "RR 0.18 (95% CI: 0.06 to 0.54)",
+     "participants": 1571,
+     "n_studies": 5,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "RR 0.16 (95% CI: 0.06 to 0.46)",
+     "participants": 1623,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "scope_changed",
+     "comparability_note": "postoperative period defined as 'within 30 days' at pub4-pub5 and as '28 days to 6 months' at pub6 (four late surgically related deaths included)"
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "RR 0.18 (95% CI: 0.06 to 0.52)",
+     "participants": 1542,
+     "n_studies": 4,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "scope_changed",
+     "comparability_note": "postoperative period '28 days to 6 months' at pub6; 28 to 30 days at pub7 (the four late deaths are not included, pub7 footnote 3)"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "RR 0.25 (95% CI: 0.10 to 0.63)",
+     "participants": 2201,
+     "n_studies": 5,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    }
+   ]
+  },
+  {
+   "thread_id": "qol",
+   "rq": "NACT",
+   "outcome": "Quality of life at 6 months (EORTC)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2019-10-31",
+     "effect": "Narrative: EORTC QLQ-C30 results inconsistent and imprecise in two studies (MD -1.34, 95% CI -2.36 to -0.32; 307 participants); QLQ-C30 and QLQ-OV28 in another study (MD 7.60, 95% CI 1.89 to 13.31; 217 participants)",
+     "participants": 524,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub5",
+     "date": "2021-02-05",
+     "effect": "Narrative: EORTC QLQ-C30 results inconsistent and imprecise in two studies (MD -1.34, 95% CI -2.36 to -0.32; 307 participants); QLQ-C30 and QLQ-OV28 in another study (MD 7.60, 95% CI 1.89 to 13.31; 217 participants)",
+     "participants": 524,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub6",
+     "date": "2021-07-30",
+     "effect": "MD 0.29 lower (95% CI: 2.77 lower to 2.2 higher)",
+     "participants": 524,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for unnamed domain.",
+     "grade_reason_note": "Printed 'VERY LOW 2'; footnote 2 states one level for risk of bias. Footnote 3 (three levels: risk of bias, imprecision, inconsistency) is attached to no row.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub4-pub5 report quality of life at 6 months narratively over EORTC QLQ-C30 and QLQ-OV28 results; from pub6 the row is the EORTC QLQ-C30 global health mean difference"
+    },
+    {
+     "version": "pub7",
+     "date": "2025-02-10",
+     "effect": "MD 6.62 higher (95% CI: 2.89 lower to 16.13 higher)",
+     "participants": 559,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for unnamed domain.",
+     "grade_reason_note": "Footnote 4: 'two levels due to concerns about overall imprecision and heterogeneity' (no split).",
+     "comparability": "same"
+    },
+    {
+     "version": "pub8",
+     "date": "2026-07-29",
+     "effect": "MD 6.62 higher (95% CI: 2.89 lower to 16.13 higher)",
+     "participants": 559,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency. Downgraded one level for imprecision.",
+     "grade_reason_note": "Footnote d 'heterogeneity' recorded as inconsistency.",
+     "comparability": "same"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Ridder 2013",
+   "title": "Individual music therapy for agitation in dementia: an exploratory randomized controlled trial",
+   "authors": "Ridder HM, Stige B, Qvale LG, Gold C",
+   "year": "2013",
+   "venue": "Aging & Mental Health",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818521",
+    "DOI": "10.1080/13607863.2013.790926"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Individual music therapy for agitation in dementia: an exploratory randomized controlled trial",
+     "year": "2013",
+     "source": "Aging & Mental Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Cooke 2010",
+   "title": "A randomized controlled trial exploring the effect of music on quality of life and depression in older people with dementia",
+   "authors": "Cooke M, Moyle W, Shum D, Harrison S, Murfield J",
+   "year": "2010",
+   "venue": "Journal of Health Psychology",
+   "doi": " 10.1177/1359105310368188",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818492",
+    "DOI": " 10.1080/13607861003713190; CRS ID: 2818493"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of music on agitated behaviours in older people with dementia: a randomised cross-over study",
+     "year": "8 June 2012",
+     "source": "Australian New Zealand Clinical Trials Registry",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Conducting randomized controlled trials with older people with dementia in long-term care: challenges and lessons learnt",
+     "year": "2011",
+     "source": "International Journal of Nursing Practice",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/j.1440-172X.2010.01906.x"
+    },
+    {
+     "title": "A randomized controlled trial exploring the effect of music on agitated behaviours and anxiety in older people with dementia",
+     "year": "2010",
+     "source": "Aging & Mental Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1080/13607861003713190"
+    },
+    {
+     "title": "A randomized controlled trial exploring the effect of music on quality of life and depression in older people with dementia",
+     "year": "2010",
+     "source": "Journal of Health Psychology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": " 10.1177/1359105310368188"
+    },
+    {
+     "title": "Development of a music intervention protocol and its effect on participant engagement: experiences from a randomised controlled trial with older people with dementia",
+     "year": "2010",
+     "source": "Arts & Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Narme 2012-study 1",
+   "title": "Non-pharmacological treatment for Alzheimer's disease: comparison between musical and non-musical interventions",
+   "authors": "Narme P, Tonini A, Khatir F, Schiaratura L, Clément S, Samson S",
+   "year": "2012",
+   "venue": "Gériatrie et Psychologie Neuropsychiatrie du Vieillissement",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27772518",
+    "DOI": "10.1684/pnv.2012.0343"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Non-pharmacological treatment for Alzheimer's disease: comparison between musical and non-musical interventions",
+     "year": "2012",
+     "source": "Gériatrie et Psychologie Neuropsychiatrie du Vieillissement",
+     "type": "JOURNAL_ARTICLE",
+     "doi": ""
+    }
+   ]
+  },
+  {
+   "label": "Narme 2012-study 1a"
+  },
+  {
+   "label": "Narme 2014",
+   "title": "Efficacy of musical interventions in dementia: evidence from a randomized controlled trial",
+   "authors": "Narme P, Clément S, Ehrlé N, Schiaratura L, Vachez S, Courtaigne B, et al",
+   "year": "2014",
+   "venue": "Journal of Alzheimer's Disease",
+   "doi": "10.3233/JAD-130893",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818511",
+    "DOI": "10.3233/JAD-130893"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of musical interventions in dementia: methodological requirements of nonpharmacological trials",
+     "year": "2015",
+     "source": "Annals of the New York Academy of Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/nyas.12621"
+    },
+    {
+     "title": "Efficacy of musical interventions in dementia: evidence from a randomized controlled trial",
+     "year": "2014",
+     "source": "Journal of Alzheimer's Disease",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3233/JAD-130893"
+    }
+   ]
+  },
+  {
+   "label": "Liesk 2015",
+   "title": "Cognitive stimulation and music intervention for people with dementia in nursing homes: a pilot study, problems and perspectives",
+   "authors": "Liesk J, Hartogh T, Kalbe E",
+   "year": "2015",
+   "venue": "Zeitschrift für Gerontologie und Geriatrie",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818500",
+    "DOI": "10.1007/s00391-014-0661-6"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Cognitive stimulation and music intervention for people with dementia in nursing homes: a pilot study, problems and perspectives",
+     "year": "2015",
+     "source": "Zeitschrift für Gerontologie und Geriatrie",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Raglio 2015",
+   "title": "Effect of active music therapy and individualized listening to music on dementia: a multicenter randomized controlled trial",
+   "authors": "Raglio A, Bellandi D, Baiardi P, Gianotti M, Ubezio MC, Zanacchi E, et al",
+   "year": "2015",
+   "venue": "Journal of the American Geriatrics Society",
+   "doi": "10.1111/jgs.13558",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818599",
+    "DOI": "10.1111/jgs.13558"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of active music therapy and individualized listening to music on dementia: a multicenter randomized controlled trial",
+     "year": "2015",
+     "source": "Journal of the American Geriatrics Society",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/jgs.13558"
+    }
+   ]
+  },
+  {
+   "label": "Hsu 2015",
+   "title": "Individual music therapy for managing neuropsychiatric symptoms for people with dementia and their carers: a cluster randomised controlled feasibility study",
+   "authors": "Hsu MH, Flowerdew R, Parker M, Fachner J, Odell-Miller H",
+   "year": "2015",
+   "venue": "BMC Geriatrics",
+   "doi": "10.1186/s12877-015-0082-4",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818592",
+    "DOI": "10.1186/s12877-015-0082-4"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Music therapy in methodist homes: a study investigating the impact of a music therapy programme",
+     "year": "(first posted 6 December 2012)",
+     "source": "https://clinicaltrials.gov/study/NCT01744600",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Individual music therapy for managing neuropsychiatric symptoms for people with dementia and their carers: a cluster randomised controlled feasibility study",
+     "year": "2015",
+     "source": "BMC Geriatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12877-015-0082-4"
+    }
+   ]
+  },
+  {
+   "label": "Cho 2016",
+   "title": "",
+   "authors": "Cho HK",
+   "year": "2016",
+   "venue": "The effects of group singing on quality of life and affect of people with dementia: a randomized controlled trial [Dissertation]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "ID: 8916752"
+   },
+   "reference_type": "BOOK",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2016",
+     "source": "The effects of group singing on quality of life and affect of people with dementia: a randomized controlled trial [Dissertation]",
+     "type": "BOOK",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Svansdottir 2006",
+   "title": "Music therapy in moderate and severe dementia of Alzheimer's type: a case-control study",
+   "authors": "Svansdottir HB, Snaedal J",
+   "year": "2006",
+   "venue": "International Psychogeriatrics",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818527",
+    "DOI": "10.1017/S1041610206003206"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Music therapy in moderate and severe dementia of Alzheimer's type: a case-control study",
+     "year": "2006",
+     "source": "International Psychogeriatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Raglio 2010a",
+   "title": "Efficacy of music therapy treatment based on cycles of sessions: a randomised controlled trial",
+   "authors": "Raglio A, Bellelli G, Traficante D, Gianotti M, Ubezio MC, Gentile S, et al",
+   "year": "2010",
+   "venue": "Aging & Mental Health",
+   "doi": "10.1080/13607861003713158",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "8916754",
+    "DOI": "10.1080/13607861003713158"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of music therapy treatment based on cycles of sessions: a randomised controlled trial",
+     "year": "2010",
+     "source": "Aging & Mental Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1080/13607861003713158"
+    },
+    {
+     "title": "Addendum to 'Efficacy of music therapy treatment based on cycles of sessions: a randomised controlled trial' (Raglio et al., 2010)",
+     "year": "2012",
+     "source": "Aging & Mental Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1080/13607863.2011.630376"
+    }
+   ]
+  },
+  {
+   "label": "Raglio 2010b",
+   "title": "Effects of music therapy on psychological symptoms and heart rate variability in patients with dementia: a pilot study",
+   "authors": "Raglio A, Oasi O, Gianotti M, Manzoni V, Bolis S, Ubezio MC, et al",
+   "year": "2010",
+   "venue": "Current Aging Science",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "8916757",
+    "DOI": "10.2174/1874609811003030242"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of music therapy on psychological symptoms and heart rate variability in patients with dementia: a pilot study",
+     "year": "2010",
+     "source": "Current Aging Science",
+     "type": "JOURNAL_ARTICLE",
+     "doi": ""
+    }
+   ]
+  },
+  {
+   "label": "Lin 2011",
+   "title": "Effectiveness of group music intervention against agitated behavior in elderly persons with dementia",
+   "authors": "Lin Y, Chu H, Yang CY, Chen CH, Chen SG, Chang HJ, et al",
+   "year": "2011",
+   "venue": "International Journal of Geriatric Psychiatry",
+   "doi": "10.1002/gps.2580",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818502",
+    "DOI": "10.1002/gps.2580"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The impact of group music therapy on depression and cognition in elderly persons with dementia: a randomized controlled study",
+     "year": "2014",
+     "source": "Biological Research for Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1177/1099800413485410"
+    },
+    {
+     "title": "Effectiveness of group music intervention against agitated behavior in elderly persons with dementia",
+     "year": "2011",
+     "source": "International Journal of Geriatric Psychiatry",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1002/gps.2580"
+    }
+   ]
+  },
+  {
+   "label": "Ceccato 2012",
+   "title": "STAM protocol in dementia: a multicenter, single-blind, randomized, and controlled trial",
+   "authors": "Ceccato E, Vigato G, Bonetto C, Bevilacqua A, Pizziolo P, Crociani S, et al",
+   "year": "2012",
+   "venue": "American Journal of Alzheimer's Disease and Other Dementias",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818488",
+    "DOI": " 10.1177/1533317512452038"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "STAM protocol in dementia: a multicenter, single-blind, randomized, and controlled trial",
+     "year": "2012",
+     "source": "American Journal of Alzheimer's Disease and Other Dementias",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Guétin 2009",
+   "title": "Effect of music therapy on anxiety and depression in patients with Alzheimer's type dementia: randomised, controlled study",
+   "authors": "Guétin S, Portet F, Picot MC, Pommie C, Messaoudi M, Djabelkir L, et al",
+   "year": "2009",
+   "venue": "Dementia and Geriatric Cognitive Disorders",
+   "doi": "10.1159/000229024",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818496",
+    "DOI": "10.1159/000229024"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of music therapy on anxiety and depression in patients with Alzheimer's type dementia: randomised, controlled study",
+     "year": "2009",
+     "source": "Dementia and Geriatric Cognitive Disorders",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1159/000229024"
+    }
+   ]
+  },
+  {
+   "label": "Vink 2013",
+   "title": "The effect of music therapy compared with general recreational activities in reducing agitation in people with dementia: a randomised controlled trial",
+   "authors": "Vink AC, Zuidersma M, Boersma F, de Jonge P, Zuidema SU, Slaets JP",
+   "year": "2013",
+   "venue": "International Journal of Geriatric Psychiatry",
+   "doi": "10.1002/gps.3924",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818529",
+    "DOI": "10.1002/gps.3924"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of music therapy compared with general recreational activities in reducing agitation in people with dementia: a randomised controlled trial",
+     "year": "2013",
+     "source": "International Journal of Geriatric Psychiatry",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1002/gps.3924"
+    },
+    {
+     "title": "Effect of music therapy versus recreational activities on neuropsychiatric symptoms in elderly adults with dementia: an exploratory randomized controlled trial",
+     "year": "2014",
+     "source": "Journal of the American Geriatrics Society",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/jgs.12682"
+    },
+    {
+     "title": "",
+     "year": "2013",
+     "source": "Music Therapy for Dementia: the Effect of Music Therapy in Reducing Behavioural Problems in Elderly People with Dementia [thesis]",
+     "type": "BOOK",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Thornley 2016",
+   "title": "Music therapy in patients with dementia and behavioral disturbance on an inpatient psychiatry unit: results from a pilot randomized controlled study",
+   "authors": "Thornley J, Hirjee H, Vasudev A",
+   "year": "2016",
+   "venue": "International Psychogeriatrics",
+   "doi": " 10.1017/S1041610215001866",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818601",
+    "DOI": " 10.1017/S1041610215001866"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Music therapy in patients with dementia and behavioral disturbance on an inpatient psychiatry unit: results from a pilot randomized controlled study",
+     "year": "2016",
+     "source": "International Psychogeriatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": " 10.1017/S1041610215001866"
+    }
+   ]
+  },
+  {
+   "label": "Sung 2012",
+   "title": "A group music intervention using percussion instruments with familiar music to reduce anxiety and agitation of institutionalized older adults with dementia",
+   "authors": "Sung HC, Lee WL, Li TL, Watson R",
+   "year": "2012",
+   "venue": "International Journal of Geriatric Psychiatry",
+   "doi": "10.1002/gps.2761",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818525",
+    "DOI": "10.1002/gps.2761"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A group music intervention using percussion instruments with familiar music to reduce anxiety and agitation of institutionalized older adults with dementia",
+     "year": "2012",
+     "source": "International Journal of Geriatric Psychiatry",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1002/gps.2761"
+    }
+   ]
+  },
+  {
+   "label": "Sakamoto 2013",
+   "title": "Comparing the effects of different individualized music interventions for elderly individuals with severe dementia",
+   "authors": "Sakamoto M, Ando H, Tsutou A",
+   "year": "2013",
+   "venue": "International Psychogeriatrics",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818523",
+    "DOI": "10.1017/S1041610212002256"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Examination of effective nursing intervention for music therapy for severe dementia elderly person",
+     "year": "2012",
+     "source": "International Clinical Trials Registry Platform",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Comparing the effects of different individualized music interventions for elderly individuals with severe dementia",
+     "year": "2013",
+     "source": "International Psychogeriatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Clark 1998",
+   "title": "Use of music to decrease aggressive behaviors in people with dementia",
+   "authors": "Clark ME, Lipe AW, Bilbrey M",
+   "year": "1998",
+   "venue": "Journal of Gerontological Nursing",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "2818490",
+    "DOI": "10.3928/0098-9134-19980701-05"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Use of music to decrease aggressive behaviors in people with dementia",
+     "year": "1998",
+     "source": "Journal of Gerontological Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lyu 2014",
+   "title": "The effect of music therapy on memory, language and psychological symptoms of patients with mild Alzheimer's disease",
+   "authors": "Lyu J, Gao T, Li M, Xie L, Li W, Jin W, et al",
+   "year": "2014",
+   "venue": "Chinese Journal of Neurology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": " 2818597"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of music therapy on memory, language and psychological symptoms of patients with mild Alzheimer's disease",
+     "year": "2014",
+     "source": "Chinese Journal of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Narme 2012-study 2",
+   "title": "Non pharmacological treatment for Alzheimer's disease: comparison between musical and non-musical interventions",
+   "authors": "Narme P, Tonini A, Khatir F, Schiaratura L, Clément S, Samson S",
+   "year": "2012",
+   "venue": "Gériatrie et Psychologie Neuropsychiatrie du Vieillissement",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "27772520",
+    "DOI": "10.1684/pnv.2012.0343"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Non pharmacological treatment for Alzheimer's disease: comparison between musical and non-musical interventions",
+     "year": "2012",
+     "source": "Gériatrie et Psychologie Neuropsychiatrie du Vieillissement",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Reschke-Hernández 2019",
+   "title": "",
+   "authors": "Reschke-Hernández AE",
+   "year": "2019",
+   "venue": "A Clinical Practice Model of Music Therapy to Address Psychosocial Functioning for Persons with Dementia: Model Development and Randomized Clinical Crossover Trial (thesis)",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089297"
+   },
+   "reference_type": "BOOK",
+   "all_references": [
+    {
+     "title": "",
+     "year": "2019",
+     "source": "A Clinical Practice Model of Music Therapy to Address Psychosocial Functioning for Persons with Dementia: Model Development and Randomized Clinical Crossover Trial (thesis)",
+     "type": "BOOK",
+     "doi": null
+    },
+    {
+     "title": "Music therapy increases social and emotional well-being in persons with dementia: a randomized clinical crossover trial comparing singing to verbal discussion",
+     "year": "2023",
+     "source": "Journal of Music Therapy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/jmt/thad015"
+    },
+    {
+     "title": "Strategies to enhance treatment fidelity and music-based intervention reporting in dementia research",
+     "year": "2024",
+     "source": "Translational Behavioral Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/tbm/ibae003"
+    },
+    {
+     "title": "Music therapy for persons with dementia",
+     "year": "(first posted 20 August 2018)",
+     "source": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT03643003",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Baker 2022",
+   "title": "Clinical effectiveness of music interventions for dementia and depression in elderly care (MIDDEL): Australian cohort of an international pragmatic cluster-randomised controlled trial",
+   "authors": "Baker FA, Lee Y-EC, Sousa TV, Stretton-Smith PA, Tamplin J, Sveinsdottir V, et al",
+   "year": "2022",
+   "venue": "Lancet. Healthy Longevity",
+   "doi": "10.1016/S2666-7568(22)00027-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089281",
+    "DOI": "10.1016/S2666-7568(22)00027-7."
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Music Interventions for Dementia and Depression in Elderly care: International Multicentre cluster randomised control trial",
+     "year": "2018",
+     "source": "Australian New Zealand Clinical Trials Registry",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Music Interventions for Dementia and Depression in Elderly Care (MIDDEL)",
+     "year": "(first posted 12 April 2018)",
+     "source": "https://clinicaltrials.gov/study/NCT03496675",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Treatment fidelity in a music therapy multi-site cluster randomized controlled trial for people living with dementia: The MIDDEL project intervention fidelity protocol",
+     "year": "2019",
+     "source": "Journal of Music Therapy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1093/jmt/thy023"
+    },
+    {
+     "title": "Music Interventions for Dementia and Depression in ELderly care (MIDDEL): protocol and statistical analysis plan for a multinational cluster-randomised trial",
+     "year": "2019",
+     "source": "BMJ Open",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/bmjopen-2018-023436"
+    },
+    {
+     "title": "The Impact of music on stress biomarkers: protocol of a substudy of the cluster-randomized controlled trial music interventions for dementia and depression in elderly care (MIDDEL)",
+     "year": "2022",
+     "source": "Brain Sciences ",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3390/brainsci12040485"
+    },
+    {
+     "title": "Resource assessment in trials undertaken in residential care homes: experiences from the Australian MIDDEL cluster randomised controlled trial research team",
+     "year": "2020",
+     "source": "Contemporary Clinical Trials Communications",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.conctc.2020.100675"
+    },
+    {
+     "title": "Developing consensus description of group music therapy characteristics for persons with dementia",
+     "year": "2021",
+     "source": "Nordic Journal of Music Therapy",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1080/08098131.2020.1779790"
+    },
+    {
+     "title": "Clinical effectiveness of music interventions for dementia and depression in elderly care (MIDDEL): Australian cohort of an international pragmatic cluster-randomised controlled trial",
+     "year": "2022",
+     "source": "Lancet. Healthy Longevity",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/S2666-7568(22)00027-7"
+    }
+   ]
+  },
+  {
+   "label": "Giovagnoli 2018",
+   "title": "Combining drug and music therapy in patients with moderate Alzheimer's disease: a randomized study",
+   "authors": "Giovagnoli AR, Manfredi V, Schifano L, Paterlini C, Parente A, Tagliavini F",
+   "year": "2018",
+   "venue": "Neurological Sciences",
+   "doi": "10.1007/s10072-018-3316-3",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089288",
+    "DOI": "10.1007/s10072-018-3316-3"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Combining drug and music therapy in patients with moderate Alzheimer's disease: a randomized study",
+     "year": "2018",
+     "source": "Neurological Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s10072-018-3316-3"
+    }
+   ]
+  },
+  {
+   "label": "Gómez-Gallego 2021",
+   "title": "Comparative efficacy of active group music intervention versus group music listening in Alzheimer's disease",
+   "authors": "Gómez-Gallego M, Gómez-Gallego JC, Gallego-Mellado M, García-García J",
+   "year": "2021",
+   "venue": "International Journal of Environmental Research and Public Health",
+   "doi": "10.3390/ijerph18158067",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089290",
+    "DOI": "10.3390/ijerph18158067"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Comparative efficacy of active group music intervention versus group music listening in Alzheimer's disease",
+     "year": "2021",
+     "source": "International Journal of Environmental Research and Public Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3390/ijerph18158067"
+    },
+    {
+     "title": "Effects of group music therapy interventions on Alzheimer's Disease patients: a three-arm randomized controlled blind study",
+     "year": "(first posted 21 February 2021)",
+     "source": "https://clinicaltrials.gov/study/NCT04761497",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Tang 2018",
+   "title": "Effect of music intervention on apathy in nursing home residents with dementia",
+   "authors": "Tang Q, Zhou Y, Yang S, Thomas WKS, Smith GD, Yang Z, et al",
+   "year": "2018",
+   "venue": "Geriatric Nursing",
+   "doi": "10.1016/j.gerinurse.2018.02.003",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089302",
+    "DOI": "10.1016/j.gerinurse.2018.02.003"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of music intervention on apathy in nursing home residents with dementia",
+     "year": "2018",
+     "source": "Geriatric Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.gerinurse.2018.02.003"
+    }
+   ]
+  },
+  {
+   "label": "Liu 2021",
+   "title": "Group music intervention using percussion instruments to reduce anxiety among elderly male veterans with Alzheimer disease",
+   "authors": "Liu MN, Liou YJ, Wang WC, Su KC, Yeh HL, Lau CI, et al",
+   "year": "2021",
+   "venue": "Medical Science Monitor",
+   "doi": "10.12659/MSM.928714",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089293",
+    "DOI": "10.12659/MSM.928714"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Group music intervention using percussion instruments to reduce anxiety among elderly male veterans with Alzheimer disease",
+     "year": "2021",
+     "source": "Medical Science Monitor",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.12659/MSM.928714"
+    }
+   ]
+  },
+  {
+   "label": "Werner 2017",
+   "title": "Effectiveness of group music therapy versus recreational group singing for depressive symptoms of elderly nursing home residents: pragmatic trial",
+   "authors": "Werner J, Wosch T, Gold C",
+   "year": "2017",
+   "venue": "Aging & Mental Health",
+   "doi": "10.1080/13607863.2015.1093599",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "25089304",
+    "DOI": "10.1080/13607863.2015.1093599"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effectiveness of group music therapy versus recreational group singing for depressive symptoms of elderly nursing home residents: pragmatic trial",
+     "year": "2017",
+     "source": "Aging & Mental Health",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1080/13607863.2015.1093599"
+    }
+   ]
+  }
+ ]
+}

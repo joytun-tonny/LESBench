@@ -1,0 +1,12 @@
+{
+ "population": "People with dementia",
+ "intervention": "Music-based therapeutic interventions",
+ "comparison_labels": {
+  "P": "Music-based therapeutic interventions vs usual care or other activities (pooled)",
+  "UC": "Music-based therapeutic interventions vs usual care",
+  "OA": "Music-based therapeutic interventions vs other activities"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}

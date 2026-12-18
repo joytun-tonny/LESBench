@@ -1,0 +1,29 @@
+{
+ "review_id": "review5",
+ "cases": [
+  {
+   "thread_id": "transfusion",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated Low at pub4-pub5; pub6's SoF table has no need-for-transfusion row (forest plot 1.6 still reports it)."
+  },
+  {
+   "thread_id": "VTE",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated Low at pub4-pub5; pub6's SoF table has no venous thromboembolism row (forest plot 1.6 still reports it)."
+  },
+  {
+   "thread_id": "infection",
+   "version": "pub6",
+   "kind": "dropped",
+   "note": "Rated Moderate at pub4-pub5; pub6's SoF table has no infection row (forest plot 1.6 still reports it)."
+  },
+  {
+   "thread_id": "G3_postop",
+   "version": "pub5",
+   "kind": "not_yet_rated",
+   "note": "pub5's SoF table has no overall postoperative G3+ events row; first rated at pub6."
+  }
+ ]
+}

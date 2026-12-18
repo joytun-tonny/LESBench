@@ -1,0 +1,14 @@
+{
+ "population": "Preterm or low-birthweight infants",
+ "intervention": "Early erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa)",
+ "comparison_labels": {
+  "ESA": "Erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) vs placebo or no intervention",
+  "EPO": "Erythropoietin vs placebo or no treatment",
+  "SHAM": "Darbepoetin alfa or erythropoietin vs sham injection (neuroprotection, long-term outcomes)"
+ },
+ "pre_rq_comparison_labels": {
+  "ESA": "Erythropoietin vs placebo or no treatment"
+ },
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}

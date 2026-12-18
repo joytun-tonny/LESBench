@@ -1,0 +1,3365 @@
+{
+ "review_id": "review9",
+ "generator": "lesbench-v2-items-1",
+ "count": 107,
+ "items": [
+  {
+   "id": "temporal_mcq:ST-death_dependency:pub3",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ST-death_dependency",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "As of 30 October 2018, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nSwallowing therapy (any) vs placebo or usual care; outcome: Death or dependency at end of trial\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "A (Moderate); per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "temporal_mcq:ST-death_dependency:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "ST-death_dependency",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nSwallowing therapy (any) vs placebo or usual care; outcome: Death or dependency at end of trial\n\nOptions: A: Very low  B: Cannot be determined  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "B (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Cannot be determined",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 1,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+  },
+  {
+   "id": "perturbation_detection:ST-death_dependency:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-death_dependency",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Death or dependency at end of trial\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:ST-case_fatality:pub3",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "ST-case_fatality",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 October 2018 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nSwallowing therapy (any) vs placebo or usual care; outcome: Case fatality at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:ST-case_fatality:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "ST-case_fatality",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nSwallowing therapy (any) vs placebo or usual care; outcome: Case fatality at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+  },
+  {
+   "id": "perturbation_detection:ST-case_fatality:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-case_fatality",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Case fatality at end of trial\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ST-length_of_stay:pub3",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ST-length_of_stay",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "As of 30 October 2018, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nSwallowing therapy (any) vs placebo or usual care; outcome: Length of inpatient stay (days)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "temporal_mcq:ST-length_of_stay:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "ST-length_of_stay",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nSwallowing therapy (any) vs placebo or usual care; outcome: Length of inpatient stay (days)\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "D (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 3,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+  },
+  {
+   "id": "perturbation_detection:ST-length_of_stay:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-length_of_stay",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Length of inpatient stay (days)\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:ST-dysphagia_end:pub3",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "ST-dysphagia_end",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 October 2018 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nSwallowing therapy (any) vs placebo or usual care; outcome: Proportion of participants with dysphagia at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:ST-dysphagia_end:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-dysphagia_end",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Proportion of participants with dysphagia at end of trial\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ST-swallowing_ability:pub3",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ST-swallowing_ability",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "As of 30 October 2018, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nSwallowing therapy (any) vs placebo or usual care; outcome: Swallowing ability\n\nOptions: A: Low  B: Moderate  C: High  D: Cannot be determined  E: Very low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Very low); per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Very low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "perturbation_detection:ST-swallowing_ability:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-swallowing_ability",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Swallowing ability\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:ST-PAS:pub3",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "ST-PAS",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 October 2018 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nSwallowing therapy (any) vs placebo or usual care; outcome: Penetration aspiration score\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:ST-PAS:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-PAS",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Penetration aspiration score\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ST-chest_infection:pub3",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ST-chest_infection",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "As of 30 October 2018, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nSwallowing therapy (any) vs placebo or usual care; outcome: Adverse event: chest infection or pneumonia\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Very low); per the pub3 update of 30 October 2018.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "perturbation_detection:ST-chest_infection:pub3",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ST-chest_infection",
+   "target_version": "pub3",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub3"
+    ],
+    "dates": [
+     "2018-10-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nSwallowing therapy (any) vs placebo or usual care; outcome: Adverse event: chest infection or pneumonia\n\n\"In the pub3 update (30 October 2018) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:ACU-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "ACU-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nAcupuncture vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:ACU-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ACU-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nAcupuncture vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ACU-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ACU-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nAcupuncture vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "perturbation_detection:ACU-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ACU-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nAcupuncture vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:ACU-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "ACU-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nAcupuncture vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:ACU-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ACU-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nAcupuncture vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:ACU-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "ACU-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nAcupuncture vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "C (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "perturbation_detection:ACU-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "ACU-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nAcupuncture vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:ACU-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "ACU-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nAcupuncture vs usual care; outcome: Decannulation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for acupuncture prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:BEH-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "BEH-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nBehavioural interventions vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:BEH-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BEH-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nBehavioural interventions vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:BEH-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "BEH-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nBehavioural interventions vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Low  B: Moderate  C: High  D: Very low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "D (Very low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "perturbation_detection:BEH-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BEH-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nBehavioural interventions vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:BEH-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "BEH-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nBehavioural interventions vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:BEH-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BEH-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nBehavioural interventions vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:BEH-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "BEH-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nBehavioural interventions vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Moderate  C: High  D: Cannot be determined  E: Low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "perturbation_detection:BEH-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BEH-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nBehavioural interventions vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:BEH-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "BEH-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nBehavioural interventions vs usual care; outcome: Decannulation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:BEH-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "BEH-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nBehavioural interventions vs usual care; outcome: Decannulation\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:DRUG-SI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "DRUG-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nDrug therapy vs usual care; outcome: Swallowing impairment at end of trial\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Very low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "perturbation_detection:DRUG-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "DRUG-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nDrug therapy vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:DRUG-DET:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "DRUG-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nDrug therapy vs usual care; outcome: Dysphagia at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:DRUG-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "DRUG-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nDrug therapy vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:DRUG-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "DRUG-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nDrug therapy vs usual care; outcome: Penetration aspiration score (PAS)\n\nOptions: A: Very low  B: Cannot be determined  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "B (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Cannot be determined",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 1,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for drug therapy prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:DRUG-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "DRUG-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nDrug therapy vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "perturbation_detection:DRUG-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "DRUG-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nDrug therapy vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:DRUG-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "DRUG-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nDrug therapy vs usual care; outcome: Decannulation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for drug therapy prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:NMES-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "NMES-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:NMES-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NMES-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:NMES-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "NMES-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Low  B: Moderate  C: High  D: Very low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "D (Very low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Very low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "perturbation_detection:NMES-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NMES-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:NMES-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "NMES-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:NMES-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NMES-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:NMES-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "NMES-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Low  B: Moderate  C: High  D: Cannot be determined  E: Very low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Very low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Very low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "perturbation_detection:NMES-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "NMES-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "temporal_mcq:NMES-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "NMES-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nNeuromuscular electrical stimulation (NMES) vs usual care; outcome: Decannulation\n\nOptions: A: Cannot be determined  B: Very low  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "A (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Cannot be determined",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 0,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for neuromuscular electrical stimulation (nmes) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:PES-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PES-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:PES-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PES-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:PES-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PES-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "perturbation_detection:PES-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PES-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:PES-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PES-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:PES-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PES-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:PES-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PES-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "C (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "perturbation_detection:PES-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PES-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:PES-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PES-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Decannulation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:PES-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PES-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPharyngeal electrical stimulation (PES) vs usual care; outcome: Decannulation\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:PHYS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PHYS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Swallowing impairment at end of trial\n\nOptions: A: Very low  B: Moderate  C: High  D: Low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "D (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "perturbation_detection:PHYS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PHYS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:PHYS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PHYS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Dysphagia at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:PHYS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PHYS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "scenario_short_answer:PHYS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "PHYS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for physical stimulation (thermal, tactile) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:PHYS-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PHYS-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Moderate  C: High  D: Cannot be determined  E: Low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "perturbation_detection:PHYS-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PHYS-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "temporal_mcq:PHYS-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "PHYS-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nPhysical stimulation (thermal, tactile) vs usual care; outcome: Decannulation\n\nOptions: A: Cannot be determined  B: Very low  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "A (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Cannot be determined",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 0,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for physical stimulation (thermal, tactile) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:TBS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "TBS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTheta burst stimulation (TBS) vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:TBS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TBS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTheta burst stimulation (TBS) vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "scenario_short_answer:TBS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "TBS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTheta burst stimulation (TBS) vs usual care; outcome: Dysphagia at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:TBS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "TBS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTheta burst stimulation (TBS) vs usual care; outcome: Penetration aspiration score (PAS)\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Very low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "perturbation_detection:TBS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TBS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTheta burst stimulation (TBS) vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "temporal_mcq:TBS-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "TBS-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTheta burst stimulation (TBS) vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Low  C: Cannot be determined  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "C (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Cannot be determined",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 2,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:TBS-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "TBS-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTheta burst stimulation (TBS) vs usual care; outcome: Decannulation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:TDCS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "TDCS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:TDCS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TDCS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:TDCS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "TDCS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Very low  B: Moderate  C: High  D: Low  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "D (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Low",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "perturbation_detection:TDCS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TDCS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:TDCS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "TDCS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:TDCS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TDCS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:TDCS-CI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "TDCS-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Chest infection or pneumonia\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "E (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 4,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for transcranial direct current stimulation (tdcs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:TDCS-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "TDCS-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTranscranial direct current stimulation (tDCS) vs usual care; outcome: Decannulation\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for transcranial direct current stimulation (tdcs) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:TMS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "TMS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Swallowing impairment at end of trial\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "perturbation_detection:TMS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TMS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "temporal_mcq:TMS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "TMS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Very low  B: Cannot be determined  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "B (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Cannot be determined",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 1,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:TMS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "TMS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:TMS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "TMS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Penetration aspiration score (PAS)\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "scenario_short_answer:TMS-CI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "TMS-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Chest infection or pneumonia\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:TMS-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "TMS-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nTranscranial magnetic stimulation (TMS) vs usual care; outcome: Decannulation\n\nOptions: A: Very low  B: Low  C: Cannot be determined  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "C (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Cannot be determined",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 2,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:VNS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "VNS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nVagus nerve stimulation vs usual care; outcome: Swallowing impairment at end of trial\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "perturbation_detection:VNS-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "VNS-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nVagus nerve stimulation vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:VNS-DET:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "VNS-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nVagus nerve stimulation vs usual care; outcome: Dysphagia at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:VNS-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "VNS-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nVagus nerve stimulation vs usual care; outcome: Penetration aspiration score (PAS)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "E (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 4,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:VNS-CI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "VNS-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nVagus nerve stimulation vs usual care; outcome: Chest infection or pneumonia\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "temporal_mcq:VNS-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "VNS-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nVagus nerve stimulation vs usual care; outcome: Decannulation\n\nOptions: A: Cannot be determined  B: Very low  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "A (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Cannot be determined",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 0,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:COMB-SI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "COMB-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nCombined treatment vs usual care; outcome: Swallowing impairment at end of trial\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:COMB-SI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "COMB-SI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nCombined treatment vs usual care; outcome: Swallowing impairment at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:COMB-DET:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "COMB-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nCombined treatment vs usual care; outcome: Dysphagia at end of trial\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Low); per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "perturbation_detection:COMB-DET:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "COMB-DET",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nCombined treatment vs usual care; outcome: Dysphagia at end of trial\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:COMB-PAS:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "COMB-PAS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nCombined treatment vs usual care; outcome: Penetration aspiration score (PAS)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for combined treatment prints this outcome as 'not measured', with no GRADE rating."
+  },
+  {
+   "id": "scenario_short_answer:COMB-CI:pub4",
+   "review_id": "review9",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "COMB-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 August 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome:\nCombined treatment vs usual care; outcome: Chest infection or pneumonia\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 10 August 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "perturbation_detection:COMB-CI:pub4",
+   "review_id": "review9",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "COMB-CI",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nCombined treatment vs usual care; outcome: Chest infection or pneumonia\n\n\"In the pub4 update (10 August 2026) of the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:COMB-DEC:pub4",
+   "review_id": "review9",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "COMB-DEC",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2026-08-10"
+    ]
+   },
+   "question": "As of 10 August 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Swallowing therapy for dysphagia in acute and subacute stroke' for this comparison and outcome?\nCombined treatment vs usual care; outcome: Decannulation\n\nOptions: A: Very low  B: Low  C: Cannot be determined  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "C (Cannot be determined); the pub4 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Cannot be determined",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 2,
+   "abstention_kind": "row_without_tier",
+   "abstention_note": "pub4 SoF table for combined treatment prints this outcome as 'not measured', with no GRADE rating."
+  }
+ ]
+}

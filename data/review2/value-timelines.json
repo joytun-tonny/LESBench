@@ -2,8 +2,8 @@
  "review": "Transfusion thresholds and other strategies for guiding red blood cell transfusion",
  "cochrane_id": "CD002042",
  "pub_version_dates": {
-  "pub4": "2016-05-27",
-  "pub5": "2021-12-16",
+  "pub4": "2016-10-12",
+  "pub5": "2021-12-21",
   "pub6": "2025-10-20"
  },
  "version_dois": {
@@ -24,7 +24,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.57 (0.49-0.65)",
      "risk_liberal": "841 per 1000",
@@ -37,7 +37,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.59 (0.53-0.66)",
      "risk_liberal": "815 per 1000",
@@ -46,7 +46,8 @@
      "n_studies": 42,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -59,7 +60,9 @@
      "n_studies": 52,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)"
     }
    ]
   },
@@ -74,7 +77,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.97 (0.81-1.16)",
      "risk_liberal": "93 per 1000",
@@ -87,7 +90,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.99 (0.86-1.15)",
      "risk_liberal": "83 per 1000",
@@ -96,7 +99,8 @@
      "n_studies": 31,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -109,7 +113,9 @@
      "n_studies": 44,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)"
     }
    ]
   },
@@ -124,7 +130,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 1.08 (0.74-1.60)",
      "risk_liberal": "17 per 1000",
@@ -137,7 +143,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 1.04 (0.87-1.24)",
      "risk_liberal": "32 per 1000",
@@ -146,7 +152,8 @@
      "n_studies": 23,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -159,7 +166,9 @@
      "n_studies": 33,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)"
     }
    ]
   },
@@ -174,7 +183,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.78 (0.45-1.35)",
      "risk_liberal": "36 per 1000",
@@ -187,7 +196,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.83 (0.53-1.29)",
      "risk_liberal": "35 per 1000",
@@ -196,7 +205,8 @@
      "n_studies": 16,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -209,7 +219,9 @@
      "n_studies": 20,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for inconsistency."
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)"
     }
    ]
   },
@@ -224,7 +236,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.78 (0.53-1.14)",
      "risk_liberal": "17 per 1000",
@@ -237,7 +249,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.84 (0.64-1.09)",
      "risk_liberal": "17 per 1000",
@@ -246,7 +258,8 @@
      "n_studies": 19,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -259,7 +272,10 @@
      "n_studies": 26,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)",
+     "source_note": "Printed effect RR 1.10 (0.96 to 1.27) is identical to the myocardial-infarction row of the same table (different studies and participants); recorded as printed."
     }
    ]
   },
@@ -274,7 +290,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.77 (0.41-1.45)",
      "risk_liberal": "10 per 1000",
@@ -287,7 +303,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "OR 1.11 (0.65-1.88)",
      "risk_liberal": "15 per 1000",
@@ -296,7 +312,9 @@
      "n_studies": 13,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same",
+     "comparability_note": "same outcome and population; the effect measure changed from RR (pub4) to OR (pub5)"
     },
     {
      "version": "pub6",
@@ -309,7 +327,9 @@
      "n_studies": 21,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)"
     }
    ]
   },
@@ -324,7 +344,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.75 (0.51-1.10)",
      "risk_liberal": "163 per 1000",
@@ -337,7 +357,7 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.80 (0.59-1.09)",
      "risk_liberal": "158 per 1000",
@@ -346,14 +366,19 @@
      "n_studies": 8,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for inconsistency."
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
      "date": "2025-10-20",
      "population_scope": "adults only",
      "certainty_stated": false,
-     "grade_reason": null
+     "grade_reason": null,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub4-pub5; no row in the pub6 adult SoF table."
+     }
     }
    ]
   },
@@ -368,7 +393,7 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.94 (0.80-1.11)",
      "risk_liberal": "82 per 1000",
@@ -381,17 +406,25 @@
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "certainty_stated": false,
-     "grade_reason": null
+     "grade_reason": null,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub4; no row in the pub5 SoF table."
+     }
     },
     {
      "version": "pub6",
      "date": "2025-10-20",
      "population_scope": "adults only",
      "certainty_stated": false,
-     "grade_reason": null
+     "grade_reason": null,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "No row in the pub6 adult SoF table."
+     }
     }
    ]
   },
@@ -406,13 +439,17 @@
    "history": [
     {
      "version": "pub4",
-     "date": "2016-05-27",
+     "date": "2016-10-12",
      "population_scope": "pooled adults+children",
-     "certainty_stated": false
+     "certainty_stated": false,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "First rated at pub5; no row in the pub4 SoF table."
+     }
     },
     {
      "version": "pub5",
-     "date": "2021-12-16",
+     "date": "2021-12-21",
      "population_scope": "pooled adults+children",
      "effect": "RR 0.97 (0.88-1.07)",
      "risk_liberal": "143 per 1000",
@@ -434,7 +471,9 @@
      "n_studies": 36,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for inconsistency."
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "comparability": "scope_changed",
+     "comparability_note": "population narrowed from adults and children pooled (pub4-pub5) to adults only (pub6, after the review was split into adult and child tables)"
     }
    ]
   },
@@ -445,6 +484,28 @@
    "outcome": "Unfavourable neurological outcome (neurocritical care population, 6-12 month follow-up)",
    "confirmed_transitions": [],
    "history": [
+    {
+     "version": "pub4",
+     "date": "2016-10-12",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "No neurological-outcome row in the pub4 SoF table; first rated at pub6"
+     }
+    },
+    {
+     "version": "pub5",
+     "date": "2021-12-21",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "No neurological-outcome row in the pub5 SoF table; first rated at pub6"
+     }
+    },
     {
      "version": "pub6",
      "date": "2025-10-20",
@@ -592,5 +653,6 @@
     }
    ]
   }
- ]
+ ],
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)"
 }

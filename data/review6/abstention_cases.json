@@ -1,0 +1,71 @@
+{
+ "review_id": "review6",
+ "cases": [
+  {
+   "thread_id": "ROP_stage3",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome (pub7 reports retinopathy of prematurity of any stage instead; analysis 1.8 still reports stage 3 or more)."
+  },
+  {
+   "thread_id": "NDI_any",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome (pub7 reports moderate to severe impairment at 18 to 26 months instead; analysis 1.19 still reports any impairment)."
+  },
+  {
+   "thread_id": "MDI",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "PVL",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "survival_no_severe",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "enteral_feeding",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "cerebral_palsy",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "BSID3_cognitive",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "WPPSI_FSIQ",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+  },
+  {
+   "thread_id": "ROP_any",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6's SoF tables have no retinopathy-of-prematurity (any stage) row; first rated at pub7."
+  },
+  {
+   "thread_id": "NDI_mod_severe",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6's SoF tables have no moderate-to-severe neurodevelopmental impairment row; first rated at pub7."
+  }
+ ]
+}

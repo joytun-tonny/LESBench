@@ -10,7 +10,8 @@
   "pub7": "2022-11-17",
   "pub8": "2024-01-08",
   "pub9": "2025-01-29",
-  "pub10": "2025-11-10"
+  "pub10": "2025-11-10",
+  "pub11": "2026-08-26"
  },
  "version_dois": {
   "pub2": "10.1002/14651858.CD010216.pub2",
@@ -21,7 +22,8 @@
   "pub7": "10.1002/14651858.CD010216.pub7",
   "pub8": "10.1002/14651858.CD010216.pub8",
   "pub9": "10.1002/14651858.CD010216.pub9",
-  "pub10": "10.1002/14651858.CD010216.pub10"
+  "pub10": "10.1002/14651858.CD010216.pub10",
+  "pub11": "10.1002/14651858.CD010216.pub11"
  },
  "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
  "threads": [
@@ -53,7 +55,8 @@
      "n_studies": 1,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded one level for indirectness. Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub4",
@@ -63,7 +66,9 @@
      "n_studies": 3,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same",
+     "comparability_note": "the review was reorganised by comparison at pub4; pub2-pub3 already printed this row as 'Nicotine EC versus nicotine replacement therapy'"
     },
     {
      "version": "pub5",
@@ -73,7 +78,8 @@
      "n_studies": 3,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -83,7 +89,8 @@
      "n_studies": 4,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -93,7 +100,8 @@
      "n_studies": 6,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -103,7 +111,8 @@
      "n_studies": 7,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -113,7 +122,8 @@
      "n_studies": 7,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -123,7 +133,19 @@
      "n_studies": 9,
      "certainty": "HIGH",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded."
+     "grade_reason": "Not downgraded.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "rr": "1.61 (1.23-2.12)",
+     "participants": 4114,
+     "n_studies": 11,
+     "certainty": "HIGH",
+     "grade_reason": "Not downgraded.",
+     "certainty_stated": true,
+     "comparability": "same"
     }
    ]
   },
@@ -143,7 +165,8 @@
      "participants": null,
      "n_studies": 1,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub3",
@@ -153,7 +176,9 @@
      "participants": 456,
      "n_studies": 1,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "comparability": "same",
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub4",
@@ -163,7 +188,9 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub2-pub3 reported one adverse-events row pooled over comparisons and over RCTs and cohort studies; pub4 reports this comparison on its own"
     },
     {
      "version": "pub5",
@@ -173,7 +200,8 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -183,7 +211,8 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -193,7 +222,8 @@
      "n_studies": 4,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -203,7 +233,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -213,7 +244,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -223,7 +255,19 @@
      "n_studies": 7,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "rr": "0.95 (0.72-1.24)",
+     "participants": 3107,
+     "n_studies": 8,
+     "certainty": "LOW",
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for inconsistency.",
+     "certainty_stated": true,
+     "comparability": "same"
     }
    ]
   },
@@ -243,7 +287,8 @@
      "participants": null,
      "n_studies": 0,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub3",
@@ -253,7 +298,9 @@
      "participants": null,
      "n_studies": 0,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "comparability": "same",
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub4",
@@ -263,7 +310,9 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub2-pub3 described serious adverse events only in the pooled adverse-events row; pub4 reports this comparison on its own"
     },
     {
      "version": "pub5",
@@ -273,7 +322,8 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -283,7 +333,8 @@
      "n_studies": 3,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -293,7 +344,8 @@
      "n_studies": 5,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -303,7 +355,8 @@
      "n_studies": 6,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -313,7 +366,8 @@
      "n_studies": 6,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -323,7 +377,20 @@
      "n_studies": 8,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "effect": "RD 0.01 (95% CI: -0.01 to 0.02)",
+     "participants": 4045,
+     "n_studies": 10,
+     "certainty": "MODERATE",
+     "grade_reason": "Downgraded one level for imprecision.",
+     "certainty_stated": true,
+     "comparability": "same",
+     "comparability_note": "same outcome and comparison; pub11 calculates risk differences for SAEs for the first time so that studies with no events in either arm are included (pub10: risk ratio over studies with events)"
     }
    ]
   },
@@ -355,7 +422,8 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for indirectness. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub4",
@@ -365,7 +433,9 @@
      "n_studies": 3,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same",
+     "comparability_note": "the review was reorganised by comparison at pub4; pub2-pub3 printed this row as 'Nicotine EC versus placebo EC' (placebo EC = non-nicotine EC)"
     },
     {
      "version": "pub5",
@@ -375,7 +445,8 @@
      "n_studies": 4,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -385,7 +456,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -395,7 +467,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -405,7 +478,8 @@
      "n_studies": 6,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -415,7 +489,8 @@
      "n_studies": 6,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -425,7 +500,20 @@
      "n_studies": 7,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "rr": "1.34 (1.05-1.69)",
+     "participants": 1918,
+     "n_studies": 7,
+     "certainty": "MODERATE",
+     "grade_reason": "Not downgraded for risk of bias. Downgraded one level for imprecision.",
+     "certainty_stated": true,
+     "source_note": "pub11 revises the Eisenberg 2020 data (nicotine EC arm 5/128 at pub10, 4/128 at pub11); no study added.",
+     "comparability": "same"
     }
    ]
   },
@@ -445,7 +533,8 @@
      "participants": null,
      "n_studies": 1,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub3",
@@ -455,7 +544,9 @@
      "participants": 298,
      "n_studies": 1,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "comparability": "same",
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub4",
@@ -465,7 +556,9 @@
      "n_studies": 2,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub2-pub3 reported one adverse-events row pooled over comparisons and over RCTs and cohort studies; pub4 reports this comparison on its own"
     },
     {
      "version": "pub5",
@@ -475,7 +568,8 @@
      "n_studies": 3,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -485,7 +579,8 @@
      "n_studies": 3,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -495,7 +590,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -505,7 +601,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -515,7 +612,8 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -525,7 +623,19 @@
      "n_studies": 5,
      "certainty": "MODERATE",
      "certainty_stated": true,
-     "grade_reason": "Downgraded one level for imprecision."
+     "grade_reason": "Downgraded one level for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "rr": "1.01 (0.95-1.08)",
+     "participants": 909,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "grade_reason": "Downgraded one level for imprecision.",
+     "certainty_stated": true,
+     "comparability": "same"
     }
    ]
   },
@@ -545,7 +655,8 @@
      "participants": null,
      "n_studies": 0,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub3",
@@ -555,7 +666,9 @@
      "participants": null,
      "n_studies": 0,
      "certainty": null,
-     "certainty_stated": false
+     "certainty_stated": false,
+     "comparability": "same",
+     "source_note": "The SoF table reports one adverse-events row graded Low, pooled over comparisons and over RCTs and cohort studies; no tier is given for this comparison alone."
     },
     {
      "version": "pub4",
@@ -565,7 +678,9 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub2-pub3 described serious adverse events only in the pooled adverse-events row; pub4 reports this comparison on its own"
     },
     {
      "version": "pub5",
@@ -575,7 +690,8 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -585,7 +701,8 @@
      "n_studies": 6,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -595,7 +712,8 @@
      "n_studies": 8,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -605,7 +723,8 @@
      "n_studies": 9,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -615,7 +734,8 @@
      "n_studies": 9,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -625,7 +745,20 @@
      "n_studies": 10,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "effect": "RD 0.00 (95% CI: -0.01 to 0.01)",
+     "participants": 1786,
+     "n_studies": 11,
+     "certainty": "LOW",
+     "grade_reason": "Downgraded two levels for imprecision.",
+     "certainty_stated": true,
+     "comparability": "same",
+     "comparability_note": "same outcome and comparison; pub11 calculates risk differences for SAEs for the first time so that studies with no events in either arm are included (pub10: risk ratio over studies with events)"
     }
    ]
   },
@@ -637,6 +770,28 @@
     "Did not exist before pub4 -> VERY LOW (pub4-pub7) -> LOW (pub8-pub10), exact transition date 2024-01-08"
    ],
    "history": [
+    {
+     "version": "pub2",
+     "date": "2014-12-17",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub2 SoF table has cessation rows only for EC vs placebo EC and EC vs NRT; no row for EC vs behavioural support / no support"
+     }
+    },
+    {
+     "version": "pub3",
+     "date": "2016-09-14",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub3 SoF table has cessation rows only for EC vs placebo EC and EC vs NRT"
+     }
+    },
     {
      "version": "pub4",
      "date": "2020-10-14",
@@ -655,7 +810,8 @@
      "n_studies": 5,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -665,7 +821,8 @@
      "n_studies": 6,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -675,7 +832,8 @@
      "n_studies": 7,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -685,7 +843,8 @@
      "n_studies": 9,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -695,7 +854,8 @@
      "n_studies": 11,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -705,7 +865,20 @@
      "n_studies": 11,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "rr": "1.75 (1.39-2.20)",
+     "participants": 7214,
+     "n_studies": 11,
+     "certainty": "LOW",
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "certainty_stated": true,
+     "source_note": "No study added. Same trial relabelled Dawkins 2020 -> Cox 2022, now with main-trial data (5/239 vs 4/236; pub10 had the feasibility study, 3/48 vs 0/32); Eisenberg 2020 data revised (5/128 vs 1/121 at pub10, 4/128 vs 0/121 at pub11).",
+     "comparability": "same"
     }
    ]
   },
@@ -725,7 +898,8 @@
      "n_studies": 3,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision.",
+     "grade_reason_correction": "pub4 SoF3 row 'Very low a,c': a downgraded two levels (risk of bias); c 'downgraded one level due to imprecision; confidence intervals incorporate no clinically-significant difference'. v1 recorded two levels for imprecision (T1.12 footnote check; tier unchanged, floored at Very low either way)."
     },
     {
      "version": "pub5",
@@ -735,7 +909,8 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -745,7 +920,8 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -755,7 +931,8 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -765,7 +942,8 @@
      "n_studies": 4,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -775,7 +953,8 @@
      "n_studies": 6,
      "certainty": "LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias."
+     "grade_reason": "Downgraded two levels for risk of bias.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -785,7 +964,19 @@
      "n_studies": 8,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Not downgraded for inconsistency. Downgraded one level for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Not downgraded for inconsistency. Downgraded one level for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "rr": "1.22 (1.00-1.49)",
+     "participants": 2801,
+     "n_studies": 11,
+     "certainty": "VERY LOW",
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision.",
+     "certainty_stated": true,
+     "comparability": "same"
     }
    ]
   },
@@ -815,7 +1006,8 @@
      "n_studies": 6,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub6",
@@ -825,7 +1017,8 @@
      "n_studies": 7,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub7",
@@ -835,7 +1028,8 @@
      "n_studies": 9,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub8",
@@ -845,7 +1039,8 @@
      "n_studies": 10,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub9",
@@ -855,7 +1050,8 @@
      "n_studies": 12,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
     },
     {
      "version": "pub10",
@@ -865,9 +1061,24 @@
      "n_studies": 15,
      "certainty": "VERY LOW",
      "certainty_stated": true,
-     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision."
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded two levels for imprecision.",
+     "comparability": "same"
+    },
+    {
+     "version": "pub11",
+     "date": "2026-08-26",
+     "effect": "RD 0.00 (95% CI: -0.00 to 0.01)",
+     "participants": 5032,
+     "n_studies": 18,
+     "certainty": "VERY LOW",
+     "grade_reason": "Downgraded two levels for risk of bias. Downgraded one level for imprecision.",
+     "certainty_stated": true,
+     "source_note": "The SoF prints 'RR 0.00 (-0.00 to 0.01)'. The pub11 data package gives the effect measure of this analysis (9.3) as Risk Difference (0.0018, 95% CI -0.0040 to 0.0076), and a ratio cannot have a negative bound: recorded as RD.",
+     "comparability": "same",
+     "comparability_note": "same outcome and comparison; pub11 calculates risk differences for SAEs for the first time so that studies with no events in either arm are included (pub10: risk ratio over studies with events)"
     }
    ]
   }
- ]
+ ],
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)"
 }

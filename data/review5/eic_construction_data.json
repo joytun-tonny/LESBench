@@ -1,0 +1,875 @@
+{
+ "hops": [
+  {
+   "thread_id": "OS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016"
+   ],
+   "new_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "OS",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "OS",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [
+    "Fagotti 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "OS",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "OS",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "CHORUS",
+    "EORTC-55971",
+    "Onda 2016",
+    "SCORPION",
+    "TRUST"
+   ],
+   "new_papers": [
+    "CHORUS",
+    "EORTC-55971",
+    "SCORPION",
+    "TRUST"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "PFS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "PFS",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "PFS",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "PFS",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "PFS",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "EORTC-55971",
+    "CHORUS",
+    "Onda 2016",
+    "SCORPION",
+    "TRUST"
+   ],
+   "new_papers": [
+    "EORTC-55971",
+    "CHORUS",
+    "SCORPION",
+    "TRUST"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "transfusion",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Vergote 2010",
+    "Chekman 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [
+    "Vergote 2010",
+    "Chekman 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "transfusion",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Chekman 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Chekman 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "transfusion",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Chekman 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "VTE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "new_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "VTE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "VTE",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "infection",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "new_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "infection",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "infection",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "stoma",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "new_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "stoma",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "stoma",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "stoma",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "stoma",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015"
+   ],
+   "target_papers": [
+    "CHORUS",
+    "SCORPION",
+    "TRUST"
+   ],
+   "new_papers": [
+    "CHORUS",
+    "SCORPION",
+    "TRUST"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "bowel",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "new_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "bowel",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "bowel",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "new_papers": [
+    "Onda 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "bowel",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Vergote 2010",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Fagotti 2016"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "bowel",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "EORTC-55971",
+    "CHORUS",
+    "Onda 2016",
+    "SCORPION",
+    "TRUST"
+   ],
+   "new_papers": [
+    "EORTC-55971",
+    "CHORUS",
+    "SCORPION",
+    "TRUST"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "G3_postop",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "G3_postop",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "new_papers": [
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "G3_postop",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "G3_postop",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Onda 2016"
+   ],
+   "target_papers": [
+    "Onda 2016",
+    "SCORPION",
+    "TRUST"
+   ],
+   "new_papers": [
+    "SCORPION",
+    "TRUST"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Chekman 2015",
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [
+    "Chekman 2015"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Onda 2016",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "CHORUS",
+    "EORTC-55971",
+    "Onda 2016",
+    "SCORPION",
+    "TRUST"
+   ],
+   "new_papers": [
+    "CHORUS",
+    "EORTC-55971",
+    "SCORPION",
+    "TRUST"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "qol",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fagotti 2016",
+    "Vergote 2010",
+    "Kehoe 2015"
+   ],
+   "new_papers": [
+    "Fagotti 2016",
+    "Vergote 2010",
+    "Kehoe 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "qol",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Vergote 2010",
+    "Kehoe 2015"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Vergote 2010",
+    "Kehoe 2015"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "qol",
+   "predecessor_version": "pub4",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Vergote 2010",
+    "Kehoe 2015"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "qol",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "qol",
+   "predecessor_version": "pub7",
+   "target_version": "pub8",
+   "predecessor_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "target_papers": [
+    "CHORUS",
+    "EORTC-55971",
+    "SCORPION"
+   ],
+   "new_papers": [
+    "CHORUS",
+    "EORTC-55971",
+    "SCORPION"
+   ],
+   "dropped_papers": [
+    "Fagotti 2016",
+    "Kehoe 2015",
+    "Vergote 2010"
+   ],
+   "real_n_studies_target": 3
+  }
+ ]
+}

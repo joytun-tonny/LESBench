@@ -1,0 +1,791 @@
+{
+ "hops": [
+  {
+   "thread_id": "CRBSI",
+   "predecessor_version": null,
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "CRBSI",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [
+    "Rickard 2010",
+    "Rickard 2012"
+   ],
+   "dropped_papers": [
+    "Rickard 2008",
+    "Rickard 2009"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "CRBSI",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "CRBSI",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Vendramim 2018",
+    "Xu 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "CRBSI",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "target_papers": [
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lu 2021",
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2020",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lu 2021",
+    "Vendramim 2020"
+   ],
+   "dropped_papers": [
+    "Van Donk 2009",
+    "Vendramim 2018"
+   ],
+   "real_n_studies_target": 10
+  },
+  {
+   "thread_id": "phlebitis",
+   "predecessor_version": null,
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Barker 2004",
+    "Rickard 2008",
+    "Rickard 2009",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "new_papers": [
+    "Barker 2004",
+    "Rickard 2008",
+    "Rickard 2009",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "phlebitis",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Barker 2004",
+    "Rickard 2008",
+    "Rickard 2009",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "new_papers": [
+    "Rickard 2010",
+    "Rickard 2012"
+   ],
+   "dropped_papers": [
+    "Barker 2004",
+    "Rickard 2008",
+    "Rickard 2009"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "phlebitis",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "phlebitis",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008",
+    "Van Donk 2009"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017",
+    "Van Donk 2009"
+   ],
+   "new_papers": [
+    "Vendramim 2018",
+    "Xu 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "phlebitis",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017",
+    "Van Donk 2009"
+   ],
+   "target_papers": [
+    "Barker 2004",
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lin 2021",
+    "Lu 2021",
+    "Nishanth 2009",
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2020",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Barker 2004",
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lin 2021",
+    "Lu 2021",
+    "Nishanth 2009",
+    "Vendramim 2020"
+   ],
+   "dropped_papers": [
+    "Vendramim 2018"
+   ],
+   "real_n_studies_target": 14
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "predecessor_version": null,
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "predecessor_version": "pub2",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "predecessor_version": "pub2",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Rickard 2008",
+    "Rickard 2009",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2018"
+   ],
+   "dropped_papers": [
+    "Rickard 2008",
+    "Rickard 2009"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "phlebitis_device_days",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "cost",
+   "predecessor_version": null,
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "cost",
+   "predecessor_version": "pub2",
+   "target_version": "pub3",
+   "predecessor_papers": [
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [
+    "Rickard 2012"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "cost",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "cost",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "cost",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2012",
+    "Webster 2007",
+    "Webster 2008"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "predecessor_version": null,
+   "target_version": "pub2",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rickard 2012"
+   ],
+   "new_papers": [
+    "Rickard 2012"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Rickard 2012"
+   ],
+   "target_papers": [
+    "Rickard 2012"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Rickard 2012"
+   ],
+   "target_papers": [
+    "Rickard 2012"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "all_cause_BSI",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2012"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "infiltration",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "infiltration",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "infiltration",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "target_papers": [
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lin 2021",
+    "Lu 2021",
+    "Rickard 2010",
+    "Rickard 2012",
+    "Vendramim 2020",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lin 2021",
+    "Lu 2021",
+    "Vendramim 2020"
+   ],
+   "dropped_papers": [
+    "Vendramim 2018"
+   ],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "occlusion",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "occlusion",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "occlusion",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2018",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "target_papers": [
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lin 2021",
+    "Lu 2021",
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Vendramim 2020",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Chin 2018",
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lin 2021",
+    "Lu 2021",
+    "Vendramim 2020"
+   ],
+   "dropped_papers": [
+    "Vendramim 2018"
+   ],
+   "real_n_studies_target": 12
+  },
+  {
+   "thread_id": "primary_BSI",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "primary_BSI",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Li 2021",
+    "Rickard 2012",
+    "Van Donk 2009"
+   ],
+   "new_papers": [
+    "Li 2021",
+    "Rickard 2012",
+    "Van Donk 2009"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "local_infection",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "local_infection",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lu 2021",
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "new_papers": [
+    "Hosseinzadeh 2014",
+    "Li 2021",
+    "Lu 2021",
+    "Rickard 2010",
+    "Rickard 2012",
+    "Van Donk 2009",
+    "Webster 2007",
+    "Webster 2008",
+    "Xu 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Li 2021",
+    "Rickard 2012"
+   ],
+   "new_papers": [
+    "Li 2021",
+    "Rickard 2012"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  }
+ ]
+}

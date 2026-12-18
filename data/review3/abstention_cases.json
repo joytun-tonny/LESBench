@@ -1,0 +1,65 @@
+{
+ "review_id": "review3",
+ "cases": [
+  {
+   "thread_id": "RQ4-symptoms_post_treatment",
+   "version": "pub7",
+   "kind": "dropped",
+   "note": "Rated Very Low at pub6; at pub7 the comparison has no SoF table (bright light therapy moved to an ungraded 'other interventions' comparison)."
+  },
+  {
+   "thread_id": "RQ2-symptoms_follow_up",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 SoF2 (vs psychological treatments) has rows for symptoms post-treatment, acceptability and quality of life only"
+  },
+  {
+   "thread_id": "RQ2-adverse_events",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 SoF2 has no adverse-events row"
+  },
+  {
+   "thread_id": "RQ3-symptoms_follow_up",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 SoF4 (vs pharmacological treatments) has rows for symptoms post-treatment, acceptability, quality of life and adverse events; no follow-up row"
+  },
+  {
+   "thread_id": "RQ5-control_placebo",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "thread_id": "RQ5-control_no_treatment_waitlist",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "thread_id": "RQ5-control_exercise_plus_treatment",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "thread_id": "RQ5-control_stretching_meditation",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "thread_id": "RQ5-control_social_conversation",
+   "version": "pub6",
+   "kind": "not_yet_rated",
+   "note": "pub6 has no type-of-control subgroup SoF table (SoF1-4: control, psychological, bright light, pharmacological); subgroups first graded at pub7 (SoF4)"
+  },
+  {
+   "thread_id": "RQ1-quality_of_life_combined",
+   "version": "pub6",
+   "kind": "row_without_tier",
+   "note": "pub6 SoF1 'Quality of life' row (4 studies) has 'See comment' and no GRADE rating; pub7 reports domain rows instead"
+  }
+ ]
+}

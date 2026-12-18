@@ -1,0 +1,588 @@
+{
+ "review": "Early erythropoiesis-stimulating agents in preterm or low-birthweight infants",
+ "cochrane_id": "CD004863",
+ "pub_version_dates": {
+  "pub5": "2017-11-16",
+  "pub6": "2020-02-11",
+  "pub7": "2026-05-22"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub5": "10.1002/14651858.CD004863.pub5",
+  "pub6": "10.1002/14651858.CD004863.pub6",
+  "pub7": "10.1002/14651858.CD004863.pub7"
+ },
+ "republications": [
+  "pub6"
+ ],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "mortality",
+   "rq": "ESA",
+   "outcome": "Mortality during initial hospital stay (all-cause)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.89 (95% CI: 0.68 to 1.16)",
+     "participants": 2212,
+     "n_studies": 20,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.89 (95% CI: 0.68 to 1.16)",
+     "participants": 2212,
+     "n_studies": 20,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "effect": "RR 0.93 (95% CI: 0.80 to 1.09)",
+     "participants": 5217,
+     "n_studies": 24,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "grade_reason_note": "pub7 footnote a: 'Downgraded one level for risk of bias: 11/25 studies ...' (the row prints 24 RCTs).",
+     "comparability": "scope_changed",
+     "comparability_note": "pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention"
+    }
+   ]
+  },
+  {
+   "thread_id": "transfusion",
+   "rq": "ESA",
+   "outcome": "Use of one or more red blood cell transfusions",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.79 (95% CI: 0.74 to 0.85)",
+     "participants": 1750,
+     "n_studies": 19,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.79 (95% CI: 0.74 to 0.85)",
+     "participants": 1750,
+     "n_studies": 19,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "effect": "RR 0.79 (95% CI: 0.76 to 0.83)",
+     "participants": 3507,
+     "n_studies": 21,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention"
+    }
+   ]
+  },
+  {
+   "thread_id": "NEC",
+   "rq": "ESA",
+   "outcome": "Necrotising enterocolitis (any stage / stage not reported)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.69 (95% CI: 0.52 to 0.91)",
+     "participants": 2639,
+     "n_studies": 15,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.69 (95% CI: 0.52 to 0.91)",
+     "participants": 2639,
+     "n_studies": 15,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "effect": "RR 0.74 (95% CI: 0.62 to 0.87)",
+     "participants": 5749,
+     "n_studies": 20,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention; pub5-pub6 label 'stage not reported', pub7 'any stage'"
+    }
+   ]
+  },
+  {
+   "thread_id": "severe_IVH",
+   "rq": "ESA",
+   "outcome": "Severe intraventricular haemorrhage (grade 3 or 4)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.60 (95% CI: 0.43 to 0.85)",
+     "participants": 1460,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.60 (95% CI: 0.43 to 0.85)",
+     "participants": 1460,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias.",
+     "pre_rq_structure": true
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "effect": "RR 0.70 (95% CI: 0.56 to 0.89)",
+     "participants": 2458,
+     "n_studies": 9,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency.",
+     "comparability": "scope_changed",
+     "comparability_note": "pub5-pub6 compare erythropoietin with placebo or no treatment; pub7 compares erythropoiesis-stimulating agents (erythropoietin or darbepoetin alfa) with placebo or no intervention"
+    }
+   ]
+  },
+  {
+   "thread_id": "ROP_stage3",
+   "rq": "EPO",
+   "outcome": "Retinopathy of prematurity (stage 3 or more)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 1.24 (95% CI: 0.81 to 1.90)",
+     "participants": 1283,
+     "n_studies": 8,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 1.24 (95% CI: 0.81 to 1.90)",
+     "participants": 1283,
+     "n_studies": 8,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome (pub7 reports retinopathy of prematurity of any stage instead; analysis 1.8 still reports stage 3 or more)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "NDI_any",
+   "rq": "EPO",
+   "outcome": "Any neurodevelopmental impairment at 18 to 22 months' corrected age",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.62 (95% CI: 0.48 to 0.80)",
+     "participants": 1130,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.62 (95% CI: 0.48 to 0.80)",
+     "participants": 1130,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome (pub7 reports moderate to severe impairment at 18 to 26 months instead; analysis 1.19 still reports any impairment)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "MDI",
+   "rq": "EPO",
+   "outcome": "Bayley-II Mental Development Index at 18 to 24 months",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "WMD 8.22 higher (95% CI: 6.52 higher to 9.92 higher)",
+     "participants": 981,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "WMD 8.22 higher (95% CI: 6.52 higher to 9.92 higher)",
+     "participants": 981,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "PVL",
+   "rq": "EPO",
+   "outcome": "Periventricular leukomalacia",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.66 (95% CI: 0.48 to 0.92)",
+     "participants": 1469,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.66 (95% CI: 0.48 to 0.92)",
+     "participants": 1469,
+     "n_studies": 6,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "survival_no_severe",
+   "rq": "EPO",
+   "outcome": "Survivors at discharge without severe IVH, PVL or ROP",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 1.00 (95% CI: 0.93 to 1.08)",
+     "participants": 443,
+     "n_studies": 1,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 1.00 (95% CI: 0.93 to 1.08)",
+     "participants": 443,
+     "n_studies": 1,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "enteral_feeding",
+   "rq": "EPO",
+   "outcome": "Time to achieve full enteral feeding (days)",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "MD 2.90 lower (95% CI: 5.77 lower to 0.03 lower)",
+     "participants": 50,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for unnamed domain.",
+     "grade_reason_note": "Comment states one step for bias; the precision comment describes a wide CI without stating a downgrade."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "MD 2.90 lower (95% CI: 5.77 lower to 0.03 lower)",
+     "participants": 50,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for unnamed domain.",
+     "grade_reason_note": "Comment states one step for bias; the precision comment describes a wide CI without stating a downgrade."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "cerebral_palsy",
+   "rq": "EPO",
+   "outcome": "Cerebral palsy at 18 to 24 months' corrected age",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "RR 0.72 (95% CI: 0.46 to 1.13)",
+     "participants": 1172,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "RR 0.72 (95% CI: 0.46 to 1.13)",
+     "participants": 1172,
+     "n_studies": 6,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "BSID3_cognitive",
+   "rq": "SHAM",
+   "outcome": "BSID-III composite cognitive score at 18 to 22 months",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "MD 7.80 higher (95% CI: 1.65 higher to 13.95 higher)",
+     "participants": 80,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "MD 7.80 higher (95% CI: 1.65 higher to 13.95 higher)",
+     "participants": 80,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "WPPSI_FSIQ",
+   "rq": "SHAM",
+   "outcome": "WPPSI-III full-scale IQ at 3.5 to 4 years",
+   "history": [
+    {
+     "version": "pub5",
+     "date": "2017-11-16",
+     "effect": "MD 11.90 higher (95% CI: 0.76 higher to 23.04 higher)",
+     "participants": 53,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for unnamed domain.",
+     "grade_reason_note": "Precision: one step stated; a second step is stated under 'Bias' with a sample-size reason."
+    },
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "effect": "MD 11.90 higher (95% CI: 0.76 higher to 23.04 higher)",
+     "participants": 53,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for unnamed domain.",
+     "grade_reason_note": "Precision: one step stated; a second step is stated under 'Bias' with a sample-size reason."
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated at pub5-pub6; pub7's SoF table has no row for this outcome."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "ROP_any",
+   "rq": "ESA",
+   "outcome": "Retinopathy of prematurity (any stage)",
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6's SoF tables have no retinopathy-of-prematurity (any stage) row; first rated at pub7."
+     }
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "effect": "RR 0.91 (95% CI: 0.83 to 1.00)",
+     "participants": 3844,
+     "n_studies": 14,
+     "certainty": "HIGH",
+     "certainty_stated": true,
+     "grade_reason": "Not downgraded."
+    }
+   ]
+  },
+  {
+   "thread_id": "NDI_mod_severe",
+   "rq": "ESA",
+   "outcome": "Moderate-to-severe neurodevelopmental impairment at 18 to 26 months' corrected age",
+   "history": [
+    {
+     "version": "pub6",
+     "date": "2020-02-11",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "not_yet_rated",
+      "note": "pub6's SoF tables have no moderate-to-severe neurodevelopmental impairment row; first rated at pub7."
+     }
+    },
+    {
+     "version": "pub7",
+     "date": "2026-05-22",
+     "effect": "RR 0.81 (95% CI: 0.68 to 0.95)",
+     "participants": 1707,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    }
+   ]
+  }
+ ]
+}

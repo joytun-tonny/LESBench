@@ -1,0 +1,1540 @@
+{
+ "hops": [
+  {
+   "thread_id": "ST-death_dependency",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii"
+   ],
+   "new_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "ST-death_dependency",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "ST-case_fatality",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Lee 2015",
+    "Perez 1997",
+    "Warusevitane 2015",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Bath 1997",
+    "Khedr 2009",
+    "Khedr 2010",
+    "Kim 2012i",
+    "Kim 2012ii"
+   ],
+   "new_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Lee 2015",
+    "Perez 1997",
+    "Warusevitane 2015",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Bath 1997",
+    "Khedr 2009",
+    "Khedr 2010",
+    "Kim 2012i",
+    "Kim 2012ii"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 14
+  },
+  {
+   "thread_id": "ST-case_fatality",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Lee 2015",
+    "Perez 1997",
+    "Warusevitane 2015",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Bath 1997",
+    "Khedr 2009",
+    "Khedr 2010",
+    "Kim 2012i",
+    "Kim 2012ii"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "ST-length_of_stay",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016"
+   ],
+   "new_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "ST-length_of_stay",
+   "predecessor_version": "pub3",
+   "target_version": "pub4",
+   "predecessor_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "ST-dysphagia_end",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bai 2007i",
+    "Bai 2007ii",
+    "Chen 2016a",
+    "Han 2004",
+    "Huang 2010",
+    "Jia 2006a",
+    "Liu 2000",
+    "Liu 2004",
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Song 2004",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Zheng 2014",
+    "Perez 1997",
+    "Lee 2014",
+    "Lim 2009",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "Vasant 2016",
+    "Bath 1997",
+    "Feng 2012",
+    "Kumar 2011"
+   ],
+   "new_papers": [
+    "Bai 2007i",
+    "Bai 2007ii",
+    "Chen 2016a",
+    "Han 2004",
+    "Huang 2010",
+    "Jia 2006a",
+    "Liu 2000",
+    "Liu 2004",
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Song 2004",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Zheng 2014",
+    "Perez 1997",
+    "Lee 2014",
+    "Lim 2009",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "Vasant 2016",
+    "Bath 1997",
+    "Feng 2012",
+    "Kumar 2011"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 23
+  },
+  {
+   "thread_id": "ST-swallowing_ability",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bai 2007i",
+    "Bai 2007ii",
+    "Chan 2012",
+    "Chen 2016a",
+    "Wei 2005",
+    "Xia 2016a",
+    "Heo 2015",
+    "Kang 2012",
+    "Park 2016b",
+    "Lee 2015",
+    "Terre 2015",
+    "Xia 2011",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Power 2006",
+    "Kumar 2011",
+    "Shigematsu 2013",
+    "Du 2016i",
+    "Du 2016ii",
+    "Khedr 2010",
+    "Kim 2012i",
+    "Kim 2012ii",
+    "Park 2013",
+    "Park 2016a (i)",
+    "Park 2016a (ii)"
+   ],
+   "new_papers": [
+    "Bai 2007i",
+    "Bai 2007ii",
+    "Chan 2012",
+    "Chen 2016a",
+    "Wei 2005",
+    "Xia 2016a",
+    "Heo 2015",
+    "Kang 2012",
+    "Park 2016b",
+    "Lee 2015",
+    "Terre 2015",
+    "Xia 2011",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Power 2006",
+    "Kumar 2011",
+    "Shigematsu 2013",
+    "Du 2016i",
+    "Du 2016ii",
+    "Khedr 2010",
+    "Kim 2012i",
+    "Kim 2012ii",
+    "Park 2013",
+    "Park 2016a (i)",
+    "Park 2016a (ii)"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 26
+  },
+  {
+   "thread_id": "ST-PAS",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Park 2016b",
+    "Park 2012",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Kim 2012i",
+    "Kim 2012ii",
+    "Park 2013",
+    "Park 2016a (i)",
+    "Park 2016a (ii)"
+   ],
+   "new_papers": [
+    "Park 2016b",
+    "Park 2012",
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "STEPS 2016",
+    "Vasant 2016",
+    "Kim 2012i",
+    "Kim 2012ii",
+    "Park 2013",
+    "Park 2016a (i)",
+    "Park 2016a (ii)"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "ST-chest_infection",
+   "predecessor_version": null,
+   "target_version": "pub3",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Kang 2012",
+    "Song 2004",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Warusevitane 2015",
+    "Lee 2014",
+    "Jayasekeran 2010b"
+   ],
+   "new_papers": [
+    "Carnaby 2006i",
+    "Carnaby 2006ii",
+    "Kang 2012",
+    "Song 2004",
+    "Yuan 2003i",
+    "Yuan 2003ii",
+    "Warusevitane 2015",
+    "Lee 2014",
+    "Jayasekeran 2010b"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "ACU-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Wei 2005",
+    "Bai 2007",
+    "Su 2010",
+    "Xia 2010",
+    "Chan 2012",
+    "Meng 2015",
+    "Wang 2015",
+    "Chen 2016",
+    "Xia 2016",
+    "Feng 2016",
+    "Ma 2016",
+    "Chu 2017",
+    "Xiaoping 2018",
+    "Sun 2018",
+    "Li 2019",
+    "Wu 2019",
+    "Xing 2019",
+    "Yuan 2019",
+    "Zhao 2019",
+    "Li 2020",
+    "Song 2020",
+    "Lin 2022",
+    "Ma 2022",
+    "Liu 2022a",
+    "Yu 2022",
+    "Zhang 2022",
+    "Fu 2023",
+    "Cao 2023",
+    "Wu 2024",
+    "Zhang 2024a",
+    "Zhang 2024c",
+    "Zhang 2024d",
+    "Yang 2024",
+    "Kang 2025",
+    "Tang L 2025",
+    "Xu F 2025",
+    "Xu J 2025"
+   ],
+   "new_papers": [
+    "Wei 2005",
+    "Bai 2007",
+    "Su 2010",
+    "Xia 2010",
+    "Chan 2012",
+    "Meng 2015",
+    "Wang 2015",
+    "Chen 2016",
+    "Xia 2016",
+    "Feng 2016",
+    "Ma 2016",
+    "Chu 2017",
+    "Xiaoping 2018",
+    "Sun 2018",
+    "Li 2019",
+    "Wu 2019",
+    "Xing 2019",
+    "Yuan 2019",
+    "Zhao 2019",
+    "Li 2020",
+    "Song 2020",
+    "Lin 2022",
+    "Ma 2022",
+    "Liu 2022a",
+    "Yu 2022",
+    "Zhang 2022",
+    "Fu 2023",
+    "Cao 2023",
+    "Wu 2024",
+    "Zhang 2024a",
+    "Zhang 2024c",
+    "Zhang 2024d",
+    "Yang 2024",
+    "Kang 2025",
+    "Tang L 2025",
+    "Xu F 2025",
+    "Xu J 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 37
+  },
+  {
+   "thread_id": "ACU-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bai 2007",
+    "Cao 2023",
+    "Chen 2016",
+    "Cheng 2014",
+    "Chu 2017",
+    "Fan 2007",
+    "Feng 2016",
+    "Han 2004",
+    "Huang 2010",
+    "Li 2008",
+    "Li 2016",
+    "Lin 2022",
+    "Liu 2000",
+    "Liu 2004",
+    "Ma 2016",
+    "Meng 2015",
+    "Song 2020",
+    "Su 2010",
+    "Tang L 2025",
+    "Wang 2015",
+    "Wang 2021",
+    "Wu 2011",
+    "Wu 2024",
+    "Xiaoping 2018",
+    "Xie 2011",
+    "Xing 2019",
+    "Xu F 2025",
+    "Xu J 2025",
+    "Yang 2024",
+    "Yuan 2019",
+    "Zhang 2015",
+    "Zhang 2017",
+    "Zhang 2024c",
+    "Zhang 2024d",
+    "Zheng 2023",
+    "Zhong 2003"
+   ],
+   "new_papers": [
+    "Bai 2007",
+    "Cao 2023",
+    "Chen 2016",
+    "Cheng 2014",
+    "Chu 2017",
+    "Fan 2007",
+    "Feng 2016",
+    "Han 2004",
+    "Huang 2010",
+    "Li 2008",
+    "Li 2016",
+    "Lin 2022",
+    "Liu 2000",
+    "Liu 2004",
+    "Ma 2016",
+    "Meng 2015",
+    "Song 2020",
+    "Su 2010",
+    "Tang L 2025",
+    "Wang 2015",
+    "Wang 2021",
+    "Wu 2011",
+    "Wu 2024",
+    "Xiaoping 2018",
+    "Xie 2011",
+    "Xing 2019",
+    "Xu F 2025",
+    "Xu J 2025",
+    "Yang 2024",
+    "Yuan 2019",
+    "Zhang 2015",
+    "Zhang 2017",
+    "Zhang 2024c",
+    "Zhang 2024d",
+    "Zheng 2023",
+    "Zhong 2003"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 36
+  },
+  {
+   "thread_id": "ACU-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Li 2019",
+    "Jin 2020",
+    "Lin 2022",
+    "Liu 2022a",
+    "Cao 2023",
+    "Zhang 2024a",
+    "Zhang 2024d",
+    "Kang 2025"
+   ],
+   "new_papers": [
+    "Li 2019",
+    "Jin 2020",
+    "Lin 2022",
+    "Liu 2022a",
+    "Cao 2023",
+    "Zhang 2024a",
+    "Zhang 2024d",
+    "Kang 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "ACU-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Su 2010",
+    "Cheng 2014",
+    "Zhao 2019",
+    "Cao 2023"
+   ],
+   "new_papers": [
+    "Su 2010",
+    "Cheng 2014",
+    "Zhao 2019",
+    "Cao 2023"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "ACU-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "BEH-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Choi 2017",
+    "Hong 2011",
+    "Kang 2012",
+    "Park 2016b",
+    "Eom 2017",
+    "Moon 2017",
+    "Jang 2019",
+    "Liu S 2025",
+    "Benfield 2021",
+    "Yang 2023",
+    "Zhang 2024b",
+    "Hou 2024",
+    "Zhang B 2025",
+    "Alyanak 2025",
+    "Gao 2016",
+    "Kim 2019",
+    "Heo 2015",
+    "Park 2020",
+    "Shao 2017",
+    "Moon 2018",
+    "Wang 2022a",
+    "Blichfeldt 2025",
+    "de Fraga 2017",
+    "Wang 2024",
+    "Zheng 2026",
+    "Wang 2023d"
+   ],
+   "new_papers": [
+    "Choi 2017",
+    "Hong 2011",
+    "Kang 2012",
+    "Park 2016b",
+    "Eom 2017",
+    "Moon 2017",
+    "Jang 2019",
+    "Liu S 2025",
+    "Benfield 2021",
+    "Yang 2023",
+    "Zhang 2024b",
+    "Hou 2024",
+    "Zhang B 2025",
+    "Alyanak 2025",
+    "Gao 2016",
+    "Kim 2019",
+    "Heo 2015",
+    "Park 2020",
+    "Shao 2017",
+    "Moon 2018",
+    "Wang 2022a",
+    "Blichfeldt 2025",
+    "de Fraga 2017",
+    "Wang 2024",
+    "Zheng 2026",
+    "Wang 2023d"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 26
+  },
+  {
+   "thread_id": "BEH-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Gao 2016",
+    "Yuan 2003",
+    "Song 2004",
+    "Carnaby 2006",
+    "Hong 2011",
+    "Zheng 2014",
+    "Pan 2015",
+    "Ploumis 2018",
+    "Zhang 2020"
+   ],
+   "new_papers": [
+    "Gao 2016",
+    "Yuan 2003",
+    "Song 2004",
+    "Carnaby 2006",
+    "Hong 2011",
+    "Zheng 2014",
+    "Pan 2015",
+    "Ploumis 2018",
+    "Zhang 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "BEH-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Alyanak 2025",
+    "Benfield 2021",
+    "Nordio 2021",
+    "Park 2020",
+    "Choi 2017",
+    "Park 2017",
+    "Eom 2017",
+    "Jang 2019",
+    "Liu S 2025",
+    "Moon 2017",
+    "Park 2016b",
+    "Wang 2023d",
+    "Kim 2017",
+    "Krekeler 2023",
+    "Kim 2019",
+    "Wang 2024"
+   ],
+   "new_papers": [
+    "Alyanak 2025",
+    "Benfield 2021",
+    "Nordio 2021",
+    "Park 2020",
+    "Choi 2017",
+    "Park 2017",
+    "Eom 2017",
+    "Jang 2019",
+    "Liu S 2025",
+    "Moon 2017",
+    "Park 2016b",
+    "Wang 2023d",
+    "Kim 2017",
+    "Krekeler 2023",
+    "Kim 2019",
+    "Wang 2024"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 16
+  },
+  {
+   "thread_id": "BEH-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Yuan 2003",
+    "Song 2004",
+    "Carnaby 2006",
+    "Hong 2011",
+    "Kang 2012",
+    "Benfield 2021",
+    "Guillen-Sola 2017",
+    "Zhang 2018"
+   ],
+   "new_papers": [
+    "Yuan 2003",
+    "Song 2004",
+    "Carnaby 2006",
+    "Hong 2011",
+    "Kang 2012",
+    "Benfield 2021",
+    "Guillen-Sola 2017",
+    "Zhang 2018"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "BEH-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Blichfeldt 2025"
+   ],
+   "new_papers": [
+    "Blichfeldt 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "DRUG-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lee 2015",
+    "Rahimi-Jaberi 2022",
+    "Liu 2023"
+   ],
+   "new_papers": [
+    "Lee 2015",
+    "Rahimi-Jaberi 2022",
+    "Liu 2023"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "DRUG-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Perez 1997"
+   ],
+   "new_papers": [
+    "Perez 1997"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "DRUG-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "DRUG-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Warusevitane 2015"
+   ],
+   "new_papers": [
+    "Warusevitane 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "DRUG-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "NMES-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Xia 2011",
+    "Huang 2014",
+    "Jiang 2014",
+    "Terre 2015",
+    "Zhu 2015",
+    "Jing 2016",
+    "Zhang 2016",
+    "Umay 2017",
+    "Meng 2018",
+    "Simonelli 2019",
+    "Carnaby 2020",
+    "Lee 2021",
+    "Zhang 2021",
+    "Ma 2022",
+    "Matos 2022",
+    "El Nahas 2024",
+    "Bengisu 2024",
+    "Kang 2025",
+    "Huang YT 2025"
+   ],
+   "new_papers": [
+    "Xia 2011",
+    "Huang 2014",
+    "Jiang 2014",
+    "Terre 2015",
+    "Zhu 2015",
+    "Jing 2016",
+    "Zhang 2016",
+    "Umay 2017",
+    "Meng 2018",
+    "Simonelli 2019",
+    "Carnaby 2020",
+    "Lee 2021",
+    "Zhang 2021",
+    "Ma 2022",
+    "Matos 2022",
+    "El Nahas 2024",
+    "Bengisu 2024",
+    "Kang 2025",
+    "Huang YT 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 19
+  },
+  {
+   "thread_id": "NMES-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lim 2009",
+    "Lee 2014",
+    "Jiang 2014",
+    "Jing 2016",
+    "Zeng 2018",
+    "Meng 2018",
+    "Carnaby 2020"
+   ],
+   "new_papers": [
+    "Lim 2009",
+    "Lee 2014",
+    "Jiang 2014",
+    "Jing 2016",
+    "Zeng 2018",
+    "Meng 2018",
+    "Carnaby 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "NMES-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Park 2012",
+    "Huang 2014",
+    "Simonelli 2019",
+    "Lee 2021",
+    "Bengisu 2024",
+    "Kang 2025"
+   ],
+   "new_papers": [
+    "Park 2012",
+    "Huang 2014",
+    "Simonelli 2019",
+    "Lee 2021",
+    "Bengisu 2024",
+    "Kang 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "NMES-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Lee 2014",
+    "Guillen-Sola 2017",
+    "Zhang 2021",
+    "Huang YT 2025"
+   ],
+   "new_papers": [
+    "Lee 2014",
+    "Guillen-Sola 2017",
+    "Zhang 2021",
+    "Huang YT 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "NMES-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "PES-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Jayasekeran 2010b",
+    "Bath 2016",
+    "Youssef 2015",
+    "Vasant 2016",
+    "Suntrup-Krueger 2025"
+   ],
+   "new_papers": [
+    "Jayasekeran 2010b",
+    "Bath 2016",
+    "Youssef 2015",
+    "Vasant 2016",
+    "Suntrup-Krueger 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "PES-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "Vasant 2016"
+   ],
+   "new_papers": [
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "Vasant 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "PES-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "Bath 2016",
+    "Youssef 2015",
+    "Vasant 2016"
+   ],
+   "new_papers": [
+    "Jayasekeran 2010a",
+    "Jayasekeran 2010b",
+    "Bath 2016",
+    "Youssef 2015",
+    "Vasant 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "PES-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Jayasekeran 2010b",
+    "Suntrup-Krueger 2025"
+   ],
+   "new_papers": [
+    "Jayasekeran 2010b",
+    "Suntrup-Krueger 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "PES-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Dziewas 2018",
+    "Suntrup 2015"
+   ],
+   "new_papers": [
+    "Dziewas 2018",
+    "Suntrup 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "PHYS-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Power 2006",
+    "Cui 2020",
+    "Wang 2022b"
+   ],
+   "new_papers": [
+    "Power 2006",
+    "Cui 2020",
+    "Wang 2022b"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "PHYS-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Feng 2012",
+    "Malik 2017",
+    "Wang 2017",
+    "Wang 2022b"
+   ],
+   "new_papers": [
+    "Feng 2012",
+    "Malik 2017",
+    "Wang 2017",
+    "Wang 2022b"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "PHYS-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "PHYS-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Wang 2017"
+   ],
+   "new_papers": [
+    "Wang 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "PHYS-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TBS-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rao 2022",
+    "Xie 2022",
+    "Tai 2023",
+    "Suh 2024",
+    "Zhang H 2025"
+   ],
+   "new_papers": [
+    "Rao 2022",
+    "Xie 2022",
+    "Tai 2023",
+    "Suh 2024",
+    "Zhang H 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "TBS-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TBS-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Rao 2022",
+    "Xie 2022",
+    "Tai 2023",
+    "Suh 2024",
+    "Zhang H 2025"
+   ],
+   "new_papers": [
+    "Rao 2022",
+    "Xie 2022",
+    "Tai 2023",
+    "Suh 2024",
+    "Zhang H 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "TBS-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TBS-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TDCS-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Kumar 2011",
+    "Yang 2012",
+    "Shigematsu 2013",
+    "Suntrup-Krueger 2018",
+    "Pingue 2018",
+    "Wang 2020",
+    "Sawan 2020",
+    "Mao 2021",
+    "Kumar 2022",
+    "Mao 2022",
+    "Wang 2023b",
+    "Li 2023",
+    "Farpour 2023",
+    "Bengisu 2024"
+   ],
+   "new_papers": [
+    "Kumar 2011",
+    "Yang 2012",
+    "Shigematsu 2013",
+    "Suntrup-Krueger 2018",
+    "Pingue 2018",
+    "Wang 2020",
+    "Sawan 2020",
+    "Mao 2021",
+    "Kumar 2022",
+    "Mao 2022",
+    "Wang 2023b",
+    "Li 2023",
+    "Farpour 2023",
+    "Bengisu 2024"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 14
+  },
+  {
+   "thread_id": "TDCS-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Kumar 2011",
+    "Lu 2021",
+    "Li 2023"
+   ],
+   "new_papers": [
+    "Kumar 2011",
+    "Lu 2021",
+    "Li 2023"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "TDCS-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Pingue 2018",
+    "Kumar 2022",
+    "Wang 2023b",
+    "Bengisu 2024"
+   ],
+   "new_papers": [
+    "Pingue 2018",
+    "Kumar 2022",
+    "Wang 2023b",
+    "Bengisu 2024"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "TDCS-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TDCS-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TMS-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Khedr 2010",
+    "Kim 2012",
+    "Park 2013",
+    "Du 2016",
+    "Park 2016a",
+    "Tarameshlu 2019",
+    "Zhang 2019",
+    "Tagledin 2019",
+    "Dong 2022",
+    "Liu 2022b",
+    "Wang 2023a",
+    "Zhong 2023",
+    "Zou 2023",
+    "Wen 2023",
+    "Dai 2023",
+    "Wang Z 2025",
+    "Wilkinson 2025"
+   ],
+   "new_papers": [
+    "Khedr 2010",
+    "Kim 2012",
+    "Park 2013",
+    "Du 2016",
+    "Park 2016a",
+    "Tarameshlu 2019",
+    "Zhang 2019",
+    "Tagledin 2019",
+    "Dong 2022",
+    "Liu 2022b",
+    "Wang 2023a",
+    "Zhong 2023",
+    "Zou 2023",
+    "Wen 2023",
+    "Dai 2023",
+    "Wang Z 2025",
+    "Wilkinson 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 17
+  },
+  {
+   "thread_id": "TMS-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TMS-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Kim 2012",
+    "Park 2013",
+    "Park 2016a",
+    "Unluer 2019",
+    "Liu 2022b",
+    "Dong 2022",
+    "Wang 2023a",
+    "Zou 2023",
+    "Zhong 2023",
+    "Dai 2023",
+    "Wen 2023",
+    "Wang Z 2025"
+   ],
+   "new_papers": [
+    "Kim 2012",
+    "Park 2013",
+    "Park 2016a",
+    "Unluer 2019",
+    "Liu 2022b",
+    "Dong 2022",
+    "Wang 2023a",
+    "Zou 2023",
+    "Zhong 2023",
+    "Dai 2023",
+    "Wen 2023",
+    "Wang Z 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 12
+  },
+  {
+   "thread_id": "TMS-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "TMS-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "VNS-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Wang 2023c"
+   ],
+   "new_papers": [
+    "Wang 2023c"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "VNS-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "VNS-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "VNS-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "VNS-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "COMB-SI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bengisu 2024",
+    "Darwish 2024",
+    "Dehaghani 2024",
+    "El Nahas 2024",
+    "Qian 2022",
+    "Shao 2022",
+    "Wen 2023",
+    "Wu 2013"
+   ],
+   "new_papers": [
+    "Bengisu 2024",
+    "Darwish 2024",
+    "Dehaghani 2024",
+    "El Nahas 2024",
+    "Qian 2022",
+    "Shao 2022",
+    "Wen 2023",
+    "Wu 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "COMB-DET",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bath 1997",
+    "Shao 2022"
+   ],
+   "new_papers": [
+    "Bath 1997",
+    "Shao 2022"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "COMB-PAS",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "COMB-CI",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Darwish 2024"
+   ],
+   "new_papers": [
+    "Darwish 2024"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "COMB-DEC",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  }
+ ]
+}

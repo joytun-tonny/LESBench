@@ -1,0 +1,876 @@
+{
+ "review_id": "review3",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:RQ1-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bonnet 2005, Epstein 1986, Hess-Homeier 1981, Krogh 2009, Mutrie 1988, Reuter 1984, Setaro 1985",
+    "no outcome data in excerpt of: Foley 2008, Fremont 1987, Hoffman 2010, Martinsen 1985, Mota-Pereira 2011, Orth 1979, Pilu 2007, Veale 1992"
+   ]
+  },
+  "scenario_short_answer:RQ1-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023"
+   ]
+  },
+  "relative_time_mcq:RQ1-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023"
+   ]
+  },
+  "change_explanation:RQ1-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023"
+   ]
+  },
+  "perturbation_detection:RQ1-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bonnet 2005, Epstein 1986, Hess-Homeier 1981, Krogh 2009, Mutrie 1988, Reuter 1984, Setaro 1985",
+    "no outcome data in excerpt of: Foley 2008, Fremont 1987, Hoffman 2010, Martinsen 1985, Mota-Pereira 2011, Orth 1979, Pilu 2007, Veale 1992"
+   ]
+  },
+  "perturbation_detection:RQ1-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023"
+   ]
+  },
+  "temporal_mcq:RQ1-symptoms_follow_up:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Krogh 2009"
+   ]
+  },
+  "scenario_short_answer:RQ1-symptoms_follow_up:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-symptoms_follow_up:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-symptoms_follow_up:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-symptoms_follow_up:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Krogh 2009"
+   ]
+  },
+  "perturbation_detection:RQ1-symptoms_follow_up:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-completed_intervention:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bonnet 2005, Krogh 2009, Mutrie 1988",
+    "no outcome data in excerpt of: Foley 2008, Hemat-Far 2012, Hoffman 2010, Martinsen 1985, Pilu 2007, Williams 2008"
+   ]
+  },
+  "scenario_short_answer:RQ1-completed_intervention:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023",
+    "no outcome data in excerpt of: Khoshnab 2017, Roy 2018, Taheri 2018"
+   ]
+  },
+  "relative_time_qa:RQ1-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023",
+    "no outcome data in excerpt of: Khoshnab 2017, Roy 2018, Taheri 2018"
+   ]
+  },
+  "change_explanation:RQ1-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023",
+    "no outcome data in excerpt of: Khoshnab 2017, Roy 2018, Taheri 2018"
+   ]
+  },
+  "perturbation_detection:RQ1-completed_intervention:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bonnet 2005, Krogh 2009, Mutrie 1988",
+    "no outcome data in excerpt of: Foley 2008, Hemat-Far 2012, Hoffman 2010, Martinsen 1985, Pilu 2007, Williams 2008"
+   ]
+  },
+  "perturbation_detection:RQ1-completed_intervention:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023",
+    "no outcome data in excerpt of: Khoshnab 2017, Roy 2018, Taheri 2018"
+   ]
+  },
+  "temporal_mcq:RQ1-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Blumenthal 2007, Sims 2009"
+   ]
+  },
+  "scenario_short_answer:RQ1-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Prakhinkit 2014"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ1-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Prakhinkit 2014"
+   ]
+  },
+  "change_explanation:RQ1-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Prakhinkit 2014"
+   ]
+  },
+  "perturbation_detection:RQ1-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Blumenthal 2007, Sims 2009"
+   ]
+  },
+  "perturbation_detection:RQ1-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Prakhinkit 2014"
+   ]
+  },
+  "temporal_mcq:RQ1-quality_of_life_mental:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-quality_of_life_mental:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-quality_of_life_physical:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Pilu 2007"
+   ]
+  },
+  "perturbation_detection:RQ1-quality_of_life_physical:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Pilu 2007"
+   ]
+  },
+  "temporal_mcq:RQ1-quality_of_life_other:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-quality_of_life_other:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Epstein 1986, Hess-Homeier 1981, Setaro 1985, Fetsch 1979"
+   ]
+  },
+  "temporal_mcq:RQ2-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ2-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ2-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Epstein 1986, Hess-Homeier 1981, Setaro 1985, Fetsch 1979"
+   ]
+  },
+  "perturbation_detection:RQ2-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-symptoms_follow_up:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-symptoms_follow_up:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-symptoms_follow_up:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-completed_intervention:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Fetsch 1979"
+   ]
+  },
+  "scenario_short_answer:RQ2-completed_intervention:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Karg 2020"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ2-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Karg 2020"
+   ]
+  },
+  "change_explanation:RQ2-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Karg 2020"
+   ]
+  },
+  "perturbation_detection:RQ2-completed_intervention:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Fetsch 1979"
+   ]
+  },
+  "perturbation_detection:RQ2-completed_intervention:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Karg 2020"
+   ]
+  },
+  "temporal_mcq:RQ2-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-quality_of_life_physical:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-quality_of_life_physical:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ2-quality_of_life_mental:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-quality_of_life_mental:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-quality_of_life_other:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-quality_of_life_other:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:RQ3-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-symptoms_follow_up:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-symptoms_follow_up:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-symptoms_follow_up:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-completed_intervention:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-completed_intervention:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ3-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-completed_intervention:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-completed_intervention:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-quality_of_life_mental:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-quality_of_life_mental:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-quality_of_life_physical:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-quality_of_life_physical:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ3-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Blumenthal 2007"
+   ]
+  },
+  "temporal_mcq:RQ3-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:RQ3-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ3-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-adverse_events:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Blumenthal 2007"
+   ]
+  },
+  "perturbation_detection:RQ3-adverse_events:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ4-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ4-symptoms_post_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:RQ4-symptoms_post_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ5-control_placebo:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ5-control_placebo:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ5-control_placebo:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ5-control_no_treatment_waitlist:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023, Epstein 1986, Hess-Homeier 1981, Mutrie 1988, Setaro 1985"
+   ]
+  },
+  "scenario_short_answer:RQ5-control_no_treatment_waitlist:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ5-control_no_treatment_waitlist:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023, Epstein 1986, Hess-Homeier 1981, Mutrie 1988, Setaro 1985"
+   ]
+  },
+  "temporal_mcq:RQ5-control_exercise_plus_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bonnet 2005, Reuter 1984"
+   ]
+  },
+  "temporal_mcq:RQ5-control_exercise_plus_treatment:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ5-control_exercise_plus_treatment:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bonnet 2005, Reuter 1984"
+   ]
+  },
+  "scenario_short_answer:RQ5-control_stretching_meditation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Krogh 2009"
+   ]
+  },
+  "scenario_short_answer:RQ5-control_stretching_meditation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ5-control_stretching_meditation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Krogh 2009"
+   ]
+  },
+  "temporal_mcq:RQ5-control_social_conversation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ5-control_social_conversation:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ5-control_social_conversation:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ2-quality_of_life_combined:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ2-quality_of_life_combined:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ3-quality_of_life_combined:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ3-quality_of_life_combined:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-quality_of_life_combined:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:RQ1-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023",
+    "no outcome data in excerpt of: Khoshnab 2017, Roy 2018, Taheri 2018"
+   ]
+  },
+  "context_misalignment:RQ1-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Prakhinkit 2014"
+   ]
+  },
+  "context_misalignment_mcq:RQ2-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment:RQ2-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Karg 2020"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-symptoms_post_treatment:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bademli 2023"
+   ]
+  },
+  "context_misalignment:RQ1-symptoms_follow_up:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:RQ3-completed_intervention:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment:RQ3-adverse_events:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  }
+ }
+}

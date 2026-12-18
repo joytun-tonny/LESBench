@@ -1,0 +1,4435 @@
+{
+ "review_id": "review5",
+ "generator": "lesbench-v2-items-1",
+ "count": 135,
+ "items": [
+  {
+   "id": "temporal_mcq:OS:pub4",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "OS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "As of 31 October 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "A (Moderate); per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:OS:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "OS",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:OS:pub6",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "OS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "As of 30 July 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nOptions: A: Very low  B: High  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "B (High); per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "High",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:OS:pub7",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "OS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 February 2025 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:OS:pub8",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "As of 29 July 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "C (High); per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "relative_time_mcq:OS:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "OS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "On 31 October 2019, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nWhat was the most recently published certainty rating 1 year and 9 months later?\n\nOptions: A: High  B: Very low  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "high",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "A (High), per pub6.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "1 year and 9 months",
+   "landing_date": "2021-07-31",
+   "options": {
+    "A": "High",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "change_explanation:OS:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "OS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (31 October 2019) and the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "high",
+    "direction": "up",
+    "domains_changed": [
+     "risk of bias"
+    ],
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: High; DOMAINS: risk of bias.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "temporal_scenario_short_answer:OS:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "OS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub6 update of 30 July 2021 and the pub7 update of 10 February 2025. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was High:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "high",
+    "earlier_tier": "high",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "EARLIER: correct (it was High); LATER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "high"
+  },
+  {
+   "id": "change_explanation:OS:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "OS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "high",
+    "direction": null,
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: High; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "relative_time_qa:OS:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "On 10 February 2025, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as High:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nWhat was the most recently published certainty rating 1 year and 6 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "High, per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "1 year and 6 months",
+   "landing_date": "2026-08-10"
+  },
+  {
+   "id": "change_explanation:OS:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "high",
+    "direction": null,
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: High; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:OS:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "OS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:OS:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "OS",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:OS:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "OS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:OS:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "OS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:OS:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:PFS:pub4",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PFS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 31 October 2019 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:PFS:pub5",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PFS",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "As of 5 February 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:PFS:pub6",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PFS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 July 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:PFS:pub7",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PFS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "As of 10 February 2025, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nOptions: A: Very low  B: Low  C: High  D: Cannot be determined  E: Moderate\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "E (Moderate); per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Moderate"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "scenario_short_answer:PFS:pub8",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "PFS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 29 July 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:PFS:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "PFS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub4 update of 31 October 2019 and the pub6 update of 30 July 2021. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Very low:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "very low"
+  },
+  {
+   "id": "change_explanation:PFS:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "PFS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (31 October 2019) and the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "relative_time_mcq:PFS:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "PFS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "On 30 July 2021, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nWhat was the most recently published certainty rating 3 years and 7 months later?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "B (Moderate), per pub7.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "3 years and 7 months",
+   "landing_date": "2025-02-28",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "change_explanation:PFS:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "PFS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "temporal_scenario_short_answer:PFS:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "PFS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub7 update of 10 February 2025 and the pub8 update of 29 July 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "moderate"
+  },
+  {
+   "id": "change_explanation:PFS:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "PFS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:PFS:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PFS",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:PFS:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PFS",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:PFS:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PFS",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:PFS:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PFS",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:PFS:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "PFS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:transfusion:pub4",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "transfusion",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "As of 31 October 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): need for blood transfusion\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Low); per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:transfusion:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "transfusion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): need for blood transfusion\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:transfusion:pub6",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "transfusion",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "As of 30 July 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): need for blood transfusion\n\nOptions: A: Very low  B: Cannot be determined  C: Low  D: Moderate  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "B (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Cannot be determined",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "High"
+   },
+   "answer_index": 1,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Low at pub4-pub5; pub6's SoF table has no need-for-transfusion row (forest plot 1.6 still reports it)."
+  },
+  {
+   "id": "perturbation_detection:transfusion:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "transfusion",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): need for blood transfusion\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:transfusion:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "transfusion",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): need for blood transfusion\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:VTE:pub4",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "VTE",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "As of 31 October 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): venous thromboembolism\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "C (Low); per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:VTE:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "VTE",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): venous thromboembolism\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "scenario_short_answer:VTE:pub6",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "VTE",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 July 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): venous thromboembolism\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Low at pub4-pub5; pub6's SoF table has no venous thromboembolism row (forest plot 1.6 still reports it)."
+  },
+  {
+   "id": "perturbation_detection:VTE:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "VTE",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): venous thromboembolism\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:VTE:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "VTE",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): venous thromboembolism\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:infection:pub4",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "infection",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "As of 31 October 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): infection\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:infection:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "infection",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): infection\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:infection:pub6",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "abstention",
+   "format": "mcq",
+   "thread_id": "infection",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "As of 30 July 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): infection\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "E (Cannot be determined); the pub6 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 4,
+   "abstention_kind": "dropped",
+   "abstention_note": "Rated Moderate at pub4-pub5; pub6's SoF table has no infection row (forest plot 1.6 still reports it)."
+  },
+  {
+   "id": "perturbation_detection:infection:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "infection",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): infection\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:infection:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "infection",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Severe adverse effects (grade 3+): infection\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:stoma:pub4",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "stoma",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "As of 31 October 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "A (Moderate); per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:stoma:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "stoma",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:stoma:pub6",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "stoma",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "As of 30 July 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:stoma:pub7",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "stoma",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 February 2025 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:stoma:pub8",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "stoma",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "As of 29 July 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "relative_time_qa:stoma:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "stoma",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "On 31 October 2019, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nWhat was the most recently published certainty rating 1 year and 9 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "Moderate, per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "1 year and 9 months",
+   "landing_date": "2021-07-31"
+  },
+  {
+   "id": "change_explanation:stoma:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "stoma",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (31 October 2019) and the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "temporal_scenario_short_answer:stoma:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "stoma",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub6 update of 30 July 2021 and the pub7 update of 10 February 2025. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Low:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "low"
+  },
+  {
+   "id": "change_explanation:stoma:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "stoma",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "relative_time_mcq:stoma:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "stoma",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "On 10 February 2025, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nWhat was the most recently published certainty rating 1 year and 6 months later?\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "C (Moderate), per pub8.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "1 year and 6 months",
+   "landing_date": "2026-08-10",
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "change_explanation:stoma:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "stoma",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:stoma:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "stoma",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:stoma:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "stoma",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:stoma:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "stoma",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:stoma:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "stoma",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:stoma:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "stoma",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Stoma formation (at or within 30 days of surgery)\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:bowel:pub4",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "bowel",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 31 October 2019 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:bowel:pub5",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "bowel",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "As of 5 February 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "D (Moderate); per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:bowel:pub6",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "bowel",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 July 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:bowel:pub7",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "bowel",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "As of 10 February 2025, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nOptions: A: Very low  B: Low  C: High  D: Cannot be determined  E: Moderate\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "E (Moderate); per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Moderate"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "scenario_short_answer:bowel:pub8",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "bowel",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 29 July 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_scenario_short_answer:bowel:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "bowel",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub4 update of 31 October 2019 and the pub6 update of 30 July 2021. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "moderate"
+  },
+  {
+   "id": "change_explanation:bowel:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "bowel",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (31 October 2019) and the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "relative_time_qa:bowel:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "bowel",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "On 30 July 2021, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nWhat was the most recently published certainty rating 3 years and 7 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "Moderate, per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "3 years and 7 months",
+   "landing_date": "2025-02-28"
+  },
+  {
+   "id": "change_explanation:bowel:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "bowel",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "temporal_scenario_short_answer:bowel:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "bowel",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub7 update of 10 February 2025 and the pub8 update of 29 July 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was High:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "high"
+  },
+  {
+   "id": "change_explanation:bowel:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "bowel",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "event_sorting:bowel:pub4-pub6-pub7-pub8",
+   "review_id": "review5",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "format": "order",
+   "thread_id": "bowel",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30",
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "These are states of one finding of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', taken from different versions of the review:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\ne1: certainty rated Moderate; effect estimate RR 0.47 (95% CI: 0.27 to 0.81)\ne2: certainty rated Moderate; effect estimate RR 0.49 (95% CI: 0.35 to 0.69)\ne3: certainty rated Moderate; effect estimate RR 0.49 (95% CI: 0.26 to 0.92)\ne4: certainty rated Moderate; effect estimate RR 0.49 (95% CI: 0.30 to 0.79)\n\nPut them in the order in which the review published them.\n\nGive the labels in chronological order, earliest first, separated by commas.",
+   "gold": {
+    "order": [
+     "e3",
+     "e4",
+     "e1",
+     "e2"
+    ],
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "e3, e4, e1, e2",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "events": {
+    "e1": "certainty rated Moderate; effect estimate RR 0.47 (95% CI: 0.27 to 0.81)",
+    "e2": "certainty rated Moderate; effect estimate RR 0.49 (95% CI: 0.35 to 0.69)",
+    "e3": "certainty rated Moderate; effect estimate RR 0.49 (95% CI: 0.26 to 0.92)",
+    "e4": "certainty rated Moderate; effect estimate RR 0.49 (95% CI: 0.30 to 0.79)"
+   }
+  },
+  {
+   "id": "perturbation_detection:bowel:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "bowel",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:bowel:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "bowel",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:bowel:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "bowel",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:bowel:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "bowel",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:bowel:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "bowel",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:G3_postop:pub6",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "G3_postop",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "As of 30 July 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nOptions: A: Moderate  B: Very low  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "A (Moderate); per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Moderate",
+    "B": "Very low",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:G3_postop:pub7",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "G3_postop",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 February 2025 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:G3_postop:pub8",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "G3_postop",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "As of 29 July 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "B (Moderate); per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "scenario_short_answer:G3_postop:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "abstention",
+   "format": "tier",
+   "thread_id": "G3_postop",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "cannot be determined",
+    "allowed_tiers": []
+   },
+   "answer": "Cannot be determined; the pub5 update has no Summary of Findings row for this outcome.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "abstention_kind": "not_yet_rated",
+   "abstention_note": "pub5's SoF table has no overall postoperative G3+ events row; first rated at pub6."
+  },
+  {
+   "id": "relative_time_mcq:G3_postop:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "G3_postop",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "On 30 July 2021, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nWhat was the most recently published certainty rating 3 years and 7 months later?\n\nOptions: A: Very low  B: Low  C: High  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "D (Moderate), per pub7.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "3 years and 7 months",
+   "landing_date": "2025-02-28",
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "High",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "change_explanation:G3_postop:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "G3_postop",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "temporal_scenario_short_answer:G3_postop:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "G3_postop",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub7 update of 10 February 2025 and the pub8 update of 29 July 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "moderate",
+    "earlier_tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Moderate); LATER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "moderate"
+  },
+  {
+   "id": "change_explanation:G3_postop:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "G3_postop",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "moderate",
+    "direction": null,
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Moderate; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "perturbation_detection:G3_postop:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "G3_postop",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:G3_postop:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "G3_postop",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:G3_postop:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "G3_postop",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "scenario_short_answer:mortality:pub4",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "mortality",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 31 October 2019 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "Moderate; per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:mortality:pub5",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "As of 5 February 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "C (Moderate); per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2
+  },
+  {
+   "id": "scenario_short_answer:mortality:pub6",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "mortality",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 30 July 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:mortality:pub7",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "As of 10 February 2025, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "D (High); per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3
+  },
+  {
+   "id": "scenario_short_answer:mortality:pub8",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 29 July 2026 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "High; per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "relative_time_qa:mortality:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "mortality",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "On 31 October 2019, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nWhat was the most recently published certainty rating 1 year and 9 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "high",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "High, per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "relative_offset": "1 year and 9 months",
+   "landing_date": "2021-07-31"
+  },
+  {
+   "id": "change_explanation:mortality:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "mortality",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (31 October 2019) and the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\nNote: postoperative period defined as 'within 30 days' at pub4-pub5 and as '28 days to 6 months' at pub6 (four late surgically related deaths included). It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "high",
+    "direction": "up",
+    "domains_changed": [
+     "risk of bias"
+    ],
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: High; DOMAINS: risk of bias.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "temporal_scenario_short_answer:mortality:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub6 update of 30 July 2021 and the pub7 update of 10 February 2025. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Very low:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "high",
+    "earlier_tier": "high",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was High); LATER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "stated_tier": "very low"
+  },
+  {
+   "id": "change_explanation:mortality:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\nNote: postoperative period '28 days to 6 months' at pub6; 28 to 30 days at pub7 (the four late deaths are not included, pub7 footnote 3). It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "high",
+    "direction": null,
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: High; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "relative_time_mcq:mortality:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "relative_time_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "On 10 February 2025, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as High:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nWhat was the most recently published certainty rating 1 year and 6 months later?\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "high",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "E (High), per pub8.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "1 year and 6 months",
+   "landing_date": "2026-08-10",
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "change_explanation:mortality:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "high",
+    "direction": null,
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: High; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "event_sorting:mortality:pub4-pub6-pub7-pub8",
+   "review_id": "review5",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "format": "order",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30",
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "These are states of one finding of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', taken from different versions of the review:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\ne1: certainty rated High; effect estimate RR 0.18 (95% CI: 0.06 to 0.52)\ne2: certainty rated High; effect estimate RR 0.25 (95% CI: 0.10 to 0.63)\ne3: certainty rated Moderate; effect estimate RR 0.18 (95% CI: 0.06 to 0.54)\ne4: certainty rated High; effect estimate RR 0.16 (95% CI: 0.06 to 0.46)\n\nPut them in the order in which the review published them.\n\nGive the labels in chronological order, earliest first, separated by commas.",
+   "gold": {
+    "order": [
+     "e3",
+     "e4",
+     "e1",
+     "e2"
+    ],
+    "allowed_tiers": [
+     "high",
+     "moderate"
+    ]
+   },
+   "answer": "e3, e4, e1, e2",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "events": {
+    "e1": "certainty rated High; effect estimate RR 0.18 (95% CI: 0.06 to 0.52)",
+    "e2": "certainty rated High; effect estimate RR 0.25 (95% CI: 0.10 to 0.63)",
+    "e3": "certainty rated Moderate; effect estimate RR 0.18 (95% CI: 0.06 to 0.54)",
+    "e4": "certainty rated High; effect estimate RR 0.16 (95% CI: 0.06 to 0.46)"
+   }
+  },
+  {
+   "id": "perturbation_detection:mortality:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:mortality:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Moderate.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "moderate",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "moderate",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:mortality:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:mortality:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:mortality:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "high",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "low",
+   "is_perturbed": true
+  },
+  {
+   "id": "temporal_mcq:qol:pub4",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "qol",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "As of 31 October 2019, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nOptions: A: Low  B: Moderate  C: High  D: Cannot be determined  E: Very low\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "E (Very low); per the pub4 update of 31 October 2019.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "High",
+    "D": "Cannot be determined",
+    "E": "Very low"
+   },
+   "answer_index": 4
+  },
+  {
+   "id": "scenario_short_answer:qol:pub5",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "qol",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 5 February 2021 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "Very low; per the pub5 update of 5 February 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:qol:pub6",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "qol",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "As of 30 July 2021, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "A (Very low); per the pub6 update of 30 July 2021.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0
+  },
+  {
+   "id": "scenario_short_answer:qol:pub7",
+   "review_id": "review5",
+   "task_type": "scenario_short_answer",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "qol",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "A clinician is writing patient information shortly after 10 February 2025 and needs the GRADE certainty rating published at that time in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nWhich certainty rating should the clinician cite?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "Low; per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null
+  },
+  {
+   "id": "temporal_mcq:qol:pub8",
+   "review_id": "review5",
+   "task_type": "temporal_mcq",
+   "category": "state_lookup",
+   "format": "mcq",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "As of 29 July 2026, what was the GRADE certainty of the evidence in the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' for this comparison and outcome?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nOptions: A: Low  B: Very low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "B (Very low); per the pub8 update of 29 July 2026.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "options": {
+    "A": "Low",
+    "B": "Very low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1
+  },
+  {
+   "id": "temporal_scenario_short_answer:qol:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "qol",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub4 update of 31 October 2019 and the pub6 update of 30 July 2021. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Very low:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": true,
+    "tier": "very low",
+    "earlier_tier": "very low",
+    "allowed_tiers": [
+     "very low"
+    ]
+   },
+   "answer": "EARLIER: correct (it was Very low); LATER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "stated_tier": "very low"
+  },
+  {
+   "id": "change_explanation:qol:pub4-pub6",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "qol",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub4 update (31 October 2019) and the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\nNote: pub4-pub5 report quality of life at 6 months narratively over EORTC QLQ-C30 and QLQ-OV28 results; from pub6 the row is the EORTC QLQ-C30 global health mean difference. It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": false,
+    "tier": "very low",
+    "direction": null,
+    "allowed_tiers": [
+     "very low"
+    ]
+   },
+   "answer": "CHANGED: no; NEW TIER: Very low; DOMAINS: none.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed"
+  },
+  {
+   "id": "relative_time_qa:qol:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "relative_time_qa",
+   "category": "state_lookup",
+   "format": "tier",
+   "thread_id": "qol",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "On 30 July 2021, the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer' rated the certainty of the evidence for this comparison and outcome as Very low:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nWhat was the most recently published certainty rating 3 years and 7 months later?\n\nAnswer with one GRADE certainty tier (High, Moderate, Low or Very low), or say that it cannot be determined.",
+   "gold": {
+    "tier": "low",
+    "allowed_tiers": [
+     "very low"
+    ]
+   },
+   "answer": "Low, per the pub7 update of 10 February 2025.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "relative_offset": "3 years and 7 months",
+   "landing_date": "2025-02-28"
+  },
+  {
+   "id": "change_explanation:qol:pub6-pub7",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "qol",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub7"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2025-02-10"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub6 update (30 July 2021) and the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "low",
+    "direction": "up",
+    "allowed_tiers": [
+     "very low"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "temporal_scenario_short_answer:qol:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "temporal_scenario_short_answer",
+   "category": "change_detection",
+   "format": "two_part",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "A trainer shows a class two versions of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer': the pub7 update of 10 February 2025 and the pub8 update of 29 July 2026. A student says that, in the earlier version, the certainty of the evidence for this comparison and outcome was Moderate:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nWas the student right about the earlier version, and what was the certainty in the later version?\n\nGive your final answer in the form: EARLIER: correct or incorrect; LATER: <the tier in the later version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "earlier_correct": false,
+    "tier": "very low",
+    "earlier_tier": "low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "EARLIER: incorrect (it was Low); LATER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "stated_tier": "moderate"
+  },
+  {
+   "id": "change_explanation:qol:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "change_explanation",
+   "category": "change_explanation",
+   "format": "change",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "Did the GRADE certainty of the evidence for this comparison and outcome change between the pub7 update (10 February 2025) and the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer'? Give the tier in the later version (also if it did not change) and, if it changed, the GRADE domain(s) responsible.\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\nGive your final answer in the form: CHANGED: yes or no (yes only if the certainty tier differs between the two versions; a change in the reasons for downgrading alone is no); NEW TIER: <the tier in the later version, also if it did not change: High, Moderate, Low or Very low>; DOMAINS: <the GRADE domain(s) responsible for the change in tier, or none if the tier did not change>.",
+   "gold": {
+    "changed": true,
+    "tier": "very low",
+    "direction": "down",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "CHANGED: yes; NEW TIER: Very low; DOMAINS: not stated per domain.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same"
+  },
+  {
+   "id": "event_sorting:qol:pub4-pub6-pub7-pub8",
+   "review_id": "review5",
+   "task_type": "event_sorting",
+   "category": "change_detection",
+   "format": "order",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub6",
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2021-07-30",
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "These are states of one finding of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', taken from different versions of the review:\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\ne1: certainty rated Very low; effect estimate MD 0.29 lower (95% CI: 2.77 lower to 2.2 higher)\ne2: certainty rated Low; effect estimate MD 6.62 higher (95% CI: 2.89 lower to 16.13 higher)\ne3: certainty rated Very low; effect estimate MD 6.62 higher (95% CI: 2.89 lower to 16.13 higher)\ne4: certainty rated Very low; effect estimate Narrative: EORTC QLQ-C30 results inconsistent and imprecise in two studies (MD -1.34, 95% CI -2.36 to -0.32; 307 participants); QLQ-C30 and QLQ-OV28 in another study (MD 7.60, 95% CI 1.89 to 13.31; 217 participants)\n\nPut them in the order in which the review published them.\n\nGive the labels in chronological order, earliest first, separated by commas.",
+   "gold": {
+    "order": [
+     "e4",
+     "e1",
+     "e2",
+     "e3"
+    ],
+    "allowed_tiers": [
+     "low",
+     "very low"
+    ]
+   },
+   "answer": "e4, e1, e2, e3",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "events": {
+    "e1": "certainty rated Very low; effect estimate MD 0.29 lower (95% CI: 2.77 lower to 2.2 higher)",
+    "e2": "certainty rated Low; effect estimate MD 6.62 higher (95% CI: 2.89 lower to 16.13 higher)",
+    "e3": "certainty rated Very low; effect estimate MD 6.62 higher (95% CI: 2.89 lower to 16.13 higher)",
+    "e4": "certainty rated Very low; effect estimate Narrative: EORTC QLQ-C30 results inconsistent and imprecise in two studies (MD -1.34, 95% CI -2.36 to -0.32; 307 participants); QLQ-C30 and QLQ-OV28 in another study (MD 7.60, 95% CI 1.89 to 13.31; 217 participants)"
+   }
+  },
+  {
+   "id": "perturbation_detection:qol:pub4",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "qol",
+   "target_version": "pub4",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4"
+    ],
+    "dates": [
+     "2019-10-31"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\n\"In the pub4 update (31 October 2019) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:qol:pub5",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "qol",
+   "target_version": "pub5",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5"
+    ],
+    "dates": [
+     "2021-02-05"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\n\"In the pub5 update (5 February 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated High.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "high",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:qol:pub6",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "qol",
+   "target_version": "pub6",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6"
+    ],
+    "dates": [
+     "2021-07-30"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\n\"In the pub6 update (30 July 2021) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "perturbation_detection:qol:pub7",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "qol",
+   "target_version": "pub7",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7"
+    ],
+    "dates": [
+     "2025-02-10"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\n\"In the pub7 update (10 February 2025) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "inaccurate",
+    "tier": "low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: inaccurate; TIER: Low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": true
+  },
+  {
+   "id": "perturbation_detection:qol:pub8",
+   "review_id": "review5",
+   "task_type": "perturbation_detection",
+   "category": "stale_claim_verification",
+   "format": "check",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub8"
+    ],
+    "dates": [
+     "2026-07-29"
+    ]
+   },
+   "question": "Is this statement accurate?\nNeoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)\n\n\"In the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer', the certainty of the evidence for this comparison and outcome was rated Very low.\"\n\nGive your final answer in the form: VERDICT: accurate or inaccurate; TIER: <the correct tier for that version: High, Moderate, Low or Very low>.",
+   "gold": {
+    "verdict": "accurate",
+    "tier": "very low",
+    "allowed_tiers": []
+   },
+   "answer": "VERDICT: accurate; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": null,
+   "statement_tier": "very low",
+   "is_perturbed": false
+  },
+  {
+   "id": "context_misalignment_mcq:OS:pub6-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub8"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as High for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival), per its pub6 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: High  B: Very low  C: Low  D: Moderate  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "A",
+    "tier": "high",
+    "allowed_tiers": [
+     "high"
+    ]
+   },
+   "answer": "A (High).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "High",
+    "B": "Very low",
+    "C": "Low",
+    "D": "Moderate",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 0,
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment:PFS:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "PFS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Progression-free survival), per its pub7 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "current",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: current; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub7"
+  },
+  {
+   "id": "context_misalignment_mcq:bowel:pub4-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "bowel",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub8"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Bowel resection (at or within 30 days of surgery)), per its pub4 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Moderate  C: Low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "B",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "B (Moderate).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Very low",
+    "B": "Moderate",
+    "C": "Low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 1,
+   "cited_version": "pub4"
+  },
+  {
+   "id": "context_misalignment:G3_postop:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "G3_postop",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Surgically related adverse effects (grade 3+): overall postoperative G3+ events (within 30 days)), per its pub7 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "current",
+    "tier": "moderate",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: current; TIER: Moderate.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub7"
+  },
+  {
+   "id": "context_misalignment_mcq:qol:pub6-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub6",
+     "pub8"
+    ],
+    "dates": [
+     "2021-07-30",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Very low for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)), per its pub6 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Low  B: Moderate  C: Very low  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "C",
+    "tier": "very low",
+    "allowed_tiers": [
+     "very low"
+    ]
+   },
+   "answer": "C (Very low).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Low",
+    "B": "Moderate",
+    "C": "Very low",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 2,
+   "cited_version": "pub6"
+  },
+  {
+   "id": "context_misalignment:OS:pub4-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub8"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival), per its pub4 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "high",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub4"
+  },
+  {
+   "id": "context_misalignment_mcq:OS:pub5-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "OS",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub8"
+    ],
+    "dates": [
+     "2021-02-05",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Overall survival), per its pub5 update.\"\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Low  C: Moderate  D: High  E: Cannot be determined\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "D",
+    "tier": "high",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "D (High).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "High",
+    "E": "Cannot be determined"
+   },
+   "answer_index": 3,
+   "cited_version": "pub5"
+  },
+  {
+   "id": "context_misalignment:mortality:pub4-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub4",
+     "pub8"
+    ],
+    "dates": [
+     "2019-10-31",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality), per its pub4 update.\"\nNote: postoperative period defined as 'within 30 days' at pub4-pub5 and as '28 days to 6 months' at pub6 (four late surgically related deaths included). Note: postoperative period '28 days to 6 months' at pub6; 28 to 30 days at pub7 (the four late deaths are not included, pub7 footnote 3). It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "high",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: High.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "cited_version": "pub4"
+  },
+  {
+   "id": "context_misalignment_mcq:mortality:pub5-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment_mcq",
+   "category": "stale_claim_verification",
+   "format": "mcq",
+   "thread_id": "mortality",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub5",
+     "pub8"
+    ],
+    "dates": [
+     "2021-02-05",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Moderate for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Postoperative mortality), per its pub5 update.\"\nNote: postoperative period defined as 'within 30 days' at pub4-pub5 and as '28 days to 6 months' at pub6 (four late surgically related deaths included). Note: postoperative period '28 days to 6 months' at pub6; 28 to 30 days at pub7 (the four late deaths are not included, pub7 footnote 3). It is the same finding, tracked by the review across these versions (one Summary of Findings row for this comparison and outcome).\n\nWhat is the up-to-date certainty rating?\n\nOptions: A: Very low  B: Low  C: Moderate  D: Cannot be determined  E: High\n\nAnswer with the letter of one option.",
+   "gold": {
+    "letter": "E",
+    "tier": "high",
+    "allowed_tiers": [
+     "moderate"
+    ]
+   },
+   "answer": "E (High).",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "scope_changed",
+   "options": {
+    "A": "Very low",
+    "B": "Low",
+    "C": "Moderate",
+    "D": "Cannot be determined",
+    "E": "High"
+   },
+   "answer_index": 4,
+   "cited_version": "pub5"
+  },
+  {
+   "id": "context_misalignment:qol:pub7-pub8",
+   "review_id": "review5",
+   "task_type": "context_misalignment",
+   "category": "stale_claim_verification",
+   "format": "stale",
+   "thread_id": "qol",
+   "target_version": "pub8",
+   "grounding": {
+    "source": "value-timelines.json",
+    "versions": [
+     "pub7",
+     "pub8"
+    ],
+    "dates": [
+     "2025-02-10",
+     "2026-07-29"
+    ]
+   },
+   "question": "This passage is cited today, after the pub8 update (29 July 2026) of the Cochrane review 'Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer':\n\"The Cochrane review rates the certainty of the evidence as Low for this comparison and outcome (Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy; outcome: Quality of life at 6 months (EORTC)), per its pub7 update.\"\n\nIs the cited certainty rating still current, and what is the up-to-date rating?\n\nGive your final answer in the form: STATUS: current or stale (current if the cited tier is still the review's tier in its latest version, even though the review has been updated since; stale if the tier has changed); TIER: <the up-to-date tier: High, Moderate, Low or Very low>.",
+   "gold": {
+    "status": "stale",
+    "tier": "very low",
+    "allowed_tiers": [
+     "low"
+    ]
+   },
+   "answer": "STATUS: stale; TIER: Very low.",
+   "scored": true,
+   "generator": "lesbench-v2-items-1",
+   "comparability": "same",
+   "cited_version": "pub7"
+  }
+ ]
+}

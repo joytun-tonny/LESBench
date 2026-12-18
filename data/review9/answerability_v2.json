@@ -1,0 +1,974 @@
+{
+ "review_id": "review9",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:ST-death_dependency:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ST-death_dependency:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-death_dependency:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ST-case_fatality:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ST-case_fatality:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-case_fatality:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ST-length_of_stay:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ST-length_of_stay:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-length_of_stay:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ST-dysphagia_end:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-dysphagia_end:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ST-swallowing_ability:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-swallowing_ability:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ST-PAS:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-PAS:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ST-chest_infection:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ST-chest_infection:pub3": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ACU-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ACU-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ACU-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ACU-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ACU-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ACU-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:ACU-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:ACU-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:ACU-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:BEH-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:BEH-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:BEH-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:BEH-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:BEH-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:BEH-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:BEH-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:BEH-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:BEH-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:BEH-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:DRUG-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:DRUG-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:DRUG-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:DRUG-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:DRUG-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:DRUG-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:DRUG-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:DRUG-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:NMES-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:NMES-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:NMES-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:NMES-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:NMES-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:NMES-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:NMES-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:NMES-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:NMES-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:PES-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PES-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:PES-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PES-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:PES-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PES-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:PES-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PES-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:PES-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PES-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:PHYS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PHYS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:PHYS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PHYS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:PHYS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:PHYS-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:PHYS-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:PHYS-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TBS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TBS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TBS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TBS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TBS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TBS-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TBS-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TDCS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TDCS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TDCS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TDCS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TDCS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TDCS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TDCS-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TDCS-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TMS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TMS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TMS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TMS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:TMS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:TMS-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:TMS-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:VNS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:VNS-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:VNS-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:VNS-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:VNS-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:VNS-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:COMB-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:COMB-SI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:COMB-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:COMB-DET:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:COMB-PAS:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "scenario_short_answer:COMB-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "perturbation_detection:COMB-CI:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  },
+  "temporal_mcq:COMB-DEC:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "review excluded from EIC and EIC+EG: Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+   ]
+  }
+ }
+}

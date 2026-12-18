@@ -1,0 +1,1757 @@
+{
+ "hops": [
+  {
+   "thread_id": "MS_SOC-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Simonovich 2020",
+    "Li 2020",
+    "Horby 2021",
+    "Ray 2020"
+   ],
+   "new_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Simonovich 2020",
+    "Li 2020",
+    "Horby 2021",
+    "Ray 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 7
+  },
+  {
+   "thread_id": "MS_SOC-mortality28",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Simonovich 2020",
+    "Li 2020",
+    "Horby 2021",
+    "Ray 2020"
+   ],
+   "target_papers": [
+    "Kirenga 2021",
+    "Menichetti 2021",
+    "AlQahtani 2021",
+    "Simonovich 2020",
+    "Agarwal 2020",
+    "Avendano-Sola 2021",
+    "Holm 2021",
+    "Korley 2021",
+    "Estcourt 2021",
+    "Li 2020",
+    "Bar 2021",
+    "De Santis 2022",
+    "Horby 2021b",
+    "Begin 2021",
+    "Sekine 2021",
+    "Koerper 2021",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Ortigoza 2022",
+    "Van den Berg 2022",
+    "Ray 2022"
+   ],
+   "new_papers": [
+    "Kirenga 2021",
+    "Menichetti 2021",
+    "AlQahtani 2021",
+    "Avendano-Sola 2021",
+    "Holm 2021",
+    "Korley 2021",
+    "Estcourt 2021",
+    "Bar 2021",
+    "De Santis 2022",
+    "Horby 2021b",
+    "Begin 2021",
+    "Sekine 2021",
+    "Koerper 2021",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Ortigoza 2022",
+    "Van den Berg 2022",
+    "Ray 2022"
+   ],
+   "dropped_papers": [
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Horby 2021",
+    "Ray 2020"
+   ],
+   "real_n_studies_target": 21
+  },
+  {
+   "thread_id": "MS_SOC-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Kirenga 2021",
+    "Menichetti 2021",
+    "AlQahtani 2021",
+    "Simonovich 2020",
+    "Agarwal 2020",
+    "Avendano-Sola 2021",
+    "Holm 2021",
+    "Korley 2021",
+    "Estcourt 2021",
+    "Li 2020",
+    "Bar 2021",
+    "De Santis 2022",
+    "Horby 2021b",
+    "Begin 2021",
+    "Sekine 2021",
+    "Koerper 2021",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Ortigoza 2022",
+    "Van den Berg 2022",
+    "Ray 2022"
+   ],
+   "target_papers": [
+    "AlQahtani 2021",
+    "Simonovich 2020",
+    "Avendano-Sola 2021",
+    "Holm 2021",
+    "Menichetti 2021",
+    "Agarwal 2020",
+    "Kirenga 2021",
+    "Korley 2021",
+    "Li 2020",
+    "Estcourt 2021",
+    "Bar 2021",
+    "De Santis 2022",
+    "Van den Berg 2022",
+    "Horby 2021b",
+    "Begin 2021",
+    "Sekine 2021",
+    "Koerper 2021",
+    "Ortigoza 2022",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Ray 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 21
+  },
+  {
+   "thread_id": "MS_SOC-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Kirenga 2021",
+    "Menichetti 2021",
+    "AlQahtani 2021",
+    "Simonovich 2020",
+    "Agarwal 2020",
+    "Avendano-Sola 2021",
+    "Holm 2021",
+    "Korley 2021",
+    "Estcourt 2021",
+    "Li 2020",
+    "Bar 2021",
+    "De Santis 2022",
+    "Horby 2021b",
+    "Begin 2021",
+    "Sekine 2021",
+    "Koerper 2021",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Ortigoza 2022",
+    "Van den Berg 2022",
+    "Ray 2022"
+   ],
+   "target_papers": [
+    "COVIDIT",
+    "COP20",
+    "PLASM-AR",
+    "PLACID",
+    "AlQahtani 2021",
+    "ConPlas-19",
+    "TSUNAMI",
+    "CP-COVID-19",
+    "COVIPLA",
+    "CORIPLASM",
+    "Li 2020",
+    "REMAP-CAP",
+    "RECOVER",
+    "CONFIDENT",
+    "Bar 2021",
+    "De Santis 2022",
+    "Co-CLARITY",
+    "CONCOR-1",
+    "CONTAIN COVID-19",
+    "RECOVERY",
+    "ConCoVid",
+    "CAPSID",
+    "PROTECT-Patient",
+    "PLACOVID",
+    "DAWn-plasma",
+    "PLACO-COVID",
+    "PassItOn",
+    "CCAP",
+    "Villanueva 2022",
+    "COOPCOVID-19",
+    "Ray 2022"
+   ],
+   "new_papers": [
+    "COVIDIT",
+    "COP20",
+    "PLASM-AR",
+    "PLACID",
+    "ConPlas-19",
+    "TSUNAMI",
+    "CP-COVID-19",
+    "COVIPLA",
+    "CORIPLASM",
+    "REMAP-CAP",
+    "RECOVER",
+    "CONFIDENT",
+    "Co-CLARITY",
+    "CONCOR-1",
+    "CONTAIN COVID-19",
+    "RECOVERY",
+    "ConCoVid",
+    "CAPSID",
+    "PROTECT-Patient",
+    "PLACOVID",
+    "DAWn-plasma",
+    "PLACO-COVID",
+    "PassItOn",
+    "CCAP",
+    "Villanueva 2022",
+    "COOPCOVID-19"
+   ],
+   "dropped_papers": [
+    "Kirenga 2021",
+    "Menichetti 2021",
+    "Simonovich 2020",
+    "Agarwal 2020",
+    "Avendano-Sola 2021",
+    "Holm 2021",
+    "Korley 2021",
+    "Estcourt 2021",
+    "Horby 2021b",
+    "Begin 2021",
+    "Sekine 2021",
+    "Koerper 2021",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Ortigoza 2022",
+    "Van den Berg 2022"
+   ],
+   "real_n_studies_target": 31
+  },
+  {
+   "thread_id": "MS_SOC-improvement_resp_support",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "MS_SOC-improvement_resp_support",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SOC-weaning_IMV",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Gharbharan 2020",
+    "Horby 2021"
+   ],
+   "new_papers": [
+    "Gharbharan 2020",
+    "Horby 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MS_SOC-weaning_IMV",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Gharbharan 2020",
+    "Horby 2021"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SOC-need_IMV",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Horby 2021",
+    "Simonovich 2020"
+   ],
+   "new_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Horby 2021",
+    "Simonovich 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "MS_SOC-need_IMV",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Horby 2021",
+    "Simonovich 2020"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Agarwal 2020",
+    "Korley 2021",
+    "Simonovich 2020",
+    "Estcourt 2021",
+    "Begin 2021",
+    "Horby 2021b"
+   ],
+   "new_papers": [
+    "Agarwal 2020",
+    "Korley 2021",
+    "Simonovich 2020",
+    "Estcourt 2021",
+    "Begin 2021",
+    "Horby 2021b"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "Korley 2021",
+    "Simonovich 2020",
+    "Estcourt 2021",
+    "Begin 2021",
+    "Horby 2021b"
+   ],
+   "target_papers": [
+    "Agarwal 2020",
+    "Korley 2021",
+    "Simonovich 2020",
+    "Estcourt 2021",
+    "Begin 2021",
+    "Horby 2021b"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-worsening_IMV_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "Korley 2021",
+    "Simonovich 2020",
+    "Estcourt 2021",
+    "Begin 2021",
+    "Horby 2021b"
+   ],
+   "target_papers": [
+    "PLACID",
+    "PLASM-AR",
+    "RECOVER",
+    "REMAP-CAP",
+    "CONCOR-1",
+    "COOPCOVID-19",
+    "PassItOn",
+    "RECOVERY"
+   ],
+   "new_papers": [
+    "PLACID",
+    "PLASM-AR",
+    "RECOVER",
+    "REMAP-CAP",
+    "CONCOR-1",
+    "COOPCOVID-19",
+    "PassItOn",
+    "RECOVERY"
+   ],
+   "dropped_papers": [
+    "Agarwal 2020",
+    "Korley 2021",
+    "Simonovich 2020",
+    "Estcourt 2021",
+    "Begin 2021",
+    "Horby 2021b"
+   ],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "MS_SOC-discharged",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SOC-discharged",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Simonovich 2020",
+    "Li 2020",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Horby 2021b",
+    "Sekine 2021"
+   ],
+   "new_papers": [
+    "Simonovich 2020",
+    "Li 2020",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Horby 2021b",
+    "Sekine 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-discharged",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Simonovich 2020",
+    "Li 2020",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Horby 2021b",
+    "Sekine 2021"
+   ],
+   "target_papers": [
+    "Simonovich 2020",
+    "Li 2020",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Horby 2021b",
+    "Sekine 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-discharged",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Simonovich 2020",
+    "Li 2020",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Horby 2021b",
+    "Sekine 2021"
+   ],
+   "target_papers": [
+    "CORIPLASM",
+    "PLASM-AR",
+    "Li 2020",
+    "COOPCOVID-19",
+    "ConCoVid",
+    "DAWn-plasma",
+    "PLACOVID",
+    "PassItOn",
+    "RECOVERY"
+   ],
+   "new_papers": [
+    "CORIPLASM",
+    "PLASM-AR",
+    "COOPCOVID-19",
+    "ConCoVid",
+    "DAWn-plasma",
+    "PLACOVID",
+    "PassItOn",
+    "RECOVERY"
+   ],
+   "dropped_papers": [
+    "Simonovich 2020",
+    "Devos 2021",
+    "Gharbharan 2021",
+    "Horby 2021b",
+    "Sekine 2021"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "MS_SOC-qol",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SOC-qol",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Devos 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1,
+   "study_list_unknown": true
+  },
+  {
+   "thread_id": "MS_SOC-qol",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Devos 2021"
+   ],
+   "target_papers": [
+    "Devos 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SOC-qol",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Devos 2021"
+   ],
+   "target_papers": [
+    "DAWn-plasma"
+   ],
+   "new_papers": [
+    "DAWn-plasma"
+   ],
+   "dropped_papers": [
+    "Devos 2021"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SOC-G34_AE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Simonovich 2020"
+   ],
+   "new_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Simonovich 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "MS_SOC-G34_AE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2020",
+    "Avendano-Sola 2020",
+    "Simonovich 2020"
+   ],
+   "target_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2021",
+    "Menichetti 2021",
+    "Simonovich 2020",
+    "Begin 2021",
+    "Sekine 2021"
+   ],
+   "new_papers": [
+    "AlQahtani 2021",
+    "Menichetti 2021",
+    "Begin 2021",
+    "Sekine 2021"
+   ],
+   "dropped_papers": [
+    "AlQahtani 2020",
+    "Avendano-Sola 2020"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-G34_AE",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2021",
+    "Menichetti 2021",
+    "Simonovich 2020",
+    "Begin 2021",
+    "Sekine 2021"
+   ],
+   "target_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2021",
+    "Menichetti 2021",
+    "Simonovich 2020",
+    "Begin 2021",
+    "Sekine 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-G34_AE",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Agarwal 2020",
+    "AlQahtani 2021",
+    "Menichetti 2021",
+    "Simonovich 2020",
+    "Begin 2021",
+    "Sekine 2021"
+   ],
+   "target_papers": [
+    "AlQahtani 2021",
+    "PLACID",
+    "PLASM-AR",
+    "TSUNAMI",
+    "CONCOR-1",
+    "PLACOVID"
+   ],
+   "new_papers": [
+    "PLACID",
+    "PLASM-AR",
+    "TSUNAMI",
+    "CONCOR-1",
+    "PLACOVID"
+   ],
+   "dropped_papers": [
+    "Agarwal 2020",
+    "Menichetti 2021",
+    "Simonovich 2020",
+    "Begin 2021",
+    "Sekine 2021"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-SAE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Avendano-Sola 2020",
+    "Simonovich 2020"
+   ],
+   "new_papers": [
+    "Avendano-Sola 2020",
+    "Simonovich 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MS_SOC-SAE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Avendano-Sola 2020",
+    "Simonovich 2020"
+   ],
+   "target_papers": [
+    "Simonovich 2020",
+    "Bar 2021",
+    "Begin 2021",
+    "Devos 2021",
+    "Estcourt 2021",
+    "Koerper 2021"
+   ],
+   "new_papers": [
+    "Bar 2021",
+    "Begin 2021",
+    "Devos 2021",
+    "Estcourt 2021",
+    "Koerper 2021"
+   ],
+   "dropped_papers": [
+    "Avendano-Sola 2020"
+   ],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-SAE",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Simonovich 2020",
+    "Bar 2021",
+    "Begin 2021",
+    "Devos 2021",
+    "Estcourt 2021",
+    "Koerper 2021"
+   ],
+   "target_papers": [
+    "Simonovich 2020",
+    "Bar 2021",
+    "Begin 2021",
+    "Devos 2021",
+    "Estcourt 2021",
+    "Koerper 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "MS_SOC-SAE",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Simonovich 2020",
+    "Bar 2021",
+    "Begin 2021",
+    "Devos 2021",
+    "Estcourt 2021",
+    "Koerper 2021"
+   ],
+   "target_papers": [
+    "CORIPLASM",
+    "PLASM-AR",
+    "Bar 2021",
+    "RECOVER",
+    "REMAP-CAP",
+    "CAPSID",
+    "CONCOR-1",
+    "DAWn-plasma",
+    "PLACO-COVID",
+    "PassItOn",
+    "Villanueva 2022"
+   ],
+   "new_papers": [
+    "CORIPLASM",
+    "PLASM-AR",
+    "RECOVER",
+    "REMAP-CAP",
+    "CAPSID",
+    "CONCOR-1",
+    "DAWn-plasma",
+    "PLACO-COVID",
+    "PassItOn",
+    "Villanueva 2022"
+   ],
+   "dropped_papers": [
+    "Simonovich 2020",
+    "Begin 2021",
+    "Devos 2021",
+    "Estcourt 2021",
+    "Koerper 2021"
+   ],
+   "real_n_studies_target": 11
+  },
+  {
+   "thread_id": "MS_SP-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bajpai 2020",
+    "O’Donnell 2021"
+   ],
+   "new_papers": [
+    "Bajpai 2020",
+    "O’Donnell 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MS_SP-mortality28",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Bajpai 2020",
+    "O’Donnell 2021"
+   ],
+   "target_papers": [
+    "Baldeon 2022",
+    "Bajpai 2020",
+    "Bennett-Guerrero 2021",
+    "O’Donnell 2021"
+   ],
+   "new_papers": [
+    "Baldeon 2022",
+    "Bennett-Guerrero 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "MS_SP-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Baldeon 2022",
+    "Bajpai 2020",
+    "Bennett-Guerrero 2021",
+    "O’Donnell 2021"
+   ],
+   "target_papers": [
+    "Baldeon 2022",
+    "Bajpai 2020",
+    "Bennett-Guerrero 2021",
+    "O’Donnell 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "MS_SP-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Baldeon 2022",
+    "Bajpai 2020",
+    "Bennett-Guerrero 2021",
+    "O’Donnell 2021"
+   ],
+   "target_papers": [
+    "IMPACT",
+    "Bajpai 2022",
+    "Bennett-Guerrero 2021",
+    "O’Donnell 2021",
+    "PLACO-COVID"
+   ],
+   "new_papers": [
+    "IMPACT",
+    "Bajpai 2022",
+    "PLACO-COVID"
+   ],
+   "dropped_papers": [
+    "Baldeon 2022",
+    "Bajpai 2020"
+   ],
+   "real_n_studies_target": 5
+  },
+  {
+   "thread_id": "MS_SP-improvement",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MS_SP-improvement",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SP-need_IMV",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Bajpai 2020"
+   ],
+   "new_papers": [
+    "Bajpai 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-need_IMV",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Bajpai 2020"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "NCT04421404"
+   ],
+   "new_papers": [
+    "NCT04421404"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "NCT04421404"
+   ],
+   "target_papers": [
+    "NCT04421404"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-worsening_IMV_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "NCT04421404"
+   ],
+   "target_papers": [
+    "CAPRI"
+   ],
+   "new_papers": [
+    "CAPRI"
+   ],
+   "dropped_papers": [
+    "NCT04421404"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-G34_AE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MS_SP-G34_AE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-G34_AE",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-G34_AE",
+   "predecessor_version": "pub6",
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-SAE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "O’Donnell 2021"
+   ],
+   "new_papers": [
+    "O’Donnell 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_SP-SAE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "O’Donnell 2021"
+   ],
+   "target_papers": [
+    "Bennett-Guerrero 2021",
+    "NCT04421404",
+    "O’Donnell 2021"
+   ],
+   "new_papers": [
+    "Bennett-Guerrero 2021",
+    "NCT04421404"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "MS_SP-SAE",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Bennett-Guerrero 2021",
+    "NCT04421404",
+    "O’Donnell 2021"
+   ],
+   "target_papers": [
+    "Bennett-Guerrero 2021",
+    "NCT04421404",
+    "O’Donnell 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "MS_SP-SAE",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Bennett-Guerrero 2021",
+    "NCT04421404",
+    "O’Donnell 2021"
+   ],
+   "target_papers": [
+    "Bennett-Guerrero 2021",
+    "CAPRI",
+    "O’Donnell 2021",
+    "PLACO-COVID"
+   ],
+   "new_papers": [
+    "CAPRI",
+    "PLACO-COVID"
+   ],
+   "dropped_papers": [
+    "NCT04421404"
+   ],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "MS_IG-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MS_IG-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "new_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_IG-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "target_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MS_IG-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "target_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "new_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "dropped_papers": [
+    "Beltran Gonzalez 2021"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Libster 2020"
+   ],
+   "new_papers": [
+    "Libster 2020"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-mortality28",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [
+    "Libster 2020"
+   ],
+   "target_papers": [
+    "Alemany 2022",
+    "Libster 2020"
+   ],
+   "new_papers": [
+    "Alemany 2022"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SOC-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Alemany 2022",
+    "Libster 2020"
+   ],
+   "target_papers": [
+    "Alemany 2022",
+    "Libster 2020"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SOC-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Alemany 2022",
+    "Libster 2020"
+   ],
+   "target_papers": [
+    "C3PO",
+    "COVIC-19",
+    "COnV-ert"
+   ],
+   "new_papers": [
+    "C3PO",
+    "COVIC-19",
+    "COnV-ert"
+   ],
+   "dropped_papers": [
+    "Alemany 2022",
+    "Libster 2020"
+   ],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "MILD_SOC-worsening_pub4",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-worsening_pub4",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-admission_or_death",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-admission_or_death",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [
+    "Alemany 2022"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-admission_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-admission_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "COVIC-19",
+    "COnV-ert"
+   ],
+   "new_papers": [
+    "COVIC-19",
+    "COnV-ert"
+   ],
+   "dropped_papers": [
+    "Alemany 2022"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [
+    "Alemany 2022"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-time_to_symptom_resolution",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "COnV-ert"
+   ],
+   "new_papers": [
+    "COnV-ert"
+   ],
+   "dropped_papers": [
+    "Alemany 2022"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-qol",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SOC-G34_AE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-G34_AE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1,
+   "study_list_unknown": true
+  },
+  {
+   "thread_id": "MILD_SOC-G34_AE",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-G34_AE",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "COnV-ert"
+   ],
+   "new_papers": [
+    "COnV-ert"
+   ],
+   "dropped_papers": [
+    "Alemany 2022"
+   ],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-SAE",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "study_list_unknown": true,
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-SAE",
+   "predecessor_version": "pub4",
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1,
+   "study_list_unknown": true
+  },
+  {
+   "thread_id": "MILD_SOC-SAE",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "Alemany 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SOC-SAE",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Alemany 2022"
+   ],
+   "target_papers": [
+    "COVIC-19",
+    "COnV-ert"
+   ],
+   "new_papers": [
+    "COVIC-19",
+    "COnV-ert"
+   ],
+   "dropped_papers": [
+    "Alemany 2022"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SP-mortality28",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "new_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "target_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-mortality28",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "target_papers": [
+    "CSSC-004",
+    "CoV-Early"
+   ],
+   "new_papers": [
+    "CSSC-004"
+   ],
+   "dropped_papers": [
+    "Sullivan 2022"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-admission_or_death",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SP-admission_or_death",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "new_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-admission_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "target_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-admission_or_death",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "CoV-Early",
+    "Sullivan 2022"
+   ],
+   "target_papers": [
+    "CSSC-004",
+    "CoV-Early"
+   ],
+   "new_papers": [
+    "CSSC-004"
+   ],
+   "dropped_papers": [
+    "Sullivan 2022"
+   ],
+   "real_n_studies_target": 2
+  },
+  {
+   "thread_id": "MILD_SP-symptoms_resolved",
+   "predecessor_version": null,
+   "target_version": "pub4",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MILD_SP-symptoms_resolved",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "CoV-Early"
+   ],
+   "new_papers": [
+    "CoV-Early"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SP-symptoms_resolved",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "CoV-Early"
+   ],
+   "target_papers": [
+    "CoV-Early"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "MILD_SP-symptoms_resolved",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "CoV-Early"
+   ],
+   "target_papers": [
+    "CoV-Early"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  }
+ ]
+}

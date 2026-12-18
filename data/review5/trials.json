@@ -1,0 +1,337 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Vergote 2010"
+  },
+  {
+   "label": "Kehoe 2015"
+  },
+  {
+   "label": "Onda 2016",
+   "title": "Comparison of treatment invasiveness between upfront debulking surgery versus interval debulking surgery following neoadjuvant chemotherapy for stage III/IV ovarian, tubal, and peritoneal cancers in a phase III randomised trial: Japan Clinical Oncology Group Study JCOG0602",
+   "authors": "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Nakamura K, et al",
+   "year": "2016",
+   "venue": "European Journal of Cancer",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "12185461"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Comparison of treatment invasiveness between upfront debulking surgery versus interval debulking surgery following neoadjuvant chemotherapy for stage III/IV ovarian, tubal, and peritoneal cancers in a phase III randomised trial: Japan Clinical Oncology Group Study JCOG0602",
+     "year": "2016",
+     "source": "European Journal of Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial",
+     "year": "2020",
+     "source": "European Journal of Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Comparison of survival between upfront primary debulking surgery versus neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomized trial: JCOG0602",
+     "year": "2018",
+     "source": "Journal of Clinical Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial",
+     "year": "2020",
+     "source": "European Journal of Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.ejca.2020.02.020"
+    },
+    {
+     "title": "Phase III trial of upfront debulking surgery versus neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers: Japan Clinical Oncology Group Study JCOG0602",
+     "year": "2008",
+     "source": "Japanese Journal of Clinical Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Fagotti 2016"
+  },
+  {
+   "label": "CHORUS",
+   "title": "Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial",
+   "authors": "Kehoe S, Hook J, Nankivell M, Jayson GC, Kitchener H, Lopes T, et al",
+   "year": "2015",
+   "venue": "Lancet",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "3145731"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial",
+     "year": "2015",
+     "source": "Lancet",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "CHORUS - a randomised study to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced epithelial ovarian, primary peritoneal or fallopian tube carcinoma",
+     "year": "2006",
+     "source": "Annual Meeting of the British Gynaecological Cancer Society; 2006 Nov 30-Dec 1; Manchester, UK",
+     "type": "CONFERENCE_PROC",
+     "doi": null
+    },
+    {
+     "title": "CHORUS (Chemotherapy or Upfront Surgery). A randomised feasibility trial to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced epithelial ovarian, primary peritoneal or fallopian tube carcinoma",
+     "year": "(accessed 22 Dec 2024)",
+     "source": "https://www.mrcctu.ucl.ac.uk/studies/all-studies/c/chorus/",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "A randomized feasibility trial to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced epithelial ovarian, primary peritoneal or fallopian tube carcinoma",
+     "year": "first posted 2004  (accessed 3 July 2026)",
+     "source": "https://clinicaltrials.gov/study/NCT00075712",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian cancers: pooled analysis of individual patient data from the EORTC 55971 and CHORUS trials",
+     "year": "2018",
+     "source": "Lancet Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC CHORUS trial",
+     "year": "2013",
+     "source": "Journal of Clinical Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC chorus trial",
+     "year": "2013",
+     "source": "International Journal of Gynecological Cancer (18th International Meeting of the European Society of Gynaecological Oncology, ESGO; 2013 Oct 19-22; Liverpool, UK)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "EORTC-55971",
+   "title": "Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer",
+   "authors": "Vergote I, Trope CG, Amant F, Kristensen GB, Ehlen T, Johnson N, et al",
+   "year": "2010",
+   "venue": "New England Journal of Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "12185465"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer",
+     "year": "2010",
+     "source": "New England Journal of Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Primary surgery or neoadjuvant chemotherapy followed by interval debulking surgery in advanced ovarian cancer",
+     "year": "2011",
+     "source": "European Journal of Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Neoadjuvant chemotherapy is the better treatment option in some patients with stage IIIc to IV ovarian cancer",
+     "year": "2011",
+     "source": "Journal of Clinical Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian cancers: pooled analysis of individual patient data from the EORTC 55971 and CHORUS trials",
+     "year": "2018",
+     "source": "Lancet Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Quality of pathology reports for advanced ovarian cancer: are we missing essential information? An audit of 479 pathology reports from the EORTC-GCG 55971/NCIC-CTG OV13 neoadjuvant trial",
+     "year": "2011",
+     "source": "European Journal of Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Quality of life in advanced ovarian cancer patients: a randomized phase III study comparing upfront debulking surgery versus neo-adjuvant chemotherapy",
+     "year": "2011",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Quality of life of advanced ovarian cancer patients in the randomized phase III study comparing primary debulking surgery versus neo-adjuvant chemotherapy",
+     "year": "2013",
+     "source": "Gynecologic Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Randomized phase III study comparing upfront debulking surgery versus neo-adjuvant chemotherapy in patients with Stage IIIc or IV epithelial ovarian carcinoma. Intergroup Study (EORTC 55971/NCIC OV13)",
+     "year": "first posted 2003 (accessed 3 Jul 2026)",
+     "source": "https://clinicaltrials.gov/study/NCT00003636",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "SCORPION",
+   "title": "Phase III randomised clinical trial comparing primary surgery versus neoadjuvant chemotherapy in advanced epithelial ovarian cancer with high tumour load (SCORPION trial): final analysis of peri-operative outcome",
+   "authors": "Fagotti A, Ferrandina G, Vizzielli G, Fanfani F, Gallotta V, Chiantera V, et al",
+   "year": "2016",
+   "venue": "European Journal of Cancer",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "12185452"
+   },
+   "reference_type": "OTHER",
+   "all_references": [
+    {
+     "title": "Phase III randomised clinical trial comparing primary surgery versus neoadjuvant chemotherapy in advanced epithelial ovarian cancer with high tumour load (SCORPION trial): final analysis of peri-operative outcome",
+     "year": "2016",
+     "source": "European Journal of Cancer",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Surgical complications related to primary or interval debulking in ovarian neoplasm",
+     "year": "first posted 26 October 2011",
+     "source": "https://clinicaltrials.gov/study/NCT01461850",
+     "type": "OTHER",
+     "doi": null
+    },
+    {
+     "title": "Randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer (SCORPION-NCT01461850)",
+     "year": "2020",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/ijgc-2020-001640"
+    },
+    {
+     "title": "Randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer (SCORPION-NCT01461850)",
+     "year": "2020",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/ijgc-2020-001640"
+    },
+    {
+     "title": "Quality of life in patients with advanced ovarian cancer after primary debulking surgery versus neoadjuvant chemotherapy: results from the randomized SCORPION trial",
+     "year": "2022",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/ijgc-2022-ESGO.849"
+    },
+    {
+     "title": "Survival analyses from a randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer with high tumor load (SCORPION trial)",
+     "year": "2018",
+     "source": "Journal of Clinical Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Quality of life in patients with advanced ovarian cancer after primary debulking surgery versus neoadjuvant chemotherapy: results from the randomised SCORPION trial (NCT01461850)",
+     "year": "2023",
+     "source": "BJOG",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1111/1471-0528.17558"
+    }
+   ]
+  },
+  {
+   "label": "TRUST",
+   "title": "TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov33/AGO-OVAR OP7)",
+   "authors": "Mahner S, Heitz F, Salehi S, Reuss A, Guyon F, Bois AD, et al",
+   "year": "2025",
+   "venue": "Journal of Clinical Oncology",
+   "doi": "0.1200/JCO.2025.43.17_suppl.LBA5500",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "12185574",
+    "CTG": "NCT02828618",
+    "OTHER": "ENGOT ov33/AGO-OVAR OP7"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov33/AGO-OVAR OP7)",
+     "year": "2025",
+     "source": "Journal of Clinical Oncology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "0.1200/JCO.2025.43.17_suppl.LBA5500"
+    },
+    {
+     "title": "Role of neoadjuvant chemotherapy in advanced ovarian cancer: TRUST-trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov33/AGO-OVAR OP7)",
+     "year": "2017",
+     "source": "Oncology Research and Treatment Conference (Jahrestagung der Deutschen, Osterreichischen und Schweizerischen); Annual Meeting of German, Austrian and Swiss Societies for Hematology and Medical Oncology 2017; Germany",
+     "type": "CONFERENCE_PROC",
+     "doi": null
+    },
+    {
+     "title": "TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov33/ago-OVAR OP7)",
+     "year": "2019",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov33/AGO-OVAR OP7)",
+     "year": "2017",
+     "source": "Journal of Clinical Oncology (Annual Meeting of the American Society of Clinical Oncology, ASCO, 2017; United States 912 0139)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Chekman 2015",
+   "title": "Neoadjuvant chemotherapy or first line debulking surgery in advanced ovarian cancers",
+   "authors": "Chekman C, Gouaref F, Bentabak K, Hadjarrab F, Bouzid K, Elbiar R",
+   "year": "2020",
+   "venue": "International Journal of Gynecological Cancer",
+   "doi": "10.1136/ijgc-2020-ESGO.222",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "12185450"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Neoadjuvant chemotherapy or first line debulking surgery in advanced ovarian cancers",
+     "year": "2020",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1136/ijgc-2020-ESGO.222"
+    },
+    {
+     "title": "An open prospective randomized trial comparing primary complete cytoreduction surgery to debulking surgery after chemotherapy in advanced stage (FIGO's IIIC) ovarian carcinoma",
+     "year": "2015",
+     "source": "International Journal of Gynecological Cancer",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/01.igc.0000473498.85773.6e"
+    }
+   ]
+  }
+ ]
+}

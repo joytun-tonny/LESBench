@@ -1,0 +1,1144 @@
+{
+ "hops": [
+  {
+   "thread_id": "mortality",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Carnielli 1992",
+    "El-Ganzoury 2014",
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 1997",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Soubasi 1993",
+    "Soubasi 1995",
+    "Yasmeen 2012",
+    "Yeo 2001"
+   ],
+   "new_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Carnielli 1992",
+    "El-Ganzoury 2014",
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 1997",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Soubasi 1993",
+    "Soubasi 1995",
+    "Yasmeen 2012",
+    "Yeo 2001"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 20
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Carnielli 1992",
+    "El-Ganzoury 2014",
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 1997",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Soubasi 1993",
+    "Soubasi 1995",
+    "Yasmeen 2012",
+    "Yeo 2001"
+   ],
+   "target_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Carnielli 1992",
+    "El-Ganzoury 2014",
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 1997",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Soubasi 1993",
+    "Soubasi 1995",
+    "Yasmeen 2012",
+    "Yeo 2001"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 20
+  },
+  {
+   "thread_id": "mortality",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Carnielli 1992",
+    "El-Ganzoury 2014",
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 1997",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Soubasi 1993",
+    "Soubasi 1995",
+    "Yasmeen 2012",
+    "Yeo 2001"
+   ],
+   "target_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Carnielli 1992",
+    "El-Ganzoury 2014",
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Juul 2020",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 1997",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Ohls 2013",
+    "Omar 2020",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Soubasi 1993",
+    "Soubasi 1995",
+    "Wang 2020",
+    "Yasmeen 2012",
+    "Yeo 2001",
+    "Ohls 2025"
+   ],
+   "new_papers": [
+    "Juul 2020",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Omar 2020",
+    "Wang 2020",
+    "Ohls 2025"
+   ],
+   "dropped_papers": [
+    "Ohls 2001A",
+    "Ohls 2001B"
+   ],
+   "real_n_studies_target": 24
+  },
+  {
+   "thread_id": "transfusion",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Chang 1998",
+    "Haiden 2005",
+    "Kremenopoulos 1997A",
+    "Kremenopoulos 1997B",
+    "Maier 1994",
+    "Maier 2002",
+    "Meyer 2003",
+    "Obladen 1991",
+    "Ohls 1995",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Salvado 2000",
+    "Soubasi 1995",
+    "Soubasi 2000",
+    "Yeo 2001"
+   ],
+   "new_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Chang 1998",
+    "Haiden 2005",
+    "Kremenopoulos 1997A",
+    "Kremenopoulos 1997B",
+    "Maier 1994",
+    "Maier 2002",
+    "Meyer 2003",
+    "Obladen 1991",
+    "Ohls 1995",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Salvado 2000",
+    "Soubasi 1995",
+    "Soubasi 2000",
+    "Yeo 2001"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 19
+  },
+  {
+   "thread_id": "transfusion",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Chang 1998",
+    "Haiden 2005",
+    "Kremenopoulos 1997A",
+    "Kremenopoulos 1997B",
+    "Maier 1994",
+    "Maier 2002",
+    "Meyer 2003",
+    "Obladen 1991",
+    "Ohls 1995",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Salvado 2000",
+    "Soubasi 1995",
+    "Soubasi 2000",
+    "Yeo 2001"
+   ],
+   "target_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Chang 1998",
+    "Haiden 2005",
+    "Kremenopoulos 1997A",
+    "Kremenopoulos 1997B",
+    "Maier 1994",
+    "Maier 2002",
+    "Meyer 2003",
+    "Obladen 1991",
+    "Ohls 1995",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Salvado 2000",
+    "Soubasi 1995",
+    "Soubasi 2000",
+    "Yeo 2001"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 19
+  },
+  {
+   "thread_id": "transfusion",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Chang 1998",
+    "Haiden 2005",
+    "Kremenopoulos 1997A",
+    "Kremenopoulos 1997B",
+    "Maier 1994",
+    "Maier 2002",
+    "Meyer 2003",
+    "Obladen 1991",
+    "Ohls 1995",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Salvado 2000",
+    "Soubasi 1995",
+    "Soubasi 2000",
+    "Yeo 2001"
+   ],
+   "target_papers": [
+    "Arif 2005",
+    "Avent 2002",
+    "Chang 1998",
+    "Demetrian 2019",
+    "Haiden 2005",
+    "Juul 2020",
+    "Kremenopoulos 1997",
+    "Maier 1994",
+    "Maier 2002",
+    "Meyer 2003",
+    "Obladen 1991",
+    "Ohls 1995",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Salvado 2000",
+    "Soubasi 1995",
+    "Soubasi 2000",
+    "Yeo 2001",
+    "Ohls 2025"
+   ],
+   "new_papers": [
+    "Demetrian 2019",
+    "Juul 2020",
+    "Kremenopoulos 1997",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Ohls 2025"
+   ],
+   "dropped_papers": [
+    "Kremenopoulos 1997A",
+    "Kremenopoulos 1997B",
+    "Ohls 2001A",
+    "Ohls 2001B"
+   ],
+   "real_n_studies_target": 21
+  },
+  {
+   "thread_id": "NEC",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Arif 2005",
+    "El-Ganzoury 2014",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Lima-Rogel 1998",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001"
+   ],
+   "new_papers": [
+    "Arif 2005",
+    "El-Ganzoury 2014",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Lima-Rogel 1998",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 15
+  },
+  {
+   "thread_id": "NEC",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Arif 2005",
+    "El-Ganzoury 2014",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Lima-Rogel 1998",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001"
+   ],
+   "target_papers": [
+    "Arif 2005",
+    "El-Ganzoury 2014",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Lima-Rogel 1998",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 15
+  },
+  {
+   "thread_id": "NEC",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Arif 2005",
+    "El-Ganzoury 2014",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Lima-Rogel 1998",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001"
+   ],
+   "target_papers": [
+    "Arif 2005",
+    "Demetrian 2019",
+    "El-Ganzoury 2014",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Juul 2020",
+    "Lima-Rogel 1998",
+    "Maier 1994",
+    "Maier 2002",
+    "Obladen 1991",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Ohls 2013",
+    "Omar 2020",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Wang 2020",
+    "Yeo 2001",
+    "Ohls 2025"
+   ],
+   "new_papers": [
+    "Demetrian 2019",
+    "Juul 2020",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Omar 2020",
+    "Wang 2020",
+    "Ohls 2025"
+   ],
+   "dropped_papers": [
+    "Ohls 2001A",
+    "Ohls 2001B"
+   ],
+   "real_n_studies_target": 20
+  },
+  {
+   "thread_id": "severe_IVH",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2008",
+    "Haiden 2005",
+    "Maier 1994",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [
+    "Fauchère 2008",
+    "Haiden 2005",
+    "Maier 1994",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "severe_IVH",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2008",
+    "Haiden 2005",
+    "Maier 1994",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "target_papers": [
+    "Fauchère 2008",
+    "Haiden 2005",
+    "Maier 1994",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "severe_IVH",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2008",
+    "Haiden 2005",
+    "Maier 1994",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "target_papers": [
+    "Fauchère 2008",
+    "Haiden 2005",
+    "Juul 2020",
+    "Maier 1994",
+    "Ohls 2001a",
+    "Ohls 2001b",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [
+    "Juul 2020",
+    "Ohls 2001a",
+    "Ohls 2001b"
+   ],
+   "dropped_papers": [
+    "Ohls 2001A",
+    "Ohls 2001B"
+   ],
+   "real_n_studies_target": 9
+  },
+  {
+   "thread_id": "ROP_stage3",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017"
+   ],
+   "new_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "ROP_stage3",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017"
+   ],
+   "target_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 8
+  },
+  {
+   "thread_id": "ROP_stage3",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2001A",
+    "Ohls 2001B",
+    "Ohls 2013",
+    "Peltoniemi 2017"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "NDI_any",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Song 2016"
+   ],
+   "new_papers": [
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Song 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "NDI_any",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Song 2016"
+   ],
+   "target_papers": [
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Song 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 4
+  },
+  {
+   "thread_id": "NDI_any",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Song 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "MDI",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Song 2016"
+   ],
+   "new_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Song 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "MDI",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Song 2016"
+   ],
+   "target_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Song 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 3
+  },
+  {
+   "thread_id": "MDI",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Song 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "PVL",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "PVL",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "target_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "PVL",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "survival_no_severe",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2015"
+   ],
+   "new_papers": [
+    "Fauchère 2015"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "survival_no_severe",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2015"
+   ],
+   "target_papers": [
+    "Fauchère 2015"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "survival_no_severe",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2015"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "enteral_feeding",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "El-Ganzoury 2014"
+   ],
+   "new_papers": [
+    "El-Ganzoury 2014"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "enteral_feeding",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "El-Ganzoury 2014"
+   ],
+   "target_papers": [
+    "El-Ganzoury 2014"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "enteral_feeding",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "El-Ganzoury 2014"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "cerebral_palsy",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "cerebral_palsy",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "target_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 6
+  },
+  {
+   "thread_id": "cerebral_palsy",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Fauchère 2008",
+    "Fauchère 2015",
+    "Ohls 2001A",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Song 2016"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "BSID3_cognitive",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Ohls 2013"
+   ],
+   "new_papers": [
+    "Ohls 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "BSID3_cognitive",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Ohls 2013"
+   ],
+   "target_papers": [
+    "Ohls 2013"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "BSID3_cognitive",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Ohls 2013"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "WPPSI_FSIQ",
+   "predecessor_version": null,
+   "target_version": "pub5",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Ohls 2013"
+   ],
+   "new_papers": [
+    "Ohls 2013"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "WPPSI_FSIQ",
+   "predecessor_version": "pub5",
+   "target_version": "pub6",
+   "predecessor_papers": [
+    "Ohls 2013"
+   ],
+   "target_papers": [
+    "Ohls 2013"
+   ],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "republication_no_new_studies",
+   "real_n_studies_target": 1
+  },
+  {
+   "thread_id": "WPPSI_FSIQ",
+   "predecessor_version": "pub5",
+   "target_version": "pub7",
+   "predecessor_papers": [
+    "Ohls 2013"
+   ],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "ROP_any",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "ROP_any",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Arif 2005",
+    "Carnielli 1998",
+    "Demetrian 2019",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Juul 2020",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001",
+    "Ohls 2025"
+   ],
+   "new_papers": [
+    "Arif 2005",
+    "Carnielli 1998",
+    "Demetrian 2019",
+    "Fauchère 2015",
+    "Haiden 2005",
+    "Juul 2020",
+    "Maier 1994",
+    "Maier 2002",
+    "Ohls 2013",
+    "Peltoniemi 2017",
+    "Qiao 2017",
+    "Song 2016",
+    "Yeo 2001",
+    "Ohls 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 14
+  },
+  {
+   "thread_id": "NDI_mod_severe",
+   "predecessor_version": null,
+   "target_version": "pub6",
+   "predecessor_papers": [],
+   "target_papers": [],
+   "new_papers": [],
+   "dropped_papers": [],
+   "hop_type": "no_sof_row_at_target",
+   "real_n_studies_target": 0
+  },
+  {
+   "thread_id": "NDI_mod_severe",
+   "predecessor_version": null,
+   "target_version": "pub7",
+   "predecessor_papers": [],
+   "target_papers": [
+    "Juul 2020",
+    "Song 2016",
+    "Ohls 2025"
+   ],
+   "new_papers": [
+    "Juul 2020",
+    "Song 2016",
+    "Ohls 2025"
+   ],
+   "dropped_papers": [],
+   "real_n_studies_target": 3
+  }
+ ]
+}

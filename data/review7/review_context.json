@@ -1,0 +1,10 @@
+{
+ "population": "People requiring a peripheral venous catheter",
+ "intervention": "Removal or replacement of the peripheral venous catheter when clinically indicated",
+ "comparison_labels": {
+  "CI": "Clinically indicated vs routine (time-based) catheter removal or replacement"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}

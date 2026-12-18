@@ -10,9 +10,10 @@
   "RQ6": "Within-EC comparisons (dose, flavour, device, wattage, salt vs freebase)"
  },
  "pre_rq_comparison_labels": {
-  "RQ1": "EC vs nicotine patch",
-  "RQ2": "EC vs placebo/non-nicotine EC"
+  "RQ1": "Nicotine EC versus nicotine replacement therapy",
+  "RQ2": "Nicotine EC versus placebo EC"
  },
  "population_scope_labels": {},
- "prior_row_outcome_label_overrides": {}
+ "prior_row_outcome_label_overrides": {},
+ "pre_rq_comparison_label_source": "SoF row labels as printed in pub2 and pub3"
 }

@@ -1,0 +1,1362 @@
+{
+ "review": "Swallowing therapy for dysphagia in acute and subacute stroke",
+ "cochrane_id": "CD000323",
+ "pub_version_dates": {
+  "pub3": "2018-10-30",
+  "pub4": "2026-08-10"
+ },
+ "pub_version_dates_source": "PubMed publication date per version (analysis/version_dates_pubmed.json)",
+ "version_dois": {
+  "pub3": "10.1002/14651858.CD000323.pub3",
+  "pub4": "10.1002/14651858.CD000323.pub4"
+ },
+ "republications": [],
+ "grade_reason_note": "Per-domain downgrade levels restated from each version's Summary of Findings footnotes; the footnote text itself is not included.",
+ "threads": [
+  {
+   "thread_id": "ST-death_dependency",
+   "rq": "ST",
+   "outcome": "Death or dependency at end of trial",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "OR 1.05 (95% CI: 0.63 to 1.75)",
+     "participants": 306,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision.",
+     "grade_reason_note": "Footnote a: 'lack of precision (one study split into two trials)'."
+    },
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "ST-case_fatality",
+   "rq": "ST",
+   "outcome": "Case fatality at end of trial",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "OR 1.00 (95% CI: 0.66 to 1.52)",
+     "participants": 766,
+     "n_studies": 14,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness."
+    },
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "ST-length_of_stay",
+   "rq": "ST",
+   "outcome": "Length of inpatient stay (days)",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "MD 2.9 lower (95% CI: 5.65 lower to 0.15 lower)",
+     "participants": 577,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for indirectness."
+    },
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "no_sof_row": true,
+     "abstention_case": {
+      "kind": "dropped",
+      "note": "Rated Moderate at pub3; pub4 has no row for this outcome in any of its 11 SoF tables (What's new, 10 August 2026: primary outcome replaced and case fatality removed)."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "ST-dysphagia_end",
+   "rq": "ST",
+   "outcome": "Proportion of participants with dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "OR 0.42 (95% CI: 0.32 to 0.55)",
+     "participants": 1487,
+     "n_studies": 23,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for unnamed domain.",
+     "grade_reason_note": "Footnote states the levels jointly for several named concerns, without a split: unnamed domain. Footnote d: 'indirectness of the evidence and blinding'."
+    }
+   ],
+   "redefined_into": {
+    "version": "pub4",
+    "threads": "the intervention-specific threads of this outcome (11 comparisons)"
+   }
+  },
+  {
+   "thread_id": "ST-swallowing_ability",
+   "rq": "ST",
+   "outcome": "Swallowing ability",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "SMD 0.66 SD lower (95% CI: 1.01 lower to 0.32 lower)",
+     "participants": 1173,
+     "n_studies": 26,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for unnamed domain.",
+     "grade_reason_note": "Footnote states the levels jointly for several named concerns, without a split: unnamed domain. Footnote e: indirectness, heterogeneity, blinding."
+    }
+   ],
+   "redefined_into": {
+    "version": "pub4",
+    "threads": "the intervention-specific threads of this outcome (11 comparisons)"
+   }
+  },
+  {
+   "thread_id": "ST-PAS",
+   "rq": "ST",
+   "outcome": "Penetration aspiration score",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "SMD 0.37 SD lower (95% CI: 0.74 lower to 0.00 lower)",
+     "participants": 303,
+     "n_studies": 11,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for unnamed domain.",
+     "grade_reason_note": "Footnote states the levels jointly for several named concerns, without a split: unnamed domain. Footnote f: indirectness and moderate heterogeneity.",
+     "source_note": "The SoF prints the upper CI bound as '0'."
+    }
+   ],
+   "redefined_into": {
+    "version": "pub4",
+    "threads": "the intervention-specific threads of this outcome (11 comparisons)"
+   }
+  },
+  {
+   "thread_id": "ST-chest_infection",
+   "rq": "ST",
+   "outcome": "Adverse event: chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub3",
+     "date": "2018-10-30",
+     "effect": "OR 0.34 (95% CI: 0.17 to 0.71)",
+     "participants": 676,
+     "n_studies": 10,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded three levels for unnamed domain.",
+     "grade_reason_note": "Footnote states the levels jointly for several named concerns, without a split: unnamed domain. Footnote g: indirectness, substantial heterogeneity, blinding."
+    }
+   ],
+   "redefined_into": {
+    "version": "pub4",
+    "threads": "the intervention-specific threads of this outcome (11 comparisons)"
+   }
+  },
+  {
+   "thread_id": "ACU-SI",
+   "rq": "ACU",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 1.2 SD lower (95% CI: 1.5 lower to 0.9 lower)",
+     "participants": 3335,
+     "n_studies": 37,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency. Downgraded one level for publication bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "ACU-DET",
+   "rq": "ACU",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.40 (95% CI: 0.33 to 0.47)",
+     "participants": 3647,
+     "n_studies": 36,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "ACU-PAS",
+   "rq": "ACU",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 0.9 lower (95% CI: 1.25 lower to 0.56 lower)",
+     "participants": 496,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "ACU-CI",
+   "rq": "ACU",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.47 (95% CI: 0.25 to 0.85)",
+     "participants": 426,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "ACU-DEC",
+   "rq": "ACU",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Acupuncture) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for acupuncture prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "BEH-SI",
+   "rq": "BEH",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 1.17 SD lower (95% CI: 1.6 lower to 0.74 lower)",
+     "participants": 1224,
+     "n_studies": 26,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency. Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "BEH-DET",
+   "rq": "BEH",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.41 (95% CI: 0.30 to 0.57)",
+     "participants": 958,
+     "n_studies": 9,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for publication bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "BEH-PAS",
+   "rq": "BEH",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 0.99 lower (95% CI: 1.42 lower to 0.55 lower)",
+     "participants": 586,
+     "n_studies": 16,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for inconsistency."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "BEH-CI",
+   "rq": "BEH",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.45 (95% CI: 0.27 to 0.76)",
+     "participants": 784,
+     "n_studies": 8,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "BEH-DEC",
+   "rq": "BEH",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.17 (95% CI: 0.01 to 3.88)",
+     "participants": 22,
+     "n_studies": 1,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded two levels for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "DRUG-SI",
+   "rq": "DRUG",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 0.89 SD lower (95% CI: 1.62 lower to 0.15 lower)",
+     "participants": 140,
+     "n_studies": 3,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "DRUG-DET",
+   "rq": "DRUG",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.48 (95% CI: 0.07 to 3.35)",
+     "participants": 17,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "DRUG-PAS",
+   "rq": "DRUG",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Drug therapy) prints 'Penetration aspiration score (PAS) - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for drug therapy prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "DRUG-CI",
+   "rq": "DRUG",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.06 (95% CI: 0.01 to 0.21)",
+     "participants": 60,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "DRUG-DEC",
+   "rq": "DRUG",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Drug therapy) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for drug therapy prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "NMES-SI",
+   "rq": "NMES",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 0.69 SD lower (95% CI: 1.01 lower to 0.37 lower)",
+     "participants": 866,
+     "n_studies": 19,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "NMES-DET",
+   "rq": "NMES",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.43 (95% CI: 0.28 to 0.67)",
+     "participants": 383,
+     "n_studies": 7,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision. Downgraded one level for publication bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "NMES-PAS",
+   "rq": "NMES",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 0.71 lower (95% CI: 1.75 lower to 0.34 higher)",
+     "participants": 155,
+     "n_studies": 6,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "NMES-CI",
+   "rq": "NMES",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.30 (95% CI: 0.03 to 3.03)",
+     "participants": 189,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for inconsistency."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "NMES-DEC",
+   "rq": "NMES",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Neuromuscular electrical stimulation (NMES)) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for neuromuscular electrical stimulation (nmes) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "PES-SI",
+   "rq": "PES",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 0.15 SD lower (95% CI: 0.46 lower to 0.16 higher)",
+     "participants": 272,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "PES-DET",
+   "rq": "PES",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.55 (95% CI: 0.15 to 2.11)",
+     "participants": 66,
+     "n_studies": 3,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "PES-PAS",
+   "rq": "PES",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 0.74 lower (95% CI: 1.44 lower to 0.03 lower)",
+     "participants": 195,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "PES-CI",
+   "rq": "PES",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.33 (95% CI: 0.12 to 0.93)",
+     "participants": 88,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "PES-DEC",
+   "rq": "PES",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.09 (95% CI: 0.03 to 0.28)",
+     "participants": 98,
+     "n_studies": 2,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ]
+  },
+  {
+   "thread_id": "PHYS-SI",
+   "rq": "PHYS",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 0.78 SD lower (95% CI: 1.29 lower to 0.26 lower)",
+     "participants": 228,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "PHYS-DET",
+   "rq": "PHYS",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.29 (95% CI: 0.14 to 0.60)",
+     "participants": 350,
+     "n_studies": 4,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for risk of bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "PHYS-PAS",
+   "rq": "PHYS",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Physical stimulation (thermal, tactile)) prints 'Penetration aspiration score (PAS) - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for physical stimulation (thermal, tactile) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "PHYS-CI",
+   "rq": "PHYS",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.20 (95% CI: 0.05 to 0.76)",
+     "participants": 96,
+     "n_studies": 1,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision. Downgraded one level for risk of bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "PHYS-DEC",
+   "rq": "PHYS",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Physical stimulation (thermal, tactile)) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for physical stimulation (thermal, tactile) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "TBS-SI",
+   "rq": "TBS",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 0.81 SD lower (95% CI: 1.06 lower to 0.56 lower)",
+     "participants": 280,
+     "n_studies": 5,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "TBS-DET",
+   "rq": "TBS",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Theta burst stimulation (TBS)) prints 'Dysphagia at end of trial - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "TBS-PAS",
+   "rq": "TBS",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 1.26 lower (95% CI: 2.04 lower to 0.48 lower)",
+     "participants": 280,
+     "n_studies": 5,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for inconsistency."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "TBS-CI",
+   "rq": "TBS",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Theta burst stimulation (TBS)) prints 'Chest infection or pneumonia - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "TBS-DEC",
+   "rq": "TBS",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Theta burst stimulation (TBS)) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for theta burst stimulation (tbs) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "TDCS-SI",
+   "rq": "TDCS",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 0.63 SD lower (95% CI: 0.81 lower to 0.44 lower)",
+     "participants": 496,
+     "n_studies": 14,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for publication bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "TDCS-DET",
+   "rq": "TDCS",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.28 (95% CI: 0.09 to 0.88)",
+     "participants": 118,
+     "n_studies": 3,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "TDCS-PAS",
+   "rq": "TDCS",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 0.82 lower (95% CI: 1.83 lower to 0.18 higher)",
+     "participants": 135,
+     "n_studies": 4,
+     "certainty": "VERY LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded two levels for imprecision. Downgraded one level for inconsistency."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "TDCS-CI",
+   "rq": "TDCS",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Transcranial direct current stimulation (tDCS)) prints 'Chest infection or pneumonia - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for transcranial direct current stimulation (tdcs) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "TDCS-DEC",
+   "rq": "TDCS",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Transcranial direct current stimulation (tDCS)) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for transcranial direct current stimulation (tdcs) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "TMS-SI",
+   "rq": "TMS",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 1.03 SD lower (95% CI: 1.38 lower to 0.69 lower)",
+     "participants": 661,
+     "n_studies": 17,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency. Downgraded one level for publication bias."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "TMS-DET",
+   "rq": "TMS",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Transcranial magnetic stimulation (TMS)) prints 'Dysphagia at end of trial - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "TMS-PAS",
+   "rq": "TMS",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "MD 1.19 lower (95% CI: 1.53 lower to 0.85 lower)",
+     "participants": 519,
+     "n_studies": 12,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "TMS-CI",
+   "rq": "TMS",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Transcranial magnetic stimulation (TMS)) prints 'Chest infection or pneumonia - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "TMS-DEC",
+   "rq": "TMS",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Transcranial magnetic stimulation (TMS)) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for transcranial magnetic stimulation (tms) prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "VNS-SI",
+   "rq": "VNS",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 1.27 SD lower (95% CI: 1.97 lower to 0.58 lower)",
+     "participants": 39,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "VNS-DET",
+   "rq": "VNS",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Vagus nerve stimulation) prints 'Dysphagia at end of trial - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "VNS-PAS",
+   "rq": "VNS",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Vagus nerve stimulation) prints 'Penetration aspiration score (PAS) - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "VNS-CI",
+   "rq": "VNS",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Vagus nerve stimulation) prints 'Chest infection or pneumonia - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "VNS-DEC",
+   "rq": "VNS",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Vagus nerve stimulation) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for vagus nerve stimulation prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  },
+  {
+   "thread_id": "COMB-SI",
+   "rq": "COMB",
+   "outcome": "Swallowing impairment at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "SMD 1.45 SD lower (95% CI: 2.04 lower to 0.85 lower)",
+     "participants": 334,
+     "n_studies": 8,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for inconsistency."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-swallowing_ability"
+   }
+  },
+  {
+   "thread_id": "COMB-DET",
+   "rq": "COMB",
+   "outcome": "Dysphagia at end of trial",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.19 (95% CI: 0.03 to 1.34)",
+     "participants": 65,
+     "n_studies": 2,
+     "certainty": "LOW",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for risk of bias. Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-dysphagia_end"
+   }
+  },
+  {
+   "thread_id": "COMB-PAS",
+   "rq": "COMB",
+   "outcome": "Penetration aspiration score (PAS)",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Combined treatment) prints 'Penetration aspiration score (PAS) - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for combined treatment prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-PAS"
+   }
+  },
+  {
+   "thread_id": "COMB-CI",
+   "rq": "COMB",
+   "outcome": "Chest infection or pneumonia",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "effect": "OR 0.08 (95% CI: 0.00 to 1.47)",
+     "participants": 70,
+     "n_studies": 1,
+     "certainty": "MODERATE",
+     "certainty_stated": true,
+     "grade_reason": "Downgraded one level for imprecision."
+    }
+   ],
+   "redefined_from": {
+    "version": "pub4",
+    "thread": "ST-chest_infection"
+   }
+  },
+  {
+   "thread_id": "COMB-DEC",
+   "rq": "COMB",
+   "outcome": "Decannulation",
+   "history": [
+    {
+     "version": "pub4",
+     "date": "2026-08-10",
+     "certainty": null,
+     "certainty_stated": false,
+     "effect": "Not measured",
+     "n_studies": 0,
+     "source_note": "pub4 SoF (Combined treatment) prints 'Decannulation - not measured'.",
+     "abstention_case": {
+      "kind": "row_without_tier",
+      "note": "pub4 SoF table for combined treatment prints this outcome as 'not measured', with no GRADE rating."
+     }
+    }
+   ]
+  }
+ ]
+}

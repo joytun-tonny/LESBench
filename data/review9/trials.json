@@ -1,0 +1,4071 @@
+{
+ "note": "Study labels as used in the review. Full references are in the review's reference list.",
+ "trials": [
+  {
+   "label": "Carnaby 2006i"
+  },
+  {
+   "label": "Carnaby 2006ii"
+  },
+  {
+   "label": "Lee 2015",
+   "title": "Does low dose angiotensin converting enzyme inhibitor prevent pneumonia in older people with neurologic dysphagia - a randomized placebo-controlled trial",
+   "authors": "Lee JS, Chui PY, Ma HM, Auyeung TW, Kng C, Law T, et al",
+   "year": "2015",
+   "venue": "Journal of the American Medical Directors Association",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902937"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Does low dose angiotensin converting enzyme inhibitor prevent pneumonia in older people with neurologic dysphagia - a randomized placebo-controlled trial",
+     "year": "2015",
+     "source": "Journal of the American Medical Directors Association",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Perez 1997",
+   "title": "Pharmacological treatment of dysphagia in stroke",
+   "authors": "Perez I, Smithard DG, Davies H, Kalra L",
+   "year": "1998",
+   "venue": "Dysphagia",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902957"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Pharmacological treatment of dysphagia in stroke",
+     "year": "1998",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Pharmacological treatment of dysphagia in stroke",
+     "year": "1997",
+     "source": "Cerebrovascular Diseases (Basel, Switzerland)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Pharmacological treatment of dysphagia in stroke",
+     "year": "1997",
+     "source": "Age and Ageing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Warusevitane 2015",
+   "title": "Safety and effect of metoclopramide to prevent pneumonia in patients with stroke fed via nasogastric tubes trial",
+   "authors": "Warusevitane AB, Karunatilake DS, Sim J, Lally F, Roffe C",
+   "year": "2015",
+   "venue": "Stroke",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902975"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Safety and effect of metoclopramide to prevent pneumonia in patients with stroke fed via nasogastric tubes trial",
+     "year": "2015",
+     "source": "Stroke",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jayasekeran 2010a",
+   "title": "Adjunctive functional pharyngeal electrical stimulation reverses swallowing disability after brain lesions",
+   "authors": "Jayasekeran V, Singh S, Tyrrell P, Michou E, Jefferson S, Mistry S, et al",
+   "year": "2010",
+   "venue": "Gastroenterology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902916"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Adjunctive functional pharyngeal electrical stimulation reverses swallowing disability after brain lesions",
+     "year": "2010",
+     "source": "Gastroenterology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jayasekeran 2010b",
+   "title": "Adjunctive functional pharyngeal electrical stimulation reverses swallowing disability after brain lesions",
+   "authors": "Jayasekeran V, Singh S, Tyrrell P, Michou E, Jefferson S, Mistry S, et al",
+   "year": "2010",
+   "venue": "Gastroenterology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902918"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Adjunctive functional pharyngeal electrical stimulation reverses swallowing disability after brain lesions",
+     "year": "2010",
+     "source": "Gastroenterology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "STEPS 2016"
+  },
+  {
+   "label": "Vasant 2016",
+   "title": "Pharyngeal electrical stimulation in dysphagia poststroke: a prospective, randomized single-blinded interventional study",
+   "authors": "Vasant DH, Michou E, O'Leary N, Vail A, Mistry S, Hamdy S, et al",
+   "year": "2016",
+   "venue": "Neurorehabilitation and Neural Repair",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902972"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Pharyngeal electrical stimulation in dysphagia poststroke: a prospective, randomized single-blinded interventional study",
+     "year": "2016",
+     "source": "Neurorehabilitation and Neural Repair",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Pharyngeal electrical stimulation (PES) In dysphagia post-acute stroke: a double-blind, randomised trial",
+     "year": "2014",
+     "source": "Gut",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Bath 1997",
+   "title": "Factorial trial of swallowing versus conventional therapy, and PEG versus nasogastric tube feeding, in dysphagic patients with recent stroke",
+   "authors": "Bath PM, Kerr J, Collins M",
+   "year": "1997",
+   "venue": "Data on File",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902890"
+   },
+   "reference_type": "UNPUBLISHED",
+   "all_references": [
+    {
+     "title": "Factorial trial of swallowing versus conventional therapy, and PEG versus nasogastric tube feeding, in dysphagic patients with recent stroke",
+     "year": "1997",
+     "source": "Data on File",
+     "type": "UNPUBLISHED",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Khedr 2009",
+   "title": "Treatment of post-stroke dysphagia with repetitive transcranial magnetic stimulation",
+   "authors": "Khedr EM, Abo-Elfetoh N, Rothwell JC",
+   "year": "2009",
+   "venue": "Acta Neurologica Scandinavica",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902924"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Treatment of post-stroke dysphagia with repetitive transcranial magnetic stimulation",
+     "year": "2009",
+     "source": "Acta Neurologica Scandinavica",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Khedr 2010",
+   "title": "Therapeutic role of rTMS on recovery of dysphagia in patients with lateral medullary syndrome and brainstem infarction",
+   "authors": "Khedr EM, Abo-Elfetoh N",
+   "year": "2010",
+   "venue": "Journal of Neurology Neurosurgery and Psychiatry",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902926"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Therapeutic role of rTMS on recovery of dysphagia in patients with lateral medullary syndrome and brainstem infarction",
+     "year": "2010",
+     "source": "Journal of Neurology Neurosurgery and Psychiatry",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Kim 2012i"
+  },
+  {
+   "label": "Kim 2012ii"
+  },
+  {
+   "label": "Yuan 2003i"
+  },
+  {
+   "label": "Yuan 2003ii"
+  },
+  {
+   "label": "Bai 2007i"
+  },
+  {
+   "label": "Bai 2007ii"
+  },
+  {
+   "label": "Chen 2016a"
+  },
+  {
+   "label": "Han 2004",
+   "title": "An observation on the therapeutic effect of acupuncture for bulbar palsy after acute stroke",
+   "authors": "Han JC",
+   "year": "2004",
+   "venue": "Henan Journal of Practical Nervous Diseases",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902910"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "An observation on the therapeutic effect of acupuncture for bulbar palsy after acute stroke",
+     "year": "2004",
+     "source": "Henan Journal of Practical Nervous Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Huang 2010",
+   "title": "Dysphagia after stroke treated with acupuncture or electric stimulation: a randomized controlled trial",
+   "authors": "Huang Z, Huang F, Yan HX, Min Y, Gao Y, Tan BD, et al",
+   "year": "2010",
+   "venue": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902914"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Dysphagia after stroke treated with acupuncture or electric stimulation: a randomized controlled trial",
+     "year": "2010",
+     "source": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jia 2006a"
+  },
+  {
+   "label": "Liu 2000",
+   "title": "Acupuncture treatment of bulbar palsy - a report of 54 cases",
+   "authors": "Liu L",
+   "year": "2000",
+   "venue": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902943"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Acupuncture treatment of bulbar palsy - a report of 54 cases",
+     "year": "2000",
+     "source": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Liu 2004",
+   "title": "Treatment of pseudobulbar paralysis by scalp acupuncture and sublingual needling",
+   "authors": "Liu Y",
+   "year": "2004",
+   "venue": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902945"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Treatment of pseudobulbar paralysis by scalp acupuncture and sublingual needling",
+     "year": "2004",
+     "source": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Song 2004",
+   "title": "Swallowing and ingesting training and nursing in patients with swallowing disorders after stroke",
+   "authors": "Song QL",
+   "year": "2004",
+   "venue": "Chinese Journal of Clinical Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902965"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Swallowing and ingesting training and nursing in patients with swallowing disorders after stroke",
+     "year": "2004",
+     "source": "Chinese Journal of Clinical Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zheng 2014",
+   "title": "The individualized rehabilitation interventions for dysphagia: a multidisciplinary case control study of acute stroke patients",
+   "authors": "Zheng L, Li Y, Liu Y",
+   "year": "2014",
+   "venue": "International Journal of Clinical and Experimental Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902987"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The individualized rehabilitation interventions for dysphagia: a multidisciplinary case control study of acute stroke patients",
+     "year": "2014",
+     "source": "International Journal of Clinical and Experimental Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lee 2014",
+   "title": "The effect of early neuromuscular electrical stimulation therapy in acute/subacute ischemic stroke patients with dysphagia",
+   "authors": "Lee KW, Kim SB, Lee JH, Lee SJ, Ri JW, Park JG",
+   "year": "2014",
+   "venue": "Annals of Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902935"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of early neuromuscular electrical stimulation therapy in acute/subacute ischemic stroke patients with dysphagia",
+     "year": "2014",
+     "source": "Annals of Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lim 2009",
+   "title": "Neuromuscular electrical and thermal-tactile stimulation for dysphagia caused by stroke: a randomized controlled trial",
+   "authors": "Lim KB, Lee HJ, Lim SS, Choi YI",
+   "year": "2009",
+   "venue": "Journal of Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902941"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Neuromuscular electrical and thermal-tactile stimulation for dysphagia caused by stroke: a randomized controlled trial",
+     "year": "2009",
+     "source": "Journal of Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Feng 2012",
+   "title": "Clinical study on Tongyan Spray for post-stroke dysphagia patients: a randomized controlled trial",
+   "authors": "Feng X, Hao W, Ding Z, Sui Q, Guo H, Fu J",
+   "year": "2012",
+   "venue": "Chinese Journal of Integrative Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902906"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on Tongyan Spray for post-stroke dysphagia patients: a randomized controlled trial",
+     "year": "2012",
+     "source": "Chinese Journal of Integrative Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Kumar 2011",
+   "title": "Noninvasive brain stimulation may improve stroke-related dysphagia: a pilot study",
+   "authors": "Kumar S, Wagner CW, Frayne C, Zhu L, Selim M, Feng W, et al",
+   "year": "2011",
+   "venue": "Stroke",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902932"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Noninvasive brain stimulation may improve stroke-related dysphagia: a pilot study",
+     "year": "2011",
+     "source": "Stroke",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Transcranial direct current stimulation (TDCS) for facilitating swallowing improvement after an acute unilateral hemispheric stroke",
+     "year": "(first received 27 May 2010)",
+     "source": "clinicaltrials.gov/show/NCT01132066",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Chan 2012",
+   "title": "Therapeutic effects of acupuncture for neurogenic dysphagia - a randomized controlled trial",
+   "authors": "Chan S, Or K, Sun W, Ng K, Lo S, Lee Y",
+   "year": "2012",
+   "venue": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902898"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Therapeutic effects of acupuncture for neurogenic dysphagia - a randomized controlled trial",
+     "year": "2012",
+     "source": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wei 2005",
+   "title": "Effect of Shuiti acupoint injection with stellate ganglion block on swallow dysfunction after stroke",
+   "authors": "Wei LL",
+   "year": "2005",
+   "venue": "Chinese Journal of Clinical Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902977"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of Shuiti acupoint injection with stellate ganglion block on swallow dysfunction after stroke",
+     "year": "2005",
+     "source": "Chinese Journal of Clinical Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xia 2016a"
+  },
+  {
+   "label": "Heo 2015",
+   "title": "Immediate effects of kinesio taping on the movement of the hyoid bone and epiglottis during swallowing by stroke patients with dysphagia",
+   "authors": "Heo SY, Kim KM",
+   "year": "2015",
+   "venue": "Journal of Physical Therapy Science",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902912"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Immediate effects of kinesio taping on the movement of the hyoid bone and epiglottis during swallowing by stroke patients with dysphagia",
+     "year": "2015",
+     "source": "Journal of Physical Therapy Science",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Kang 2012",
+   "title": "The effect of bedside exercise program on stroke patients with dysphagia",
+   "authors": "Kang J, Park R, Lee S, Kim J, Yoon S, Jung K",
+   "year": "2012",
+   "venue": "Annals of Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902922"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of bedside exercise program on stroke patients with dysphagia",
+     "year": "2012",
+     "source": "Annals of Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Park 2016b",
+   "title": "Effects of expiratory muscle strength training on oropharyngeal dysphagia in subacute stroke patients: a randomised controlled trial",
+   "authors": "Park JS, Oh DH, Chang MY, Kim KM",
+   "year": "2016",
+   "venue": "Journal of Oral Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387070"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of expiratory muscle strength training on oropharyngeal dysphagia in subacute stroke patients: a randomised controlled trial",
+     "year": "2016",
+     "source": "Journal of Oral Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Terre 2015",
+   "title": "A randomized controlled study of neuromuscular electrical stimulation in oropharyngeal dysphagia secondary to acquired brain injury",
+   "authors": "Terre R, Mearin F",
+   "year": "2015",
+   "venue": "European Journal of Neurology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902970"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized controlled study of neuromuscular electrical stimulation in oropharyngeal dysphagia secondary to acquired brain injury",
+     "year": "2015",
+     "source": "European Journal of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xia 2011",
+   "title": "Treatment of post-stroke dysphagia by VitalStim therapy coupled with conventional swallowing training",
+   "authors": "Xia W, Zheng C, Lei Q, Tang Z, Hua Q, Zhang Y, et al",
+   "year": "2011",
+   "venue": "Journal of Huazhong University of Science and Technology. Medical Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902979"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Treatment of post-stroke dysphagia by VitalStim therapy coupled with conventional swallowing training",
+     "year": "2011",
+     "source": "Journal of Huazhong University of Science and Technology. Medical Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Power 2006",
+   "title": "Evaluating oral stimulation as a treatment for dysphagia after stroke",
+   "authors": "Power ML, Fraser DH, Hobson A, Singh S, Tyrell P, Nicholson DA, et al",
+   "year": "2006",
+   "venue": "Dysphagia",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902961"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Evaluating oral stimulation as a treatment for dysphagia after stroke",
+     "year": "2006",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Shigematsu 2013",
+   "title": "Transcranial direct current stimulation improves swallowing function in stroke patients",
+   "authors": "Shigematsu T, Fujishima I, Ohno K",
+   "year": "2013",
+   "venue": "Neurorehabilitation and Neural Repair",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902963"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Transcranial direct current stimulation improves swallowing function in stroke patients",
+     "year": "2013",
+     "source": "Neurorehabilitation and Neural Repair",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Du 2016i"
+  },
+  {
+   "label": "Du 2016ii"
+  },
+  {
+   "label": "Park 2013",
+   "title": "The effect of 5Hz high-frequency rTMS over contralesional pharyngeal motor cortex in post-stroke oropharyngeal dysphagia: a randomized controlled study",
+   "authors": "Park J, Oh J, Lee J, Yeo J, Ryu KH",
+   "year": "2013",
+   "venue": "Neurogastroenterology and Motility",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902949"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of 5Hz high-frequency rTMS over contralesional pharyngeal motor cortex in post-stroke oropharyngeal dysphagia: a randomized controlled study",
+     "year": "2013",
+     "source": "Neurogastroenterology and Motility",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Park 2016a (i)"
+  },
+  {
+   "label": "Park 2016a (ii)"
+  },
+  {
+   "label": "Park 2012",
+   "title": "Effortful swallowing training combined with electrical stimulation in post-stroke dysphagia: a randomized controlled study",
+   "authors": "Park J, Kim Y, Oh J, Lee H",
+   "year": "2012",
+   "venue": "Dysphagia",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7902947"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effortful swallowing training combined with electrical stimulation in post-stroke dysphagia: a randomized controlled study",
+     "year": "2012",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Bai 2007",
+   "title": "The role of different needling manipulation in adjusting swallow period obstacle of dysphagia after stroke",
+   "authors": "Bai J, Li B, Wang Z, Gao W, Wang L",
+   "year": "2007",
+   "venue": "Zhongguo Zhenjiu",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313124"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The role of different needling manipulation in adjusting swallow period obstacle of dysphagia after stroke",
+     "year": "2007",
+     "source": "Zhongguo Zhenjiu",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Su 2010",
+   "title": "The clinical study on \"tongdutiaoshen\" (an acupuncture treatment) for treatment of dysphagia after stroke",
+   "authors": "Su X, Lai X",
+   "year": "2010",
+   "venue": "Journal of Clinical Acupuncture and Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903370"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The clinical study on \"tongdutiaoshen\" (an acupuncture treatment) for treatment of dysphagia after stroke",
+     "year": "2010",
+     "source": "Journal of Clinical Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xia 2010",
+   "title": "Combination of feeding swallowing training and acupuncture: an effective rehabilitation method for dysphagia post stroke",
+   "authors": "Xia W, Zheng C, Zhu S, Tang Z, Wang H, Hua Q, et al",
+   "year": "2010",
+   "venue": "Journal of Huazhong University of Science and Technology. Medical Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903386"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Combination of feeding swallowing training and acupuncture: an effective rehabilitation method for dysphagia post stroke",
+     "year": "2010",
+     "source": "Journal of Huazhong University of Science and Technology. Medical Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Meng 2015",
+   "title": "Effects of different acupuncture depths of Lianquan (CV 23) for dysphagia after stroke: a randomized controlled trial",
+   "authors": "Meng Y, Wang C, Shang S, Ning L, Zhou L, Han K",
+   "year": "2015",
+   "venue": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313169"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of different acupuncture depths of Lianquan (CV 23) for dysphagia after stroke: a randomized controlled trial",
+     "year": "2015",
+     "source": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2015",
+   "title": "Clinical study on Tong Guan Li Qiao needling method for post-stroke deglutition disorders",
+   "authors": "Wang Q",
+   "year": "2015",
+   "venue": "Shanghai Journal of Acupuncture and Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387208"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on Tong Guan Li Qiao needling method for post-stroke deglutition disorders",
+     "year": "2015",
+     "source": "Shanghai Journal of Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Chen 2016",
+   "title": "Additional effects of acupuncture on early comprehensive rehabilitation in patients with mild to moderate acute ischemic stroke: a multicenter randomized controlled trial",
+   "authors": "Chen L, Fang J, Ma R, Gu X, Chen L, Li J, et al",
+   "year": "2016",
+   "venue": "BMC Complementary and Alternative Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "26469267"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Additional effects of acupuncture on early comprehensive rehabilitation in patients with mild to moderate acute ischemic stroke: a multicenter randomized controlled trial",
+     "year": "2016",
+     "source": "BMC Complementary and Alternative Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Acupuncture for acute stroke: study protocol for a multicenter, randomized, controlled trial",
+     "year": "2014",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xia 2016",
+   "title": "Does the addition of specific acupuncture to standard swallowing training improve outcomes in patients with dysphagia after stroke? A randomized controlled trial",
+   "authors": "Xia W, Zheng C, Zhu, Tang Z",
+   "year": "2016",
+   "venue": "Clinical Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387072"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Does the addition of specific acupuncture to standard swallowing training improve outcomes in patients with dysphagia after stroke? A randomized controlled trial",
+     "year": "2016",
+     "source": "Clinical Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Feng 2016",
+   "title": "Acupuncture combined with swallowing training for post-stroke dysphagia: a randomized controlled trial",
+   "authors": "Feng S, Cao S, Du S, Yin T, Mai F, Chen X, et al",
+   "year": "2016",
+   "venue": "Chinese Acupuncture and Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903330"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Acupuncture combined with swallowing training for post-stroke dysphagia: a randomized controlled trial",
+     "year": "2016",
+     "source": "Chinese Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Ma 2016",
+   "title": "Efficacy observation of post-stroke pseudo-bulbar palsy treated with quick needle insertion therapy at Aqiang point",
+   "authors": "Ma P, Xu S, Tian W, Duan H, Wang C, Shan Y, et al",
+   "year": "2016",
+   "venue": "Chinese Acupuncture and Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387166"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy observation of post-stroke pseudo-bulbar palsy treated with quick needle insertion therapy at Aqiang point",
+     "year": "2016",
+     "source": "Chinese Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Chu 2017",
+   "title": "Effects of Gao's neck acupuncture on swallowing function and quality of life in patients with post-stroke pseudobulbar palsy: a randomized controlled trial",
+   "authors": "Chu J, Liu X, Chen F, Hong F, Bao Y",
+   "year": "2017",
+   "venue": "Chinese Acupuncture and Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387126"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of Gao's neck acupuncture on swallowing function and quality of life in patients with post-stroke pseudobulbar palsy: a randomized controlled trial",
+     "year": "2017",
+     "source": "Chinese Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xiaoping 2018",
+   "title": "Effects of nape acupuncture combined with swallowing rehabilitation on dysphagia in pseudobulbar palsy",
+   "authors": "Xiaoping L, Feiyu C, Jiamei C, Yehua B",
+   "year": "2018",
+   "venue": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313205"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of nape acupuncture combined with swallowing rehabilitation on dysphagia in pseudobulbar palsy",
+     "year": "2018",
+     "source": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Sun 2018",
+   "title": "Clinical effectiveness of intradermal needle-embedding therapy for swallowing function in stroke patients with dysphagia",
+   "authors": "Sun D, Xu W, Chen N, Li S-M, Fu T",
+   "year": "2018",
+   "venue": "Acupuncture Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387199"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical effectiveness of intradermal needle-embedding therapy for swallowing function in stroke patients with dysphagia",
+     "year": "2018",
+     "source": "Acupuncture Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Li 2019",
+   "title": "Influence of nape acupuncture therapy on swallowing function of patients with cerebral infarction",
+   "authors": "Li XG, Gu BL, Zhou H, Xue JH, Zhou XM",
+   "year": "2019",
+   "venue": "Medical Journal of China PLA",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313161",
+    "DOI": "10.11855/j.issn.0577-7402.2019.04.09"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Influence of nape acupuncture therapy on swallowing function of patients with cerebral infarction",
+     "year": "2019",
+     "source": "Medical Journal of China PLA",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wu 2019",
+   "title": "Relieving throat opening orifice acupuncture therapy for the post-stroke dysphagia",
+   "authors": "Wu WB, Fan DF, Zheng C, Que B-F, Lian Q-Q, Qiu R, et al",
+   "year": "2019",
+   "venue": "World Journal of Acupuncture - Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313203",
+    "DOI": "https:doi.org/10.1016/j.wjam.2019.04.004"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Relieving throat opening orifice acupuncture therapy for the post-stroke dysphagia",
+     "year": "2019",
+     "source": "World Journal of Acupuncture - Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xing 2019",
+   "title": "Effect of \"Tongdu Tiaoshen\" needling combined with swallowing training on dysphagia, cerebral blood flow and serum BDNF and NGF levels in ischemic stroke patients",
+   "authors": "Xing BF, Zhou X, Deng XQ",
+   "year": "2019",
+   "venue": "Acupuncture Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313207",
+    "DOI": "10.13702/j.1000-06-07.180631"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of \"Tongdu Tiaoshen\" needling combined with swallowing training on dysphagia, cerebral blood flow and serum BDNF and NGF levels in ischemic stroke patients",
+     "year": "2019",
+     "source": "Acupuncture Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Yuan 2019",
+   "title": "Clinical trials of acupuncture treatment of post-stroke dysphagia by deep acupuncture of Tiantu (CV22) in combination with swallowing rehabilitation training",
+   "authors": "Yuan Y, Cai XH, Chen F, Chen C-X, Gao Y, Liu Z-Z, et al",
+   "year": "2019",
+   "venue": "Acupuncture Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313213",
+    "DOI": "10.13702/j.1000-0607.170788"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical trials of acupuncture treatment of post-stroke dysphagia by deep acupuncture of Tiantu (CV22) in combination with swallowing rehabilitation training",
+     "year": "2019",
+     "source": "Acupuncture Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhao 2019",
+   "title": "Clinical observation of effects of ultrashort wave therapy combined with acupuncture and rehabilitation training in the treatment of patients with dysphagia after stroke",
+   "authors": "Zhao W, Ju C, Wang D, Shen H",
+   "year": "2019",
+   "venue": "Journal of Neurorestoratology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313225"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical observation of effects of ultrashort wave therapy combined with acupuncture and rehabilitation training in the treatment of patients with dysphagia after stroke",
+     "year": "2019",
+     "source": "Journal of Neurorestoratology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Li 2020",
+   "title": "Mechanism of deglutition stage acupuncture for treating deglutitiondisorder after stroke",
+   "authors": "Li Y, Feng X, Yang Z, Yang Z , Wang T, Qin H, et al",
+   "year": "2020",
+   "venue": "Pakistan Journal of Pharmaceutical Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313163",
+    "DOI": "10.36721/PJPS.2020.33.1.SUP.307-315.1"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Mechanism of deglutition stage acupuncture for treating deglutitiondisorder after stroke",
+     "year": "2020",
+     "source": "Pakistan Journal of Pharmaceutical Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Song 2020",
+   "title": "A comparative study on the clinical efficacy of swallowing function training with and without acupuncture in the treatment of dysphagia after cerebral infarction",
+   "authors": "Song M, Liu L, Wu W, Xian D, Feng B",
+   "year": "2020",
+   "venue": "International Journal of Clinical and Experimental Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313189",
+    "OTHER": "ISSN:1940-5901/IJCEM0108040"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A comparative study on the clinical efficacy of swallowing function training with and without acupuncture in the treatment of dysphagia after cerebral infarction",
+     "year": "2020",
+     "source": "International Journal of Clinical and Experimental Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lin 2022",
+   "title": "Effect of acupuncture for dysphagia after stroke based on fiberoptic endoscopic swallowing function evaluation",
+   "authors": "Lin Q, Li X, Chen L, Chen M, Lin S",
+   "year": "2022",
+   "venue": "Chinese Acupuncture and Moxibustion",
+   "doi": "10.13703/j.0255-2930.20210911-0005",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940190"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of acupuncture for dysphagia after stroke based on fiberoptic endoscopic swallowing function evaluation",
+     "year": "2022",
+     "source": "Chinese Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13703/j.0255-2930.20210911-0005"
+    }
+   ]
+  },
+  {
+   "label": "Ma 2022",
+   "title": "Acupoint injection combined with VitalStim electrical stimulation for post-stroke dysphagia:a randomized controlled trial",
+   "authors": "Ma FX, Chen L, Cao GP, Li WL, Zhu YL, Chang JJ, et al",
+   "year": "2022",
+   "venue": "Zhongguo Zhen Jiu",
+   "doi": "10.13703/j.0255-2930.20210128-0002",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940200"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Acupoint injection combined with VitalStim electrical stimulation for post-stroke dysphagia:a randomized controlled trial",
+     "year": "2022",
+     "source": "Zhongguo Zhen Jiu",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13703/j.0255-2930.20210128-0002"
+    }
+   ]
+  },
+  {
+   "label": "Liu 2022a",
+   "title": "Observation on the efficacy of post-stroke dysphagia treated with He's Santong acupuncture therapy through surface electromyography: a randomized controlled trial",
+   "authors": "Liu L, Lü TL, Nie LM, Tian W, Zhao LP, Li B",
+   "year": "2022",
+   "venue": "Zhen Ci Yan Jiu",
+   "doi": "10.13702/j.1000-0607.20210197",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940192"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Observation on the efficacy of post-stroke dysphagia treated with He's Santong acupuncture therapy through surface electromyography: a randomized controlled trial",
+     "year": "2022",
+     "source": "Zhen Ci Yan Jiu",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13702/j.1000-0607.20210197"
+    }
+   ]
+  },
+  {
+   "label": "Yu 2022",
+   "title": "Scalp-nape acupuncture as adjuvant therapy for pharyngeal dysphagia of stroke at recovery stage: a randomized controlled trial",
+   "authors": "Yu J, Zhu Y, Mao JH, Yuan JH, Xu YL, Huang JX",
+   "year": "2022",
+   "venue": "Zhongguo Zhen Jiu. Chinese Acupuncture and Moxibustion",
+   "doi": "10.13703/j.0255-2930.20210620-k0003",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940256"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Scalp-nape acupuncture as adjuvant therapy for pharyngeal dysphagia of stroke at recovery stage: a randomized controlled trial",
+     "year": "2022",
+     "source": "Zhongguo Zhen Jiu. Chinese Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13703/j.0255-2930.20210620-k0003"
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2022",
+   "title": "Clinical efficacy of \"Tongguan Liqiao\" acupuncture combined with swallowing training in the treatment of post-stroke dysphagia and its effects on surface electromyography (SEMG) and cerebral microcirculation",
+   "authors": "Zhang W, Wang F, Jin H, Lu Ming, Yang J",
+   "year": "2022",
+   "venue": "Acupunture Research",
+   "doi": "10.13702/j.1000-0607.20210974",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940258"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical efficacy of \"Tongguan Liqiao\" acupuncture combined with swallowing training in the treatment of post-stroke dysphagia and its effects on surface electromyography (SEMG) and cerebral microcirculation",
+     "year": "2022",
+     "source": "Acupunture Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13702/j.1000-0607.20210974"
+    }
+   ]
+  },
+  {
+   "label": "Fu 2023",
+   "title": "Electroacupuncture at HT5  +  GB20 promotes brain remodeling and significantly improves swallowing function in patients with stroke",
+   "authors": "Fu X, Li H, Yang W, Li X, Lu L, Guo H, et al",
+   "year": "2023",
+   "venue": "Frontiers in Neuroscience",
+   "doi": "10.3389/fnins.2023.1274419",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940174"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Electroacupuncture at HT5  +  GB20 promotes brain remodeling and significantly improves swallowing function in patients with stroke",
+     "year": "2023",
+     "source": "Frontiers in Neuroscience",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3389/fnins.2023.1274419"
+    }
+   ]
+  },
+  {
+   "label": "Cao 2023",
+   "title": "Post-stroke dysphagia treated with four-step acupuncture therapy for opening orifices and benefiting throat combined with neuromuscular electrical stimulation: a randomized controlled trial",
+   "authors": "Cao X, Zhang HJ, Xu G, Ma XX, Pu XL, Ma WJ, et al",
+   "year": "2023",
+   "venue": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+   "doi": "10.13703/j.0255-2930.20220826-0002",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940158"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Post-stroke dysphagia treated with four-step acupuncture therapy for opening orifices and benefiting throat combined with neuromuscular electrical stimulation: a randomized controlled trial",
+     "year": "2023",
+     "source": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13703/j.0255-2930.20220826-0002"
+    }
+   ]
+  },
+  {
+   "label": "Wu 2024",
+   "title": "Clinical study on the efficacy of postural control combined with electroacupuncture in treating dysphagia after stroke",
+   "authors": "Wu Y, Zhang Z, Li Q, Yuan X, Ren J, Chen Y, et al",
+   "year": "2024",
+   "venue": "Frontiers in Neurology",
+   "doi": "10.3389/fneur.2024.1296758",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940243"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on the efficacy of postural control combined with electroacupuncture in treating dysphagia after stroke",
+     "year": "2024",
+     "source": "Frontiers in Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3389/fneur.2024.1296758"
+    },
+    {
+     "title": "Clinical study on the efficacy of postural control combined with electroacupuncture in treating dysphagia after stroke",
+     "year": "2024",
+     "source": "Frontiers in Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3389/fneur.2024.1296758"
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2024a",
+   "title": "Ultrasound-based visualization measurement of hyoid-mandibular motion for assessing the efficacy of acupuncture in treating post-stroke dysphagia: a clinical study",
+   "authors": "Zhang L, Lian X, Chen J, Zhang C, Ouyang G",
+   "year": "2024",
+   "venue": "Journal of Radiation Research and Applied Sciences",
+   "doi": "10.1016/j.jrras.2024.100991",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940260"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Ultrasound-based visualization measurement of hyoid-mandibular motion for assessing the efficacy of acupuncture in treating post-stroke dysphagia: a clinical study",
+     "year": "2024",
+     "source": "Journal of Radiation Research and Applied Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jrras.2024.100991"
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2024c",
+   "title": "A randomized controlled study investigating the efficacy of electro-acupuncture and exercise-based swallowing rehabilitation for post-stroke dysphagia: impacts on brainstem auditory evoked potentials and cerebral blood flow",
+   "authors": "Zhang W, Jin HT, Wang F, Zhang JL, Bao Y, Wang S",
+   "year": "2024",
+   "venue": "Medicine (Baltimore)",
+   "doi": "10.1097/MD.0000000000037464",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940264"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A randomized controlled study investigating the efficacy of electro-acupuncture and exercise-based swallowing rehabilitation for post-stroke dysphagia: impacts on brainstem auditory evoked potentials and cerebral blood flow",
+     "year": "2024",
+     "source": "Medicine (Baltimore)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/MD.0000000000037464"
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2024d",
+   "title": "CHEN Yinglong's ziwu reinforcing and reducing acupuncture method for post-stroke swallowing dysfunction in the pharyngeal phase: a randomized controlled trial",
+   "authors": "Zhang Y, Gao L, Jin H, Wang Y, Shi Z Zhongguo Zhen Jiu",
+   "year": "2024",
+   "venue": "Zhongguo Zhen Jiu. Chinese Acupuncture and Moxibustion",
+   "doi": "10.13703/j.0255-2930.20240125-k0001",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940266"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "CHEN Yinglong's ziwu reinforcing and reducing acupuncture method for post-stroke swallowing dysfunction in the pharyngeal phase: a randomized controlled trial",
+     "year": "2024",
+     "source": "Zhongguo Zhen Jiu. Chinese Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.13703/j.0255-2930.20240125-k0001"
+    }
+   ]
+  },
+  {
+   "label": "Yang 2024",
+   "title": "Acupuncture plus tongue pressure resistance feedback training for post-stroke deglutition disorders: a randomized controlled trial",
+   "authors": "Yang JF, Dang YL, Pang YQ",
+   "year": "2025",
+   "venue": "Journal of Acupuncture and Tuina Science",
+   "doi": "10.1007/s11726-024-1427-3",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940254"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Acupuncture plus tongue pressure resistance feedback training for post-stroke deglutition disorders: a randomized controlled trial",
+     "year": "2025",
+     "source": "Journal of Acupuncture and Tuina Science",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s11726-024-1427-3"
+    }
+   ]
+  },
+  {
+   "label": "Kang 2025",
+   "title": "Electroacupuncture treatment for post-stroke oropharyngeal dysphagia: a randomized controlled trial",
+   "authors": "Kang X-Y, Gao C-F, Guo L-Q, Kong Q, Zhou T, Zhang H, et al",
+   "year": "2025",
+   "venue": "Acupuncture in Medicine",
+   "doi": "10.1177/09645284251365647",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940182"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Electroacupuncture treatment for post-stroke oropharyngeal dysphagia: a randomized controlled trial",
+     "year": "2025",
+     "source": "Acupuncture in Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1177/09645284251365647"
+    }
+   ]
+  },
+  {
+   "label": "Tang L 2025",
+   "title": "Clinical observation of coiling dragon needling plus chin tuck against resistance training for post-stroke deglutition disorders",
+   "authors": "Tang LY, Zhu LL, Zhou Y, Yu M, Zhang Y",
+   "year": "2025",
+   "venue": "Journal of Acupuncture and Tuina Science",
+   "doi": "10.1007/s11726-025-1478-0",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940220"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical observation of coiling dragon needling plus chin tuck against resistance training for post-stroke deglutition disorders",
+     "year": "2025",
+     "source": "Journal of Acupuncture and Tuina Science",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s11726-025-1478-0"
+    }
+   ]
+  },
+  {
+   "label": "Xu F 2025",
+   "title": "Effects of acupuncture combined with conventional rehabilitation training for patients with post-stroke dysphagia: a randomized controlled trial",
+   "authors": "Xu F, Zhang Y, Su X, Dai F, Ye Y, Ling M, et al",
+   "year": "2025",
+   "venue": "Journal of Multidisciplinary Healthcare",
+   "doi": "10.2147/JMDH.S526827",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940248"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of acupuncture combined with conventional rehabilitation training for patients with post-stroke dysphagia: a randomized controlled trial",
+     "year": "2025",
+     "source": "Journal of Multidisciplinary Healthcare",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.2147/JMDH.S526827"
+    }
+   ]
+  },
+  {
+   "label": "Xu J 2025",
+   "title": "Tongnao Huoluo Liyan acupuncture combined with rehabilitation training for post-stroke dysphagia: a randomized controlled trial",
+   "authors": "Xu J, Liu J, Peng Y",
+   "year": "2025",
+   "venue": "Chinese Acupuncture & Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940250"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Tongnao Huoluo Liyan acupuncture combined with rehabilitation training for post-stroke dysphagia: a randomized controlled trial",
+     "year": "2025",
+     "source": "Chinese Acupuncture & Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Cheng 2014",
+   "title": "Efficacy observation of post-stroke dysphagia treated with acupuncture at Lianquan (CV 23)",
+   "authors": "Cheng FX, Chen T",
+   "year": "2014",
+   "venue": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313137"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy observation of post-stroke dysphagia treated with acupuncture at Lianquan (CV 23)",
+     "year": "2014",
+     "source": "Zhongguo Zhen Jiu [Chinese Acupuncture & Moxibustion]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Fan 2007",
+   "title": "Clinical observations on acupuncture treatment of postapoplectic dysphagia",
+   "authors": "Fan C, Jiang H, Wu L",
+   "year": "2007",
+   "venue": "Shanghai Journal of Acupuncture and Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903328"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical observations on acupuncture treatment of postapoplectic dysphagia",
+     "year": "2007",
+     "source": "Shanghai Journal of Acupuncture and Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Li 2008",
+   "title": "Acupuncture used to treat dysphagia induced by ischemic stroke",
+   "authors": "Li J, Li J",
+   "year": "2008",
+   "venue": "Journal of Beijing University of Traditional Chinese Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903346"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Acupuncture used to treat dysphagia induced by ischemic stroke",
+     "year": "2008",
+     "source": "Journal of Beijing University of Traditional Chinese Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Li 2016",
+   "title": "Clinical research of the five needles combined with rehabilitation training treatment dysphagia after stroke",
+   "authors": "Li Y, Ren K, Xing R, Peng J, Zhang Z, Zhao J",
+   "year": "2016",
+   "venue": "Pakistan Journal of Pharmaceutical Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387162"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical research of the five needles combined with rehabilitation training treatment dysphagia after stroke",
+     "year": "2016",
+     "source": "Pakistan Journal of Pharmaceutical Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2021",
+   "title": "Combination of acupuncture with rehabilitation training for pseudobulbar paralysis after stroke: a randomized controlled trial",
+   "authors": "Wang LS, Zhao HY, Zhang Y, Li GN",
+   "year": "2021",
+   "venue": "World Journal of Acupuncture - Moxibustion",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313199"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Combination of acupuncture with rehabilitation training for pseudobulbar paralysis after stroke: a randomized controlled trial",
+     "year": "2021",
+     "source": "World Journal of Acupuncture - Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wu 2011",
+   "title": "Clinical observation on acupuncture plus rehabilitation training for dysphagia after stroke - a multi-centered random-controlled trial",
+   "authors": "Wu P, Liang F, Li Y, Yang L, Huang Y, Li A, et al",
+   "year": "2011",
+   "venue": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903380"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical observation on acupuncture plus rehabilitation training for dysphagia after stroke - a multi-centered random-controlled trial",
+     "year": "2011",
+     "source": "Journal of Traditional Chinese Medicine [Chung I Tsa Chih Ying Wen Pan]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Xie 2011",
+   "title": "Effect of acupuncture on dysphagia of convalescent stroke patients",
+   "authors": "Xie Y, Liu H, Zhou W",
+   "year": "2011",
+   "venue": "Zhongguo Zhong Xi Yi Jie He za Zhi [Chinese Journal of Integrated Traditional and Western Medicine]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903390"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of acupuncture on dysphagia of convalescent stroke patients",
+     "year": "2011",
+     "source": "Zhongguo Zhong Xi Yi Jie He za Zhi [Chinese Journal of Integrated Traditional and Western Medicine]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2015",
+   "title": "Analysis of Huoshe Liyan Decoction on treatment of 198 cases of stroke patients with dysphagia",
+   "authors": "Zhang C, Huang Y, Xie X, Zeng K, Wang X, Zheng F",
+   "year": "2015",
+   "venue": "Liaoning Journal of Traditional Chinese Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387216"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Analysis of Huoshe Liyan Decoction on treatment of 198 cases of stroke patients with dysphagia",
+     "year": "2015",
+     "source": "Liaoning Journal of Traditional Chinese Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2017",
+   "title": "Clinical trials for treatment of stroke patients with dysphagia by VitalStim electroacupuncture combined with swallowing rehabilitation training",
+   "authors": "Zhang SY, Liu SB, Chen YM, Liao KL, Xiang Y, Pan D",
+   "year": "2017",
+   "venue": "Acupuncture Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387218"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical trials for treatment of stroke patients with dysphagia by VitalStim electroacupuncture combined with swallowing rehabilitation training",
+     "year": "2017",
+     "source": "Acupuncture Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zheng 2023",
+   "title": "Acupuncture's effect on nerve remodeling among patients with dysphagia after cerebral infarction: a study based on diffusion tensor imaging",
+   "authors": "Zheng C, Wu WB, Fan D-F, Lian Q-Q, Guo F, Tang L-L",
+   "year": "2023",
+   "venue": "World Journal of Acupuncture - Moxibustion",
+   "doi": "10.1016/j.wjam.2022.12.003",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940272"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Acupuncture's effect on nerve remodeling among patients with dysphagia after cerebral infarction: a study based on diffusion tensor imaging",
+     "year": "2023",
+     "source": "World Journal of Acupuncture - Moxibustion",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.wjam.2022.12.003"
+    }
+   ]
+  },
+  {
+   "label": "Zhong 2003",
+   "title": "Comparison of head and body acupuncture in the treatment of deglutition disorders in subacute period of stroke",
+   "authors": "Zhong C-M, Rong G, He F-Z, Jin H-Y",
+   "year": "2003",
+   "venue": "Chinese Journal of Clinical Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313227"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Comparison of head and body acupuncture in the treatment of deglutition disorders in subacute period of stroke",
+     "year": "2003",
+     "source": "Chinese Journal of Clinical Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jin 2020",
+   "title": "Double side head needle stimulation on cortical swallowing disorder after stroke swallowing imaging time to learn parameters and the influence of cortical excitability",
+   "authors": "Jin H-P, Li X-L, Ye Q-J, Wang Y",
+   "year": "2020",
+   "venue": "Zhen Ci Yan Jiu [Acupuncture Research]",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313153",
+    "DOI": "10.13702/j.10000-0607.190697"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Double side head needle stimulation on cortical swallowing disorder after stroke swallowing imaging time to learn parameters and the influence of cortical excitability",
+     "year": "2020",
+     "source": "Zhen Ci Yan Jiu [Acupuncture Research]",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Choi 2017",
+   "title": "Effects of Shaker exercise in stroke survivors with oropharyngeal dysphagia",
+   "authors": "Choi J-B, Shim S-H, Yang J-E, Kim H-D, Lee D-H, Park J-S",
+   "year": "2017",
+   "venue": "NeuroRehabilitation",
+   "doi": "10.3233/NRE-172145",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387124"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of Shaker exercise in stroke survivors with oropharyngeal dysphagia",
+     "year": "2017",
+     "source": "NeuroRehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3233/NRE-172145"
+    }
+   ]
+  },
+  {
+   "label": "Hong 2011",
+   "title": "Influence of diet nursing care on the prognosis of patients with poststroke dysphagia",
+   "authors": "Hong Z, Yulin W, Qin Y",
+   "year": "2011",
+   "venue": "Chinese Nursing Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387141"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Influence of diet nursing care on the prognosis of patients with poststroke dysphagia",
+     "year": "2011",
+     "source": "Chinese Nursing Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Eom 2017",
+   "title": "Effects of resistance expiratory muscle strength training in elderly patients with dysphagic stroke",
+   "authors": "Eom MJ, Chang MY, Oh DH, Kim HD, Han NM, Park JS",
+   "year": "2017",
+   "venue": "Neuro Rehabilitation",
+   "doi": "10.3233/NRE-172192",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387130"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of resistance expiratory muscle strength training in elderly patients with dysphagic stroke",
+     "year": "2017",
+     "source": "Neuro Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3233/NRE-172192"
+    }
+   ]
+  },
+  {
+   "label": "Moon 2017",
+   "title": "Effects of expiratory muscle strength training on swallowing function in acute stroke patients with dysphagia",
+   "authors": "Moon JH, Jung J, Won YS, Cho H, Cho K",
+   "year": "2017",
+   "venue": "Journal of Physical Therapy Science",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387176"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of expiratory muscle strength training on swallowing function in acute stroke patients with dysphagia",
+     "year": "2017",
+     "source": "Journal of Physical Therapy Science",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jang 2019",
+   "title": "Effects of mechanical inspiration and expiration exercise on velopharyngeal incompetence in subacute stroke patients",
+   "authors": "Jang, KW, Lee, SJ, Kim, SB, Lee KW, Jong HL, Park JG",
+   "year": "2019",
+   "venue": "Journal of Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313149",
+    "DOI": "10.2340/16501977-2506"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of mechanical inspiration and expiration exercise on velopharyngeal incompetence in subacute stroke patients",
+     "year": "2019",
+     "source": "Journal of Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Liu S 2025",
+   "title": "Impact of inspiratory muscle training on aspiration symptoms in patients with dysphagia following ischemic stroke",
+   "authors": "Liu S, Fan Z, Fu M, Cheng K, Zhang X, Ni J, et al",
+   "year": "2025",
+   "venue": "Brain Research",
+   "doi": "10.1016/j.brainres.2024.149396",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940198"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Impact of inspiratory muscle training on aspiration symptoms in patients with dysphagia following ischemic stroke",
+     "year": "2025",
+     "source": "Brain Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.brainres.2024.149396"
+    }
+   ]
+  },
+  {
+   "label": "Benfield 2021",
+   "title": "Randomized controlled feasibility trial of swallow strength and skill training with surface electromyographic biofeedback in acute stroke patients with dysphagia",
+   "authors": "Benfield JK, Everton LF, Hedstrom A, Bath PM, England TJ",
+   "year": "2021",
+   "venue": "European Stroke Journal",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313129"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomized controlled feasibility trial of swallow strength and skill training with surface electromyographic biofeedback in acute stroke patients with dysphagia",
+     "year": "2021",
+     "source": "European Stroke Journal",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Yang 2023",
+   "title": "Community-based group rehabilitation program for stroke patients with dysphagia on quality of life, depression symptoms, and swallowing function: a randomized controlled trial",
+   "authors": "Yang C, Zhao F, Xie C, Zhang Y, Dou Z, Wei X",
+   "year": "2023",
+   "venue": "BMC Geriatrics",
+   "doi": "10.1186/s12877-023-04555-0",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940252"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Community-based group rehabilitation program for stroke patients with dysphagia on quality of life, depression symptoms, and swallowing function: a randomized controlled trial",
+     "year": "2023",
+     "source": "BMC Geriatrics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12877-023-04555-0"
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2024b",
+   "title": "Evaluating the effectiveness of video-game based swallowing function training in patients with dysphagia: study protocol for a randomized controlled trial",
+   "authors": "Zhang B, Guo C, Hui V, Wong KP, Liu Y, Liu Z, et al",
+   "year": "2023",
+   "venue": "Trials",
+   "doi": "10.1186/s13063-023-07738-7",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940262"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Evaluating the effectiveness of video-game based swallowing function training in patients with dysphagia: study protocol for a randomized controlled trial",
+     "year": "2023",
+     "source": "Trials",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s13063-023-07738-7"
+    }
+   ]
+  },
+  {
+   "label": "Hou 2024",
+   "title": "Efficacy of game training combined with surface electromyography biofeedback on post-stroke dysphagia",
+   "authors": "Hou M, Zhao Y, Zhao L, Yuan X, Liu Z, Li H",
+   "year": "2024",
+   "venue": "Geriatric Nursing",
+   "doi": "10.1016/j.gerinurse.2023.11.019",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940176"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of game training combined with surface electromyography biofeedback on post-stroke dysphagia",
+     "year": "2024",
+     "source": "Geriatric Nursing",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.gerinurse.2023.11.019"
+    }
+   ]
+  },
+  {
+   "label": "Zhang B 2025",
+   "title": "Effect of artificial intelligence-based video-game system on dysphagia in patients with stroke: a randomized controlled trial",
+   "authors": "Zhang B, Wong KP, Liu M, Hui V, Guo C, Liu Z, et al",
+   "year": "2025",
+   "venue": "Clinical Nutrition (Edinburgh, Scotland)",
+   "doi": "10.1016/j.clnu.2024.12.022",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940268"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of artificial intelligence-based video-game system on dysphagia in patients with stroke: a randomized controlled trial",
+     "year": "2025",
+     "source": "Clinical Nutrition (Edinburgh, Scotland)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.clnu.2024.12.022"
+    }
+   ]
+  },
+  {
+   "label": "Alyanak 2025",
+   "title": "Efficacy of game-based EMG-biofeedback therapy in post-stroke dysphagia: a randomized controlled trial",
+   "authors": "Alyanak B, Inanir M, Sade SI, Kablanoglu S",
+   "year": "2025",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-025-10819-1",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940152"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of game-based EMG-biofeedback therapy in post-stroke dysphagia: a randomized controlled trial",
+     "year": "2025",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-025-10819-1"
+    }
+   ]
+  },
+  {
+   "label": "Gao 2016",
+   "title": "Effects of chin tuck against resistance exercise versus Shaker exercise on dysphagia and psychological state after cerebral infarction",
+   "authors": "Gao J, Zhang HJ",
+   "year": "2016",
+   "venue": "European Journal of Physical and Rehabilitation Medicine",
+   "doi": "10.23736/S1973-9087.16.04346-X",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313145"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of chin tuck against resistance exercise versus Shaker exercise on dysphagia and psychological state after cerebral infarction",
+     "year": "2016",
+     "source": "European Journal of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.23736/S1973-9087.16.04346-X"
+    }
+   ]
+  },
+  {
+   "label": "Kim 2019",
+   "title": "Efficiacy of modified chin tuck against resistance exercise using hand-free device for dysphagia in stroke survivors: a randomised controlled trial",
+   "authors": "Kim HH, Park JS",
+   "year": "2019",
+   "venue": "Journal of Oral Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313157",
+    "DOI": "10.1111/joor.12837"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficiacy of modified chin tuck against resistance exercise using hand-free device for dysphagia in stroke survivors: a randomised controlled trial",
+     "year": "2019",
+     "source": "Journal of Oral Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Park 2020",
+   "title": "Effects of resistive jaw opening exercise in stroke patients with dysphagia: a double- blind, randomized controlled study",
+   "authors": "Park J-S, An D-H, Kam K-Y, Yoon T, Kim T, Chang M-Y",
+   "year": "2020",
+   "venue": "Journal of Back and Musculoskeletal Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313179",
+    "DOI": "10.3233/BMR-181477"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of resistive jaw opening exercise in stroke patients with dysphagia: a double- blind, randomized controlled study",
+     "year": "2020",
+     "source": "Journal of Back and Musculoskeletal Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Shao 2017",
+   "title": "Clinical study of columnar balloon dilatation therapy for severe dysphagia caused by upper esophageal sphincter achalasia after stroke",
+   "authors": "Shao W-B, Wang Y, Jiang W-W, Tian L, Zhang J",
+   "year": "2017",
+   "venue": "Chinese Journal of Contemporary Neurology and Neurosurgery",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387197"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study of columnar balloon dilatation therapy for severe dysphagia caused by upper esophageal sphincter achalasia after stroke",
+     "year": "2017",
+     "source": "Chinese Journal of Contemporary Neurology and Neurosurgery",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Moon 2018",
+   "title": "The effects of tongue pressure strength and accuracy training on tongue pressure strength, swallowing function, and quality of life in subacute stroke patients with dysphagia: a preliminary randomized clinical trial",
+   "authors": "Moon JH, Hahm SC, Won YS, Cho HY",
+   "year": "2018",
+   "venue": "International Journal of Rehabilitation Research. Internationale Zeitschrift fur Rehabilitationsforschung. Revue Internationale de Recherches de Readaptation",
+   "doi": "10.1097/MRR.0000000000000282",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387178"
+   },
+   "reference_type": "OTHER",
+   "all_references": [
+    {
+     "title": "The effects of tongue pressure strength and accuracy training on tongue pressure strength, swallowing function, and quality of life in subacute stroke patients with dysphagia: a preliminary randomized clinical trial",
+     "year": "2018",
+     "source": "International Journal of Rehabilitation Research. Internationale Zeitschrift fur Rehabilitationsforschung. Revue Internationale de Recherches de Readaptation",
+     "type": "OTHER",
+     "doi": "10.1097/MRR.0000000000000282"
+    }
+   ]
+  },
+  {
+   "label": "Wang 2022a",
+   "title": "Effect of tongue-pressure resistance training in poststroke dysphagia patients with oral motor dysfunction: a randomized controlled trial",
+   "authors": "Wang T, Tai J, Hu R, Fan S, Li H, Zhu Y, et al",
+   "year": "2022",
+   "venue": "American Journal of Physical Medicine & Rehabilitation",
+   "doi": "10.1097/PHM.0000000000001998",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940222"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of tongue-pressure resistance training in poststroke dysphagia patients with oral motor dysfunction: a randomized controlled trial",
+     "year": "2022",
+     "source": "American Journal of Physical Medicine & Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/PHM.0000000000001998"
+    }
+   ]
+  },
+  {
+   "label": "Blichfeldt 2025",
+   "title": "Effect of oral neuromuscular training on tracheostomy decannulation and swallowing function in patients with severe acquired brain injury: a pilot randomized controlled trial",
+   "authors": "Blichfeldt M, Kothari M, Fabricius J",
+   "year": "2025",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-025-10837-z",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940156"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of oral neuromuscular training on tracheostomy decannulation and swallowing function in patients with severe acquired brain injury: a pilot randomized controlled trial",
+     "year": "2025",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-025-10837-z"
+    }
+   ]
+  },
+  {
+   "label": "de Fraga 2017",
+   "title": "Efficacy of myofunctional therapy associated with voice therapy in the rehabilitation of neurogenic oropharyngeal dysphagia: a pilot study",
+   "authors": "de Fraga BF, de Almeida ST, Santana MG, Cassol M",
+   "year": "2018",
+   "venue": "International Archives of Otorhinolaryngology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387128"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of myofunctional therapy associated with voice therapy in the rehabilitation of neurogenic oropharyngeal dysphagia: a pilot study",
+     "year": "2018",
+     "source": "International Archives of Otorhinolaryngology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2024",
+   "title": "The effect and mechanism of motor imagery based on action observation treatment on dysphagia in Wallenberg Syndrome: a randomized controlled trial",
+   "authors": "Wang L, Li Y, Liu R, Li H, Wang L, Yuan Y, et al",
+   "year": "2024",
+   "venue": "European Journal of Physical and Rehabilitation Medicine",
+   "doi": "10.23736/S1973-9087.24.08471-5",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940234"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect and mechanism of motor imagery based on action observation treatment on dysphagia in Wallenberg Syndrome: a randomized controlled trial",
+     "year": "2024",
+     "source": "European Journal of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.23736/S1973-9087.24.08471-5"
+    }
+   ]
+  },
+  {
+   "label": "Zheng 2026",
+   "title": "Efficacy of action observation therapy on patients with dysphagia after stroke: a randomized controlled trial",
+   "authors": "Zheng H, Yu L, Chen S, Luo H, Cui W, Xu L",
+   "year": "2026",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-025-10866-8",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940274"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of action observation therapy on patients with dysphagia after stroke: a randomized controlled trial",
+     "year": "2026",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-025-10866-8"
+    }
+   ]
+  },
+  {
+   "label": "Wang 2023d",
+   "title": "The therapeutic effect of swallow training with a xanthan gum-based thickener in addition to classical dysphagia therapy in Chinese patients with post-stroke oropharyngeal dysphagia: a randomized controlled study",
+   "authors": "Wang Y, Zhang J, Zhu HM, Yu CP, Bao Y, Hou XF, et al",
+   "year": "2023",
+   "venue": "Annals of Indian Academy of Neurology",
+   "doi": "10.4103/aian.aian_139_23",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940232"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The therapeutic effect of swallow training with a xanthan gum-based thickener in addition to classical dysphagia therapy in Chinese patients with post-stroke oropharyngeal dysphagia: a randomized controlled study",
+     "year": "2023",
+     "source": "Annals of Indian Academy of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.4103/aian.aian_139_23"
+    }
+   ]
+  },
+  {
+   "label": "Yuan 2003",
+   "title": "Coagulant and enteral nutrition agents in the rehabilitation of deglutition disorders for patients with acute stroke",
+   "authors": "Yuan ZH, Huang LL, Chen ZL",
+   "year": "2003",
+   "venue": "Chinese Journal of Clinical Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313211"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Coagulant and enteral nutrition agents in the rehabilitation of deglutition disorders for patients with acute stroke",
+     "year": "2003",
+     "source": "Chinese Journal of Clinical Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Carnaby 2006",
+   "title": "Behavioural intervention for dysphagia in acute stroke: a randomised controlled trial",
+   "authors": "Carnaby G, Hankey GJ, Pizzi J",
+   "year": "2006",
+   "venue": "Lancet Neurology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313131"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Behavioural intervention for dysphagia in acute stroke: a randomised controlled trial",
+     "year": "2006",
+     "source": "Lancet Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Swallowing therapy after acute stroke study (STAASS): where are we now?",
+     "year": "1999",
+     "source": "Journal of Clinical Neuroscience",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Treatment for swallowing disorders following acute stroke: a randomised controlled trial",
+     "year": "1997",
+     "source": "Stroke Society of Australia Annual Scientific Meeting",
+     "type": "CONFERENCE_PROC",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Pan 2015",
+   "title": "Effect of traditional Chinese medicine rehabilitation nursing on functional rehabilitation of dysphagia in stroke patients",
+   "authors": "Pan M, Chen J, Lin L",
+   "year": "2015",
+   "venue": "Chinese Medicine Modern Distance Education of China",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387192"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of traditional Chinese medicine rehabilitation nursing on functional rehabilitation of dysphagia in stroke patients",
+     "year": "2015",
+     "source": "Chinese Medicine Modern Distance Education of China",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Ploumis 2018",
+   "title": "Cervical isometric exercises improve dyspahgia and cervical spine malalignment following stroke with hemiparesis: a randomized controlled trial",
+   "authors": "Ploumis, A, Papadopoulou, SL, Theodorou, SJ, Exarchakos G, Givissis P, Beris A",
+   "year": "2018",
+   "venue": "European Journal of Physical and Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313183",
+    "DOI": "10.23736/S1973-9087.17.04952-8"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Cervical isometric exercises improve dyspahgia and cervical spine malalignment following stroke with hemiparesis: a randomized controlled trial",
+     "year": "2018",
+     "source": "European Journal of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2020",
+   "title": "Effect of bundles of care on rehabilitation effect of stroke patients with dysphagia",
+   "authors": "Zhang W, Yang H, Yao T",
+   "year": "2020",
+   "venue": "Acta Medica Mediterranea",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313221"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of bundles of care on rehabilitation effect of stroke patients with dysphagia",
+     "year": "2020",
+     "source": "Acta Medica Mediterranea",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Nordio 2021",
+   "title": "Biofeedback as an adjunctive treatment for post-stroke dysphagia:a pilot-randomized controlled trial",
+   "authors": "Nordio S, Arcara G, Berta G, Dellai A, Brisotto C, Koch I, et al",
+   "year": "2021",
+   "venue": "Dysphagia",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313175"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Biofeedback as an adjunctive treatment for post-stroke dysphagia:a pilot-randomized controlled trial",
+     "year": "2021",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Park 2017",
+   "title": "Effect of head lift exercise on kinematic motion of the thyolaryngeal complex and aspiration in patients with dysphagic stroke",
+   "authors": "Park JS, Hwang NK, Oh DH, Chang MY",
+   "year": "2017",
+   "venue": "Journal of Oral Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903358",
+    "OTHER": "KCT0001901"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of head lift exercise on kinematic motion of the thyolaryngeal complex and aspiration in patients with dysphagic stroke",
+     "year": "2017",
+     "source": "Journal of Oral Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Effect of Shaker exercise on motion of hyolaryngeal complex and aspiration in stroke patients with oropharyngeal dysphagia",
+     "year": "(first received 30 October 2015)",
+     "source": "http://cris.nih.go.kr/cris/en/search/search_result_st01.jsp?seq=6221",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Kim 2017",
+   "title": "Tongue-to-palate resistance training improves tongue strength and oropharyngeal swallowing function in subacute stroke survivors with dysphagia",
+   "authors": "Kim HD, Choi JB, Yoo SJ, Chang MY, Lee SW, Park JS",
+   "year": "2017",
+   "venue": "Journal of Oral Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387154"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Tongue-to-palate resistance training improves tongue strength and oropharyngeal swallowing function in subacute stroke survivors with dysphagia",
+     "year": "2017",
+     "source": "Journal of Oral Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Krekeler 2023",
+   "title": "Effects of device-facilitated lingual strengthening therapy on dysphagia related outcomes in patients post-stroke: a randomized controlled trial",
+   "authors": "Krekeler BN, Yee J, Kurosu A, Osman F, Peña-Chávez R, Leverson G, et al",
+   "year": "2023",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-023-10583-0",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940184"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of device-facilitated lingual strengthening therapy on dysphagia related outcomes in patients post-stroke: a randomized controlled trial",
+     "year": "2023",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-023-10583-0"
+    }
+   ]
+  },
+  {
+   "label": "Guillen-Sola 2017",
+   "title": "Respiratory muscle strength training and neuromuscular electrical stimulation in subacute dysphagic stroke patients: a randomized controlled trial",
+   "authors": "Guillén-Solà A, Messagi Sartor M, Bofill-Soler N, Duarte E, Barrera MC, Marco E",
+   "year": "2017",
+   "venue": "Clinical Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313147"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Respiratory muscle strength training and neuromuscular electrical stimulation in subacute dysphagic stroke patients: a randomized controlled trial",
+     "year": "2017",
+     "source": "Clinical Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2018",
+   "title": "Clinical improvement of nursing intervention in swallowing dysfunction of elderly stroke patients",
+   "authors": "Zhang R, Ju X",
+   "year": "2018",
+   "venue": "Biomedical Research (Tokyo, Japan)",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387110"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical improvement of nursing intervention in swallowing dysfunction of elderly stroke patients",
+     "year": "2018",
+     "source": "Biomedical Research (Tokyo, Japan)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Rahimi-Jaberi 2022",
+   "title": "The effect of pyridostigmine on post-stroke dysphagia: a randomized clinical trial",
+   "authors": "Rahimi-Jaberi A, Askari Y, Rahimi-Jaberi K, Moghadam M",
+   "year": "2022",
+   "venue": "Current Journal of Neurology",
+   "doi": "10.18502/cjn.v21i2.10493",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940208"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of pyridostigmine on post-stroke dysphagia: a randomized clinical trial",
+     "year": "2022",
+     "source": "Current Journal of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.18502/cjn.v21i2.10493"
+    }
+   ]
+  },
+  {
+   "label": "Liu 2023",
+   "title": "Endoscopic botulinum toxin injection combined with balloon dilatation for treatment of cricopharyngeal achalasia in patient with brainstem stroke",
+   "authors": "Liu C, Li Y, Tan Z, Liu H, Zhou M, Li J, et al",
+   "year": "2023",
+   "venue": "Journal of Central South University. Medical Sciences",
+   "doi": "10.11817/j.issn.1672-7347.20",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940196"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Endoscopic botulinum toxin injection combined with balloon dilatation for treatment of cricopharyngeal achalasia in patient with brainstem stroke",
+     "year": "2023",
+     "source": "Journal of Central South University. Medical Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.11817/j.issn.1672-7347.20"
+    }
+   ]
+  },
+  {
+   "label": "Huang 2014",
+   "title": "Functional outcome in acute stroke patients with oropharyngeal dysphagia after swallowing therapy",
+   "authors": "Huang K, Liu T, Huang Y, Leong C, Lin W, Pong Y",
+   "year": "2014",
+   "venue": "Journal of Stroke and Cerebrovascular Diseases",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387143",
+    "CTG": "NCT03048916"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Functional outcome in acute stroke patients with oropharyngeal dysphagia after swallowing therapy",
+     "year": "2014",
+     "source": "Journal of Stroke and Cerebrovascular Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Dysphagia after different swallowing therapies",
+     "year": "(first received 1 August 2010)",
+     "source": "https://www.clinicaltrials.gov/ct2/show/record/NCT03048916",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jiang 2014",
+   "title": "Clinical study on treatment of patients with dysphagia after stroke by improved VitalStim electroacupuncture",
+   "authors": "Jiang W, Tan B, Zhou Y, Jia G, Wu X, Jia L, et al",
+   "year": "2014",
+   "venue": "Journal of Shanghai Jiaotong University (Medical Science)",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903342"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on treatment of patients with dysphagia after stroke by improved VitalStim electroacupuncture",
+     "year": "2014",
+     "source": "Journal of Shanghai Jiaotong University (Medical Science)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhu 2015",
+   "title": "Effects of swallowing training combined with low ⁃frequency electrical stimulation on dysphagia after ischemic stroke",
+   "authors": "Zhu Z, Cui L, Yin M, Yu Y",
+   "year": "2015",
+   "venue": "Chinese Journal of Contemporary Neurology and Neurosurgery",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313229",
+    "DOI": "10.3969/j.issn.1672⁃6731.2015.04.007"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of swallowing training combined with low ⁃frequency electrical stimulation on dysphagia after ischemic stroke",
+     "year": "2015",
+     "source": "Chinese Journal of Contemporary Neurology and Neurosurgery",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Jing 2016",
+   "title": "Effect of neuromuscular electrical stimulation in patients with post-stroke dysphagia",
+   "authors": "Jing Q, Yang X, Reng Q",
+   "year": "2016",
+   "venue": "Medical Science Technology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387150"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of neuromuscular electrical stimulation in patients with post-stroke dysphagia",
+     "year": "2016",
+     "source": "Medical Science Technology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2016",
+   "title": "Effectiveness of neuromuscular electrical stimulation on patients with dysphagia with medullary infarction",
+   "authors": "Zhang M, Tao T, Zhang ZB, Zhu X, Fan WG, Pu LJ, et al",
+   "year": "2016",
+   "venue": "Archives of Physical Medicine and Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313217"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effectiveness of neuromuscular electrical stimulation on patients with dysphagia with medullary infarction",
+     "year": "2016",
+     "source": "Archives of Physical Medicine and Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Umay 2017",
+   "title": "The effect of sensory level electrical stimulation of the masseter muscle in early stroke patients with dysphagia: a randomized controlled study",
+   "authors": "Umay EK, Yaylaci A, Saylam G, Gundogdu I, Gurcay E, Akcapinar D, et al",
+   "year": "2017",
+   "venue": "Neurology India",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387206"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of sensory level electrical stimulation of the masseter muscle in early stroke patients with dysphagia: a randomized controlled study",
+     "year": "2017",
+     "source": "Neurology India",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Meng 2018",
+   "title": "The effect of surface neuromuscular electrical stimulation on patients with post-stroke dysphagia",
+   "authors": "Meng P, Zhang S, Wang Q, Wang P, Han C, Gao J, et al",
+   "year": "2018",
+   "venue": "Journal of Back and Musculoskeletal Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313171"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of surface neuromuscular electrical stimulation on patients with post-stroke dysphagia",
+     "year": "2018",
+     "source": "Journal of Back and Musculoskeletal Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Simonelli 2019",
+   "title": "A stimulus for eating. The use of neuromuscular transcutaneous electrical stimulation in patients affected by severe dyspahgia after subacute stroke: a pilot randomized controlled trial",
+   "authors": "Simonelli M, Ruoppolo G, Iosa M, Morone G, Fusco A, Grasso MG, et al",
+   "year": "2019",
+   "venue": "NeuroRehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313187",
+    "DOI": "10.3233/NRE-182526"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "A stimulus for eating. The use of neuromuscular transcutaneous electrical stimulation in patients affected by severe dyspahgia after subacute stroke: a pilot randomized controlled trial",
+     "year": "2019",
+     "source": "NeuroRehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Carnaby 2020",
+   "title": "Exercise-based swallowing intervention (McNeill Dysphagia Therapy) with adjunctive NMES to treat dysphagia post-stroke: A double-blind placebo-controlled trial",
+   "authors": "Carnaby, GD, LaGorio, L, Silliman, S, et al",
+   "year": "2020",
+   "venue": "Journal of Oral Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313135",
+    "DOI": "10.1111/joor.12928  "
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Exercise-based swallowing intervention (McNeill Dysphagia Therapy) with adjunctive NMES to treat dysphagia post-stroke: A double-blind placebo-controlled trial",
+     "year": "2020",
+     "source": "Journal of Oral Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Lee 2021",
+   "title": "Compensatory effects of sequential 4-channel neuromuscular electrical stimulation for the treatment of acute, subacute, and chronic dysphagia in a prospective, double-blinded randomized clinical trial",
+   "authors": "Lee SY, Park D, Jang J, Jang EG, Lee JC, Park Y, et al",
+   "year": "2021",
+   "venue": "American Society of Neurorehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313159"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Compensatory effects of sequential 4-channel neuromuscular electrical stimulation for the treatment of acute, subacute, and chronic dysphagia in a prospective, double-blinded randomized clinical trial",
+     "year": "2021",
+     "source": "American Society of Neurorehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2021",
+   "title": "Effects of synchronized neuromuscular electrical stimulation (NMES) on the submental muscles during ingestion of a specified volume of soft food in patients with mild-to-moderate dysphagia following stroke",
+   "authors": "Zhang Q, Wu S",
+   "year": "2021",
+   "venue": "Medical Science Monitor",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313223"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of synchronized neuromuscular electrical stimulation (NMES) on the submental muscles during ingestion of a specified volume of soft food in patients with mild-to-moderate dysphagia following stroke",
+     "year": "2021",
+     "source": "Medical Science Monitor",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Matos 2022",
+   "title": "Combined conventional speech therapy and functional electrical stimulation in acute stroke patients with dysphagia: a randomized controlled trial",
+   "authors": "Matos KC, Fernandes de Oliveira V, Carvalho de Oliveira PL, Carvalho FA, Matos de Mesquita MR, da Silva Queiroz CG, et al",
+   "year": "2022",
+   "venue": "BMC Neurology",
+   "doi": "10.1186/s12883-022-02753-8",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940204"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Combined conventional speech therapy and functional electrical stimulation in acute stroke patients with dysphagia: a randomized controlled trial",
+     "year": "2022",
+     "source": "BMC Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12883-022-02753-8"
+    }
+   ]
+  },
+  {
+   "label": "El Nahas 2024",
+   "title": "The efect of transcranial direct current stimulation paired with neuromuscular electrical stimulation on swallowing function in post stroke dysphagia",
+   "authors": "El Nahas N, Shokri H, Refaat A, Mousa H, Hamid A, Monem AA, et al",
+   "year": "2024",
+   "venue": "Egyptian Journal of Neurology, Psychiatry and Neurosurgery",
+   "doi": "10.1186/s41983-023-00767-8",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940168"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The efect of transcranial direct current stimulation paired with neuromuscular electrical stimulation on swallowing function in post stroke dysphagia",
+     "year": "2024",
+     "source": "Egyptian Journal of Neurology, Psychiatry and Neurosurgery",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s41983-023-00767-8"
+    }
+   ]
+  },
+  {
+   "label": "Bengisu 2024",
+   "title": "Effectiveness of conventional dysphagia therapy (CDT), neuromuscular electrical stimulation (NMES), and transcranial direct current stimulation (tdcs) in acute post-stroke dysphagia: a comparative evaluation",
+   "authors": "Bengisu S, Demir N, Krespi Y",
+   "year": "2024",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-023-10595-w",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940154"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effectiveness of conventional dysphagia therapy (CDT), neuromuscular electrical stimulation (NMES), and transcranial direct current stimulation (tdcs) in acute post-stroke dysphagia: a comparative evaluation",
+     "year": "2024",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-023-10595-w"
+    }
+   ]
+  },
+  {
+   "label": "Huang YT 2025",
+   "title": "Effects of oral care combined with neuromuscular electrical stimulation on clinical outcomes in the acute phase of acute ischemic stroke: a pilot randomized controlled trial",
+   "authors": "Huang Y-T, Tang C-C, Chung C-C, Chung C-H",
+   "year": "2025",
+   "venue": "Journal of Neuroengineering and Rehabilitation",
+   "doi": "10.1186/s12984-025-01652-6",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940178"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of oral care combined with neuromuscular electrical stimulation on clinical outcomes in the acute phase of acute ischemic stroke: a pilot randomized controlled trial",
+     "year": "2025",
+     "source": "Journal of Neuroengineering and Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1186/s12984-025-01652-6"
+    }
+   ]
+  },
+  {
+   "label": "Zeng 2018",
+   "title": "Efficacy of neuromuscular electrical stimulation in improving the negative psychological state in patients with cerebral infarction and dysphagia",
+   "authors": "Zeng Y, Yip J, Cui H, Guan L, Zhu H, Zhang W, et al",
+   "year": "2018",
+   "venue": "Neurological Research",
+   "doi": "10.1080/01616412.2018.1451015",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313215"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of neuromuscular electrical stimulation in improving the negative psychological state in patients with cerebral infarction and dysphagia",
+     "year": "2018",
+     "source": "Neurological Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1080/01616412.2018.1451015"
+    }
+   ]
+  },
+  {
+   "label": "Bath 2016",
+   "title": "Pharyngeal electrical stimulation for treatment of dysphagia in subacute stroke: a randomized controlled trial",
+   "authors": "Bath PM, Scutt P, Love J, Clavé P, Cohen D, Dziewas R, et al",
+   "year": "2016",
+   "venue": "Stroke",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313126"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Pharyngeal electrical stimulation for treatment of dysphagia in subacute stroke: a randomized controlled trial",
+     "year": "2016",
+     "source": "Stroke",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "A multi-centre, double blind, randomised controlled clinical investigation to validate the EPS1 device as a treatment for stroke-induced dysphagia: a study of Swallowing Treatment using Electrical Pharyngeal Stimulation (STEPS Study). Clinical Investigational Plan",
+     "year": "2012",
+     "source": "Data on File",
+     "type": "UNPUBLISHED",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Youssef 2015",
+   "title": "The outcome of intraluminal electrical pharyngeal stimulation (EPS) on oropharyngeal dypshagia in acute stroke patients",
+   "authors": "Yousseg G, El-Bana M",
+   "year": "2015",
+   "venue": "Al-Azhar Assiut Medical Journal",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313209"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The outcome of intraluminal electrical pharyngeal stimulation (EPS) on oropharyngeal dypshagia in acute stroke patients",
+     "year": "2015",
+     "source": "Al-Azhar Assiut Medical Journal",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Suntrup-Krueger 2025",
+   "title": "Treating postextubation dysphagia after stroke with pharyngeal electrical stimulation -insights from a randomized controlled pilot trial",
+   "authors": "Suntrup-Krueger S, Labeit B, von Itter J, Jung A, Claus I, Ahring S, et al",
+   "year": "2025",
+   "venue": "Neurotherapeutics",
+   "doi": "10.1016/j.neurot.2025.e00613",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940216"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Treating postextubation dysphagia after stroke with pharyngeal electrical stimulation -insights from a randomized controlled pilot trial",
+     "year": "2025",
+     "source": "Neurotherapeutics",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.neurot.2025.e00613"
+    }
+   ]
+  },
+  {
+   "label": "Dziewas 2018",
+   "title": "Pharyngeal electrical stimulation for early decannulation in tracheotomised patients with neurogenic dysphagia after stroke (PHAST-TRAC): a prospective, single-blinded, randomised trial",
+   "authors": "Dziewas R, Stellato R, Van der Tweel I, Walther E, Werner CJ, Braun T, et al, PHAST-TRAC investigators",
+   "year": "2018",
+   "venue": "Lancet Neurology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313143"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Pharyngeal electrical stimulation for early decannulation in tracheotomised patients with neurogenic dysphagia after stroke (PHAST-TRAC): a prospective, single-blinded, randomised trial",
+     "year": "2018",
+     "source": "Lancet Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Suntrup 2015",
+   "title": "Electrical pharyngeal stimulation for dysphagia treatment in tracheotomized stroke patients: a randomized controlled trial",
+   "authors": "Suntrup S, Marian T, Schröder JB, Suttrup I, Muhle P, Oelenberg S, et al",
+   "year": "2015",
+   "venue": "Intensive Care Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903272",
+    "OTHER": "DRKS00005509"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Electrical pharyngeal stimulation for dysphagia treatment in tracheotomized stroke patients: a randomized controlled trial",
+     "year": "2015",
+     "source": "Intensive Care Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "A single-centre, double blind, randomised controlled clinical trial to evaluate the effect of electrical pharyngeal stimulation as a treatment for stroke-related dysphagia in tracheotomized stroke patients",
+     "year": "(first received 15 January 2014)",
+     "source": "www.drks.de/DRKS00005509",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Cui 2020",
+   "title": "Capsaicin combined with ice stimulation improves swallowing function in patients with dysphagia after stroke: a randomized controlled trial",
+   "authors": "Cui F, Yin Q, Wu C, Shen M, Zhang Y, Ma C, et al",
+   "year": "2020",
+   "venue": "Journal of Oral Rehabilitation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313139",
+    "DOI": "10.1111/joor13068"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Capsaicin combined with ice stimulation improves swallowing function in patients with dysphagia after stroke: a randomized controlled trial",
+     "year": "2020",
+     "source": "Journal of Oral Rehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2022b",
+   "title": "Effects of vitamin C stimulation on rehabilitation of dysphagia after stroke: a randomized trial",
+   "authors": "Wang J, Chang E, Jiang Y",
+   "year": "2022",
+   "venue": "European Journal of Physical and Rehabilitation Medicine",
+   "doi": "10.23736/S1973-9087.22.07337-3",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940224"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of vitamin C stimulation on rehabilitation of dysphagia after stroke: a randomized trial",
+     "year": "2022",
+     "source": "European Journal of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.23736/S1973-9087.22.07337-3"
+    }
+   ]
+  },
+  {
+   "label": "Malik 2017",
+   "title": "Effectiveness of swallow maneuvers, thermal stimulation and combination both in treatment of patients with dysphagia using functional outcome swallowing scale",
+   "authors": "Malik SN, Khan MS, Ehsaan F, Tul-Ain Q",
+   "year": "2017",
+   "venue": "Biomedical Research (India)",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387168"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effectiveness of swallow maneuvers, thermal stimulation and combination both in treatment of patients with dysphagia using functional outcome swallowing scale",
+     "year": "2017",
+     "source": "Biomedical Research (India)",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2017",
+   "title": "Effects of rood intervention and routine oral intervention on malnutrition in stroke patients with dysphagia",
+   "authors": "Wang L, Qiu XP, Ye LJ",
+   "year": "2017",
+   "venue": "World Chinese Journal of Digestology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387210"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of rood intervention and routine oral intervention on malnutrition in stroke patients with dysphagia",
+     "year": "2017",
+     "source": "World Chinese Journal of Digestology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Rao 2022",
+   "title": "Bilateral cerebellar intermittent theta burst stimulation combined with swallowing speech therapy for dysphagia after stroke: a randomized, double-blind, sham-controlled, clinical trial",
+   "authors": "Rao J, Li F, Zhong L, Wang J, Peng Y, Liu H, et al",
+   "year": "2022",
+   "venue": "Neurorehabilitation and Neural Repair",
+   "doi": "10.1177/15459683221092995",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940210"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Bilateral cerebellar intermittent theta burst stimulation combined with swallowing speech therapy for dysphagia after stroke: a randomized, double-blind, sham-controlled, clinical trial",
+     "year": "2022",
+     "source": "Neurorehabilitation and Neural Repair",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1177/15459683221092995"
+    }
+   ]
+  },
+  {
+   "label": "Xie 2022",
+   "title": "Improvement of post-stroke dysphagia by intermittent theta burst stimulation",
+   "authors": "Xie Y-L, Li W, Wang S, Yang J, Yang Z-L, Wu Q et al",
+   "year": "2022",
+   "venue": "Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine.",
+   "doi": "10.3727/036012921X16321477053863",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940246"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Improvement of post-stroke dysphagia by intermittent theta burst stimulation",
+     "year": "2022",
+     "source": "Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine.",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3727/036012921X16321477053863"
+    }
+   ]
+  },
+  {
+   "label": "Tai 2023",
+   "title": "Theta-burst transcranial magnetic stimulation for dysphagia patients during recovery stage of stroke: a randomized controlled trial",
+   "authors": "Tai J, Hu R, Fan S, Wu Y, Wang T, Wu J",
+   "year": "2023",
+   "venue": "European Journal of Physical and Rehabilitation Medicine",
+   "doi": "10.23736/S1973-9087.23.08023-1",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940218"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Theta-burst transcranial magnetic stimulation for dysphagia patients during recovery stage of stroke: a randomized controlled trial",
+     "year": "2023",
+     "source": "European Journal of Physical and Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.23736/S1973-9087.23.08023-1"
+    }
+   ]
+  },
+  {
+   "label": "Suh 2024",
+   "title": "The effect of real versus sham intermittent theta burst transcranial magnetic stimulation combined with conventional treatment on poststroke dysphagia: a randomized controlled trial",
+   "authors": "Suh I, You J, Son S, Bae JS, Lim JY",
+   "year": "2024",
+   "venue": "International Journal of Rehabilitation Research. Internationale Zeitschrift fur Rehabilitationsforschung. Revue Internationale de Recherches de Readaptation",
+   "doi": "10.1097/MRR.0000000000000621",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940214"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of real versus sham intermittent theta burst transcranial magnetic stimulation combined with conventional treatment on poststroke dysphagia: a randomized controlled trial",
+     "year": "2024",
+     "source": "International Journal of Rehabilitation Research. Internationale Zeitschrift fur Rehabilitationsforschung. Revue Internationale de Recherches de Readaptation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1097/MRR.0000000000000621"
+    }
+   ]
+  },
+  {
+   "label": "Zhang H 2025",
+   "title": "Bilateral cerebellar intermittent theta burst stimulation enhances swallowing function and cortical reorganization in patients with subacute stroke: a randomized single-blind controlled trial",
+   "authors": "Zhang H, Tan J, Lu W, Han J, Kong S, Meng Y, et al",
+   "year": "2025",
+   "venue": "Neuromodulation",
+   "doi": "10.1016/j.neurom.2025.06.015",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940270"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Bilateral cerebellar intermittent theta burst stimulation enhances swallowing function and cortical reorganization in patients with subacute stroke: a randomized single-blind controlled trial",
+     "year": "2025",
+     "source": "Neuromodulation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.neurom.2025.06.015"
+    }
+   ]
+  },
+  {
+   "label": "Yang 2012",
+   "title": "Effects of transcranial direct current stimulation (tDCS) on post-stroke dysphagia",
+   "authors": "Yang EJ, Baek SR, Shin J, Lim JY, Jang HJ, Kim YK, et al",
+   "year": "2012",
+   "venue": "Restorative Neurology and Neuroscience",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "7903398"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of transcranial direct current stimulation (tDCS) on post-stroke dysphagia",
+     "year": "2012",
+     "source": "Restorative Neurology and Neuroscience",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Suntrup-Krueger 2018",
+   "title": "Randomized trial of transcranial direct current stimulation for poststroke dysphagia",
+   "authors": "Suntrup-Krueger S, Ringmaier C, Muhle P, Wollbrink A, Kemmling A, Hanning U, et al",
+   "year": "2018",
+   "venue": "Annals of Neurology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "9387201",
+    "CTG": "NCT01970384"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Randomized trial of transcranial direct current stimulation for poststroke dysphagia",
+     "year": "2018",
+     "source": "Annals of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    },
+    {
+     "title": "Transcranial direct current stimulation for dysphagia therapy in acute stroke patients",
+     "year": "(first received 28 October 2013)",
+     "source": "https://clinicaltrials.gov/ct2/show/NCT01970384",
+     "type": "OTHER",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Pingue 2018",
+   "title": "Dual transcranial direct current stimulation for poststroke dysphagia: a randomized controlled trial",
+   "authors": "Pingue V, Priori A, Malovini A, Pistarini C",
+   "year": "2018",
+   "venue": "Neurorehabilitation and Neural Repair",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313181",
+    "DOI": "10.1177/1545968318782743"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Dual transcranial direct current stimulation for poststroke dysphagia: a randomized controlled trial",
+     "year": "2018",
+     "source": "Neurorehabilitation and Neural Repair",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2020",
+   "title": "Transcranial direct current stimulation improves the swallowing function in patients with cricopharyngeal muscle dysfunction following a brainstem stroke",
+   "authors": "Wang Z-Y, Chen J-M, Lin Z-K, Ni G-X",
+   "year": "2019",
+   "venue": "Neurological Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313197",
+    "DOI": "https:doi.org/10.1007/s10072-019-04120-x"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Transcranial direct current stimulation improves the swallowing function in patients with cricopharyngeal muscle dysfunction following a brainstem stroke",
+     "year": "2019",
+     "source": "Neurological Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Sawan 2020",
+   "title": "Transcranial direct current stimulation (tDCS): its effect on improving dysphagia in stroke patients",
+   "authors": "Sawan SA, Reda AM, Kamel AH, Ali MA",
+   "year": "2020",
+   "venue": "Egyptian Journal of Neurology, Psychiatry and Neurosurgery",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313185",
+    "DOI": "10.11.1186/s41983-020-00246-4"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Transcranial direct current stimulation (tDCS): its effect on improving dysphagia in stroke patients",
+     "year": "2020",
+     "source": "Egyptian Journal of Neurology, Psychiatry and Neurosurgery",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Mao 2021",
+   "title": "Clinical study on swallowing function of brainstem stroke by tDCS",
+   "authors": "Mao H, Lyu Y, Li Y, Gan L, Ni J, Liu L, et al",
+   "year": "2022",
+   "venue": "Neurological Sciences",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313167"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on swallowing function of brainstem stroke by tDCS",
+     "year": "2022",
+     "source": "Neurological Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Kumar 2022",
+   "title": "Fostering eating after stroke (FEASt) trial for improving post-stroke dysphagia with non-invasive brain stimulation",
+   "authors": "Kumar S, Marchina S, Langmore S, Massaro J, Palmisano J, Wang N, et al",
+   "year": "2022",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-022-14390-9",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940186"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Fostering eating after stroke (FEASt) trial for improving post-stroke dysphagia with non-invasive brain stimulation",
+     "year": "2022",
+     "source": "Scientific Reports",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1038/s41598-022-14390-9"
+    }
+   ]
+  },
+  {
+   "label": "Mao 2022",
+   "title": "Clinical study on swallowing function of brainstem stroke by tDCS",
+   "authors": "Mao, H, Lyu, Y, Li, Y et al",
+   "year": "2022",
+   "venue": "Neurological Sciences",
+   "doi": "10.1007/s10072-021-05247-6",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940202"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on swallowing function of brainstem stroke by tDCS",
+     "year": "2022",
+     "source": "Neurological Sciences",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s10072-021-05247-6"
+    }
+   ]
+  },
+  {
+   "label": "Wang 2023b",
+   "title": "Efficacy of transcranial direct current stimulation combined with conventional swallowing rehabilitation training on post-stroke dysphagia",
+   "authors": "Wang L, Shi A, Xue H, Li Q, Wang J, Yang H, et al",
+   "year": "2023",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-023-10581-2",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940228"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Efficacy of transcranial direct current stimulation combined with conventional swallowing rehabilitation training on post-stroke dysphagia",
+     "year": "2023",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-023-10581-2"
+    }
+   ]
+  },
+  {
+   "label": "Li 2023",
+   "title": "Effect of transcranial direct current stimulation combined with respiratory training on dysphagia in post-stroke patients",
+   "authors": "Li H, Zhao L, Yuan X, Zhang Q, Pang Y, Li H",
+   "year": "2023",
+   "venue": "Technology and Health Care",
+   "doi": "10.3233/THC-213234",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940188"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of transcranial direct current stimulation combined with respiratory training on dysphagia in post-stroke patients",
+     "year": "2023",
+     "source": "Technology and Health Care",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3233/THC-213234"
+    }
+   ]
+  },
+  {
+   "label": "Farpour 2023",
+   "title": "Improving swallowing function and ability in post stroke dysphagia: a randomized clinical trial",
+   "authors": "Farpour S, Asadi-Shekaari M, Haghighi AB, Farpour HR",
+   "year": "2023",
+   "venue": "Dysphagia 3",
+   "doi": "10.1007/s00455-022-10470-0",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940170"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Improving swallowing function and ability in post stroke dysphagia: a randomized clinical trial",
+     "year": "2023",
+     "source": "Dysphagia 3",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-022-10470-0"
+    }
+   ]
+  },
+  {
+   "label": "Lu 2021",
+   "title": "The effects of traditional Chinese medicine sensory stimulation combined with transcranial direct current stimulation on deglutition and related complications in stroke patients with dysphagia: a randomized trial",
+   "authors": "Lu Y, Zhou W, Lin Y, Du Y, Zhang X",
+   "year": "2021",
+   "venue": "Annals of Palliative Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313165"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effects of traditional Chinese medicine sensory stimulation combined with transcranial direct current stimulation on deglutition and related complications in stroke patients with dysphagia: a randomized trial",
+     "year": "2021",
+     "source": "Annals of Palliative Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Kim 2012",
+   "title": "Effect of repetitive transcranial magnetic stimulation on patients with brain injury and dysphagia",
+   "authors": "Kim L, Chun MH, Kim BR, Lee SJ",
+   "year": "2011",
+   "venue": "Annals of Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313155"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of repetitive transcranial magnetic stimulation on patients with brain injury and dysphagia",
+     "year": "2011",
+     "source": "Annals of Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Du 2016",
+   "title": "Repetitive transcranial magnetic stimulation for rehabilitation of poststroke dysphagia: a randomized, double-blind clinical trial",
+   "authors": "Du J, Yang F, Liu L, Hu J, Cai B, Liu W, et al",
+   "year": "2016",
+   "venue": "Clinical Neurophysiology",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313141"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Repetitive transcranial magnetic stimulation for rehabilitation of poststroke dysphagia: a randomized, double-blind clinical trial",
+     "year": "2016",
+     "source": "Clinical Neurophysiology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Park 2016a",
+   "title": "Effects of bilateral repetitive transcranial magnetic stimulation on post-stroke dysphagia",
+   "authors": "Park E, Kim MS, Chang WH, Oh SM, Kim YK, Lee A, et al",
+   "year": "2017",
+   "venue": "Brain Stimulation",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313177"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of bilateral repetitive transcranial magnetic stimulation on post-stroke dysphagia",
+     "year": "2017",
+     "source": "Brain Stimulation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Tarameshlu 2019",
+   "title": "The effect of repetitive transcranial magnetic stimulation combined with traditional dysphagia therapy on poststroke dysphagia: a pilot double-blinded randomized-controlled trial",
+   "authors": "Tarameshlu M, Ansari NN, Ghelichi L, Jalaei S",
+   "year": "2019",
+   "venue": "International Jounrla of Rehabilitation Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313193",
+    "DOI": "10.1097/MRR.0000000000000336"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of repetitive transcranial magnetic stimulation combined with traditional dysphagia therapy on poststroke dysphagia: a pilot double-blinded randomized-controlled trial",
+     "year": "2019",
+     "source": "International Jounrla of Rehabilitation Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Zhang 2019",
+   "title": "Repetitive transcranial magnetic stimulation in combination with neuromuscular electrical stimulation for treatment of post-stroke dysphagia",
+   "authors": "Zhang C, Zheng X, Lu R, Yun W, Yun H, Zhou X.",
+   "year": "2019",
+   "venue": "Journal of International Medical Research",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313219",
+    "DOI": "10.1177/0300060518807340"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Repetitive transcranial magnetic stimulation in combination with neuromuscular electrical stimulation for treatment of post-stroke dysphagia",
+     "year": "2019",
+     "source": "Journal of International Medical Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Tagledin 2019",
+   "title": "The possible role of repetitive transcranial magnetic stimulationin dysphagia following brain stem infarctions",
+   "authors": "Tagledin EA, Khalil MK, Elbahnasy W, Fouda B",
+   "year": "2019",
+   "venue": "Tanta Medical Journal",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313191",
+    "DOI": "DOI: 10.4103/tmj.tmj_18_18"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The possible role of repetitive transcranial magnetic stimulationin dysphagia following brain stem infarctions",
+     "year": "2019",
+     "source": "Tanta Medical Journal",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Dong 2022",
+   "title": "High-frequency cerebellar rTMS improves the swallowing function of patients with dysphagia after brainstem stroke",
+   "authors": "Dong LH, Pan X, Wang Y, Bai G, Han C, Wang Q, et al",
+   "year": "2022",
+   "venue": "Neural Plasticity",
+   "doi": "10.1155/2022/6259693",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940166"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "High-frequency cerebellar rTMS improves the swallowing function of patients with dysphagia after brainstem stroke",
+     "year": "2022",
+     "source": "Neural Plasticity",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1155/2022/6259693"
+    }
+   ]
+  },
+  {
+   "label": "Liu 2022b",
+   "title": "Hemodynamic signal changes and swallowing improvement of repetitive transcranial magnetic stimulation on stroke patients with dysphagia: a randomized controlled study",
+   "authors": "Liu H, Peng Y, Liu Z, Wen X, Li F, Zhong L, et al",
+   "year": "2022",
+   "venue": "Frontiers in Neurology",
+   "doi": "10.3389/fneur.2022.918974",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940194"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Hemodynamic signal changes and swallowing improvement of repetitive transcranial magnetic stimulation on stroke patients with dysphagia: a randomized controlled study",
+     "year": "2022",
+     "source": "Frontiers in Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3389/fneur.2022.918974"
+    }
+   ]
+  },
+  {
+   "label": "Wang 2023a",
+   "title": "Treatment of post-stroke dysphagia with repetitive transcranial magnetic stimulation based on the bimodal balance recovery model: a pilot study",
+   "authors": "Wang L, Wang F, Lin Y, Guo X, Wang J, Liu J, et al",
+   "year": "2023",
+   "venue": "Journal of Integrated Neuroscience",
+   "doi": "10.31083/j.jin2203053",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940226"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Treatment of post-stroke dysphagia with repetitive transcranial magnetic stimulation based on the bimodal balance recovery model: a pilot study",
+     "year": "2023",
+     "source": "Journal of Integrated Neuroscience",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.31083/j.jin2203053"
+    }
+   ]
+  },
+  {
+   "label": "Zhong 2023",
+   "title": "Effects of bilateral cerebellar repetitive transcranial magnetic stimulation in poststroke dysphagia: a randomized sham-controlled trial",
+   "authors": "Zhong L, Wen X, Liu Z, Li F, Ma X, Liu H, et al",
+   "year": "2023",
+   "venue": "NeuroRehabilitation",
+   "doi": "10.3233/NRE-220268",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940276"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of bilateral cerebellar repetitive transcranial magnetic stimulation in poststroke dysphagia: a randomized sham-controlled trial",
+     "year": "2023",
+     "source": "NeuroRehabilitation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.3233/NRE-220268"
+    }
+   ]
+  },
+  {
+   "label": "Zou 2023",
+   "title": "Effect of repetitive transcranial magnetic stimulation on post-stroke dysphagia in acute stage",
+   "authors": "Zou F, Chen X, Niu L, Wang Y, Chen J, Li C, et al",
+   "year": "2023",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-022-10533-2",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940278"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of repetitive transcranial magnetic stimulation on post-stroke dysphagia in acute stage",
+     "year": "2023",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-022-10533-2"
+    }
+   ]
+  },
+  {
+   "label": "Wen 2023",
+   "title": "The effect of repetitive transcranial magnetic stimulation in synchronization with effortful swallowing on post-stroke dysphagia",
+   "authors": "Wen X, Yang Q, Liu Z, Peng Y, Wang J, Liu X, et al",
+   "year": "2023",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-022-10515-4",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940238"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effect of repetitive transcranial magnetic stimulation in synchronization with effortful swallowing on post-stroke dysphagia",
+     "year": "2023",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-022-10515-4"
+    }
+   ]
+  },
+  {
+   "label": "Dai 2023",
+   "title": "Effect of cerebellar transcranial magnetic stimulation with double-cone coil on dysphagia after subacute infratentorial stroke: a randomized, single-blinded, controlled trial",
+   "authors": "Dai M, Qiao J, Shi Z, Wei X, Chen H, Shen L, et al",
+   "year": "2023",
+   "venue": "Brain Stimulation",
+   "doi": "10.1016/j.brs.2023.05.023",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940160"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of cerebellar transcranial magnetic stimulation with double-cone coil on dysphagia after subacute infratentorial stroke: a randomized, single-blinded, controlled trial",
+     "year": "2023",
+     "source": "Brain Stimulation",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.brs.2023.05.023"
+    }
+   ]
+  },
+  {
+   "label": "Wang Z 2025",
+   "title": "Repetitive transcranial magnetic stimulation over a different side of the cortex for rehabilitating poststroke dysphagia: a randomized, double-blind clinical trial",
+   "authors": "Wang Z, Fu J, Yang C, Yao Y, He K, Sun X, et al",
+   "year": "2025",
+   "venue": "Dysphagia",
+   "doi": "10.1007/s00455-025-10842-2",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940236"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Repetitive transcranial magnetic stimulation over a different side of the cortex for rehabilitating poststroke dysphagia: a randomized, double-blind clinical trial",
+     "year": "2025",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00455-025-10842-2"
+    }
+   ]
+  },
+  {
+   "label": "Wilkinson 2025",
+   "title": "Feasibility of cerebellar stimulation for the treatment of post-stroke dysphagia",
+   "authors": "Wilkinson G, Sasegbon A, Smith CJ, Bath PM, Hamdy S",
+   "year": "2025",
+   "venue": "Cerebellum",
+   "doi": "10.1007/s12311-025-01823-0",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940240"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Feasibility of cerebellar stimulation for the treatment of post-stroke dysphagia",
+     "year": "2025",
+     "source": "Cerebellum",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s12311-025-01823-0"
+    },
+    {
+     "title": "An exploration of the application of non-invasive cerebellar stimulation in the neuro-rehabilitation of dysphagia after stroke (EXCITES) protocol",
+     "year": "2020",
+     "source": "Journal of Cerebrovascular Disease",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Unluer 2019",
+   "title": "Effects of low-frequency repetitive transcranial magnetic stimulation on swallowing function and quality of life of post-stroke patients",
+   "authors": "Unluer NO, Temucin CM, Demir N, Arslan SS, Karaduman AA",
+   "year": "2019",
+   "venue": "Dysphagia",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313195",
+    "DOI": "https://doi.org/10.1007/s00455-018-09965-6"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of low-frequency repetitive transcranial magnetic stimulation on swallowing function and quality of life of post-stroke patients",
+     "year": "2019",
+     "source": "Dysphagia",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  },
+  {
+   "label": "Wang 2023c",
+   "title": "Effect of transcutaneous auricular vagus nerve stimulation on post-stroke dysphagia",
+   "authors": "Wang Y, He Y, Jiang L, Chen X, Zou F, Yin Y, et al",
+   "year": "2023",
+   "venue": "Journal of Neurology",
+   "doi": "10.1007/s00415-022-11465-5",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940230"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effect of transcutaneous auricular vagus nerve stimulation on post-stroke dysphagia",
+     "year": "2023",
+     "source": "Journal of Neurology",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1007/s00415-022-11465-5"
+    }
+   ]
+  },
+  {
+   "label": "Darwish 2024",
+   "title": "The impact of physical therapy intervention of dysphagia on preventing pneumonia in acute stroke patients: a randomized controlled trial",
+   "authors": "Moshera D, Mohammed SE, Aya M, Ahmed SA, Heba AK",
+   "year": "2024",
+   "venue": "Physiotherapy Research International",
+   "doi": "10.1002/pri.2108",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940162"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The impact of physical therapy intervention of dysphagia on preventing pneumonia in acute stroke patients: a randomized controlled trial",
+     "year": "2024",
+     "source": "Physiotherapy Research International",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1002/pri.2108"
+    }
+   ]
+  },
+  {
+   "label": "Dehaghani 2024",
+   "title": "Combined thermal and neuromuscular stimulations for stroke-related dysphagia: a pilot randomized clinical trial",
+   "authors": "Ebrahimian DS, Hoseinzadeh MA, Salahi AA",
+   "year": "2024",
+   "venue": "Journal of Rehabilitation Sciences and Research",
+   "doi": "10.30476/JRSR",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940164"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Combined thermal and neuromuscular stimulations for stroke-related dysphagia: a pilot randomized clinical trial",
+     "year": "2024",
+     "source": "Journal of Rehabilitation Sciences and Research",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.30476/JRSR"
+    }
+   ]
+  },
+  {
+   "label": "Qian 2022",
+   "title": "Effects of comprehensive swallowing intervention on obstructive sleep apnea and dysphagia after stroke: a randomized controlled trial",
+   "authors": "Qian S, Zhang X, Wang T, Zhang L, Hu C, Jia R, et al",
+   "year": "2022",
+   "venue": "Journal of Stroke and Cerebrovascular Diseases",
+   "doi": "10.1016/j.jstrokecerebrovasdis.2022.106521",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940206"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Effects of comprehensive swallowing intervention on obstructive sleep apnea and dysphagia after stroke: a randomized controlled trial",
+     "year": "2022",
+     "source": "Journal of Stroke and Cerebrovascular Diseases",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1016/j.jstrokecerebrovasdis.2022.106521"
+    }
+   ]
+  },
+  {
+   "label": "Shao 2022",
+   "title": "The effects of adding di-tan decoction (DTD) and/or electroacupuncture (EA) to standard swallowing rehabilitation training (SRT) for improving poststroke dysphagia (PSD): a pilot, single-centred, randomized trial",
+   "authors": "Shao X, Chen B, Zhu L, Zhu L, Zheng J, Pu X, et al",
+   "year": "2022",
+   "venue": "Evidence-Based Complementary and Alternative Medicine",
+   "doi": "10.1155/2022/2011597",
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "29940212"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "The effects of adding di-tan decoction (DTD) and/or electroacupuncture (EA) to standard swallowing rehabilitation training (SRT) for improving poststroke dysphagia (PSD): a pilot, single-centred, randomized trial",
+     "year": "2022",
+     "source": "Evidence-Based Complementary and Alternative Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": "10.1155/2022/2011597"
+    }
+   ]
+  },
+  {
+   "label": "Wu 2013",
+   "title": "Clinical study on the effects of acupuncture kinesiotherapy for dysphagia caused by pseudobulbar paralysis after stroke",
+   "authors": "Wu Y, Wang L, Tuo M, Yu X, Wang Q",
+   "year": "2013",
+   "venue": "Chinese Journal of Rehabilitation Medicine",
+   "doi": null,
+   "pubmed": null,
+   "registry_or_crs": {
+    "CRS": "24313201"
+   },
+   "reference_type": "JOURNAL_ARTICLE",
+   "all_references": [
+    {
+     "title": "Clinical study on the effects of acupuncture kinesiotherapy for dysphagia caused by pseudobulbar paralysis after stroke",
+     "year": "2013",
+     "source": "Chinese Journal of Rehabilitation Medicine",
+     "type": "JOURNAL_ARTICLE",
+     "doi": null
+    }
+   ]
+  }
+ ]
+}

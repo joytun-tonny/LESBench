@@ -1,0 +1,22 @@
+{
+ "population": "People with dysphagia after acute or subacute stroke (within six months of stroke)",
+ "intervention": "Swallowing therapy (behavioural, drug, stimulation, acupuncture or combined interventions)",
+ "comparison_labels": {
+  "ST": "Swallowing therapy (any) vs placebo or usual care",
+  "ACU": "Acupuncture vs usual care",
+  "BEH": "Behavioural interventions vs usual care",
+  "DRUG": "Drug therapy vs usual care",
+  "NMES": "Neuromuscular electrical stimulation (NMES) vs usual care",
+  "PES": "Pharyngeal electrical stimulation (PES) vs usual care",
+  "PHYS": "Physical stimulation (thermal, tactile) vs usual care",
+  "TBS": "Theta burst stimulation (TBS) vs usual care",
+  "TDCS": "Transcranial direct current stimulation (tDCS) vs usual care",
+  "TMS": "Transcranial magnetic stimulation (TMS) vs usual care",
+  "VNS": "Vagus nerve stimulation vs usual care",
+  "COMB": "Combined treatment vs usual care"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {},
+ "eic_excluded": "Decision O8: no EIC or EIC+EG for this review (full restructure at pub4; 140 added studies)."
+}

@@ -1,0 +1,1964 @@
+{
+ "review_id": "review4",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:MS_SOC-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gharbharan 2021"
+   ]
+  },
+  "temporal_mcq:MS_SOC-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid"
+   ]
+  },
+  "relative_time_mcq:MS_SOC-mortality28:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gharbharan 2021"
+   ]
+  },
+  "change_explanation:MS_SOC-mortality28:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gharbharan 2021"
+   ]
+  },
+  "temporal_scenario_short_answer:MS_SOC-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid"
+   ]
+  },
+  "change_explanation:MS_SOC-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid"
+   ]
+  },
+  "event_sorting:MS_SOC-mortality28:pub4-pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: ConCoVid"
+   ]
+  },
+  "perturbation_detection:MS_SOC-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gharbharan 2021"
+   ]
+  },
+  "perturbation_detection:MS_SOC-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid"
+   ]
+  },
+  "temporal_mcq:MS_SOC-improvement_resp_support:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MS_SOC-improvement_resp_support:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MS_SOC-improvement_resp_support:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MS_SOC-weaning_IMV:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gharbharan 2020, Horby 2021"
+   ]
+  },
+  "scenario_short_answer:MS_SOC-weaning_IMV:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MS_SOC-weaning_IMV:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gharbharan 2020, Horby 2021"
+   ]
+  },
+  "temporal_mcq:MS_SOC-need_IMV:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Agarwal 2020, AlQahtani 2020, Horby 2021, Simonovich 2020"
+   ]
+  },
+  "temporal_mcq:MS_SOC-need_IMV:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MS_SOC-need_IMV:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Agarwal 2020, AlQahtani 2020, Horby 2021, Simonovich 2020"
+   ]
+  },
+  "scenario_short_answer:MS_SOC-worsening_IMV_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-worsening_IMV_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-worsening_IMV_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-worsening_IMV_or_death:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:MS_SOC-worsening_IMV_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SOC-worsening_IMV_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-worsening_IMV_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-worsening_IMV_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-worsening_IMV_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-discharged:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gharbharan 2021",
+    "no outcome data in excerpt of: Devos 2021, Horby 2021b"
+   ]
+  },
+  "scenario_short_answer:MS_SOC-discharged:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-discharged:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid",
+    "no outcome data in excerpt of: CORIPLASM, DAWn-plasma, PassItOn, RECOVERY"
+   ]
+  },
+  "temporal_mcq:MS_SOC-discharged:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MS_SOC-discharged:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid",
+    "no outcome data in excerpt of: CORIPLASM, DAWn-plasma, PassItOn, RECOVERY"
+   ]
+  },
+  "change_explanation:MS_SOC-discharged:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid",
+    "no outcome data in excerpt of: CORIPLASM, DAWn-plasma, PassItOn, RECOVERY"
+   ]
+  },
+  "perturbation_detection:MS_SOC-discharged:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Gharbharan 2021",
+    "no outcome data in excerpt of: Devos 2021, Horby 2021b"
+   ]
+  },
+  "perturbation_detection:MS_SOC-discharged:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-discharged:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: ConCoVid",
+    "no outcome data in excerpt of: CORIPLASM, DAWn-plasma, PassItOn, RECOVERY"
+   ]
+  },
+  "scenario_short_answer:MS_SOC-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MS_SOC-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MS_SOC-qol:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-qol:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:MS_SOC-qol:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "change_explanation:MS_SOC-qol:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_scenario_short_answer:MS_SOC-qol:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SOC-qol:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MS_SOC-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MS_SOC-qol:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-qol:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-G34_AE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-G34_AE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-G34_AE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-G34_AE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:MS_SOC-G34_AE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SOC-G34_AE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MS_SOC-G34_AE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SOC-G34_AE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-G34_AE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-G34_AE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-G34_AE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-G34_AE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-SAE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-SAE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SOC-SAE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SOC-SAE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:MS_SOC-SAE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SOC-SAE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MS_SOC-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SOC-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:MS_SOC-SAE:pub4-pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "perturbation_detection:MS_SOC-SAE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-SAE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-SAE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SOC-SAE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SP-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bajpai 2020, O’Donnell 2021"
+   ]
+  },
+  "temporal_mcq:MS_SP-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SP-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_SP-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:MS_SP-mortality28:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SP-mortality28:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MS_SP-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_SP-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:MS_SP-mortality28:pub4-pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "perturbation_detection:MS_SP-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bajpai 2020, O’Donnell 2021"
+   ]
+  },
+  "perturbation_detection:MS_SP-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SP-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SP-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SP-improvement:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MS_SP-improvement:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MS_SP-improvement:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MS_SP-need_IMV:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bajpai 2020"
+   ]
+  },
+  "temporal_mcq:MS_SP-need_IMV:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MS_SP-need_IMV:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Bajpai 2020"
+   ]
+  },
+  "scenario_short_answer:MS_SP-worsening_IMV_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT04421404"
+   ]
+  },
+  "temporal_mcq:MS_SP-worsening_IMV_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SP-worsening_IMV_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "scenario_short_answer:MS_SP-worsening_IMV_or_death:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:MS_SP-worsening_IMV_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "change_explanation:MS_SP-worsening_IMV_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "perturbation_detection:MS_SP-worsening_IMV_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT04421404"
+   ]
+  },
+  "perturbation_detection:MS_SP-worsening_IMV_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SP-worsening_IMV_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "temporal_mcq:MS_SP-G34_AE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MS_SP-G34_AE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MS_SP-G34_AE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MS_SP-G34_AE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_scenario_short_answer:MS_SP-G34_AE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "change_explanation:MS_SP-G34_AE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "relative_time_qa:MS_SP-G34_AE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5",
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "change_explanation:MS_SP-G34_AE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub5",
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MS_SP-G34_AE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MS_SP-G34_AE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MS_SP-G34_AE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MS_SP-G34_AE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MS_SP-SAE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: O’Donnell 2021"
+   ]
+  },
+  "scenario_short_answer:MS_SP-SAE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT04421404"
+   ]
+  },
+  "temporal_mcq:MS_SP-SAE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_SP-SAE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "temporal_scenario_short_answer:MS_SP-SAE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT04421404"
+   ]
+  },
+  "change_explanation:MS_SP-SAE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT04421404"
+   ]
+  },
+  "relative_time_mcq:MS_SP-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "change_explanation:MS_SP-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "event_sorting:MS_SP-SAE:pub4-pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: CAPRI"
+   ]
+  },
+  "perturbation_detection:MS_SP-SAE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: O’Donnell 2021"
+   ]
+  },
+  "perturbation_detection:MS_SP-SAE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: NCT04421404"
+   ]
+  },
+  "perturbation_detection:MS_SP-SAE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_SP-SAE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "temporal_mcq:MS_IG-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MS_IG-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_IG-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MS_IG-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MS_IG-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MS_IG-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_IG-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_IG-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MS_IG-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:MILD_SOC-mortality28:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SOC-mortality28:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MILD_SOC-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SOC-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:MILD_SOC-mortality28:pub4-pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-worsening_pub4:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MILD_SOC-worsening_pub4:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-worsening_pub4:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MILD_SOC-admission_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-admission_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-admission_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-admission_or_death:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:MILD_SOC-admission_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SOC-admission_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-admission_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-admission_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-admission_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-time_to_symptom_resolution:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Alemany 2022"
+   ]
+  },
+  "temporal_mcq:MILD_SOC-time_to_symptom_resolution:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-time_to_symptom_resolution:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: COnV-ert"
+   ]
+  },
+  "scenario_short_answer:MILD_SOC-time_to_symptom_resolution:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MILD_SOC-time_to_symptom_resolution:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: COnV-ert"
+   ]
+  },
+  "change_explanation:MILD_SOC-time_to_symptom_resolution:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: COnV-ert"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-time_to_symptom_resolution:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Alemany 2022"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-time_to_symptom_resolution:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-time_to_symptom_resolution:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: COnV-ert"
+   ]
+  },
+  "temporal_mcq:MILD_SOC-qol:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-qol:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-qol:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-qol:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-G34_AE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MILD_SOC-G34_AE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MILD_SOC-G34_AE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-G34_AE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:MILD_SOC-G34_AE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "change_explanation:MILD_SOC-G34_AE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_scenario_short_answer:MILD_SOC-G34_AE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SOC-G34_AE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-G34_AE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-G34_AE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-G34_AE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-G34_AE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SOC-SAE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "scenario_short_answer:MILD_SOC-SAE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_mcq:MILD_SOC-SAE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SOC-SAE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:MILD_SOC-SAE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "change_explanation:MILD_SOC-SAE:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "temporal_scenario_short_answer:MILD_SOC-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SOC-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "event_sorting:MILD_SOC-SAE:pub4-pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-SAE:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-SAE:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "study list not derivable (narrative SoF row without a pooled analysis)"
+   ]
+  },
+  "perturbation_detection:MILD_SOC-SAE:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SOC-SAE:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SP-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CoV-Early"
+   ]
+  },
+  "scenario_short_answer:MILD_SP-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SP-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SP-mortality28:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_qa:MILD_SP-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SP-mortality28:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SP-mortality28:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CoV-Early"
+   ]
+  },
+  "perturbation_detection:MILD_SP-mortality28:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SP-mortality28:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SP-admission_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CoV-Early"
+   ]
+  },
+  "temporal_mcq:MILD_SP-admission_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SP-admission_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:MILD_SP-admission_or_death:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:MILD_SP-admission_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SP-admission_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SP-admission_or_death:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CoV-Early"
+   ]
+  },
+  "perturbation_detection:MILD_SP-admission_or_death:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SP-admission_or_death:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SP-symptoms_resolved:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CoV-Early"
+   ]
+  },
+  "scenario_short_answer:MILD_SP-symptoms_resolved:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SP-symptoms_resolved:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MILD_SP-symptoms_resolved:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:MILD_SP-symptoms_resolved:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:MILD_SP-symptoms_resolved:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SP-symptoms_resolved:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CoV-Early"
+   ]
+  },
+  "perturbation_detection:MILD_SP-symptoms_resolved:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:MILD_SP-symptoms_resolved:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:MS_SOC-mortality28:pub4-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: ConCoVid"
+   ]
+  },
+  "context_misalignment:MS_SOC-discharged:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6",
+    "no text for: ConCoVid",
+    "no outcome data in excerpt of: CORIPLASM, DAWn-plasma, PassItOn, RECOVERY"
+   ]
+  },
+  "context_misalignment_mcq:MS_SOC-G34_AE:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment:MS_SP-worsening_IMV_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "context_misalignment_mcq:MS_SP-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: CAPRI"
+   ]
+  },
+  "context_misalignment:MILD_SOC-mortality28:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment_mcq:MILD_SOC-SAE:pub4-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment:MILD_SP-symptoms_resolved:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment_mcq:MS_SOC-qol:pub4-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment:MS_SOC-SAE:pub4-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment_mcq:MS_SP-SAE:pub4-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: CAPRI"
+   ]
+  },
+  "context_misalignment:MILD_SOC-admission_or_death:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment_mcq:MILD_SOC-admission_or_death:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  },
+  "context_misalignment:MILD_SOC-G34_AE:pub4-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4"
+   ]
+  },
+  "context_misalignment_mcq:MILD_SOC-SAE:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment:MILD_SOC-SAE:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  }
+ }
+}

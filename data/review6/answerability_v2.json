@@ -1,0 +1,733 @@
+{
+ "review_id": "review6",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:mortality:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994",
+    "no outcome data in excerpt of: Qiao 2017, Soubasi 1993, Yasmeen 2012"
+   ]
+  },
+  "scenario_short_answer:mortality:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:mortality:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "relative_time_mcq:mortality:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:mortality:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:mortality:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994",
+    "no outcome data in excerpt of: Qiao 2017, Soubasi 1993, Yasmeen 2012"
+   ]
+  },
+  "perturbation_detection:mortality:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:mortality:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:transfusion:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997A, Kremenopoulos 1997B, Maier 1994, Salvado 2000"
+   ]
+  },
+  "temporal_mcq:transfusion:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:transfusion:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997"
+   ]
+  },
+  "temporal_scenario_short_answer:transfusion:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997"
+   ]
+  },
+  "change_explanation:transfusion:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997"
+   ]
+  },
+  "perturbation_detection:transfusion:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997A, Kremenopoulos 1997B, Maier 1994, Salvado 2000"
+   ]
+  },
+  "perturbation_detection:transfusion:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:transfusion:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997"
+   ]
+  },
+  "temporal_mcq:NEC:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lima-Rogel 1998, Maier 1994",
+    "no outcome data in excerpt of: Arif 2005, El-Ganzoury 2014, Fauchère 2015, Haiden 2005, Maier 2002, Obladen 1991, Ohls 2001A, Ohls 2001B, Ohls 2013, Peltoniemi 2017, Qiao 2017, Song 2016"
+   ]
+  },
+  "scenario_short_answer:NEC:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:NEC:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Demetrian 2019, Juul 2020, Ohls 2001a, Ohls 2001b, Omar 2020, Ohls 2025"
+   ]
+  },
+  "relative_time_qa:NEC:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Demetrian 2019, Juul 2020, Ohls 2001a, Ohls 2001b, Omar 2020, Ohls 2025"
+   ]
+  },
+  "change_explanation:NEC:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Demetrian 2019, Juul 2020, Ohls 2001a, Ohls 2001b, Omar 2020, Ohls 2025"
+   ]
+  },
+  "perturbation_detection:NEC:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Lima-Rogel 1998, Maier 1994",
+    "no outcome data in excerpt of: Arif 2005, El-Ganzoury 2014, Fauchère 2015, Haiden 2005, Maier 2002, Obladen 1991, Ohls 2001A, Ohls 2001B, Ohls 2013, Peltoniemi 2017, Qiao 2017, Song 2016"
+   ]
+  },
+  "perturbation_detection:NEC:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:NEC:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Demetrian 2019, Juul 2020, Ohls 2001a, Ohls 2001b, Omar 2020, Ohls 2025"
+   ]
+  },
+  "scenario_short_answer:severe_IVH:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994",
+    "no outcome data in excerpt of: Fauchère 2008, Haiden 2005, Ohls 2001A, Ohls 2001B, Peltoniemi 2017, Song 2016"
+   ]
+  },
+  "temporal_mcq:severe_IVH:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:severe_IVH:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Juul 2020, Ohls 2001a, Ohls 2001b"
+   ]
+  },
+  "temporal_scenario_short_answer:severe_IVH:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Juul 2020, Ohls 2001a, Ohls 2001b"
+   ]
+  },
+  "change_explanation:severe_IVH:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Juul 2020, Ohls 2001a, Ohls 2001b"
+   ]
+  },
+  "perturbation_detection:severe_IVH:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994",
+    "no outcome data in excerpt of: Fauchère 2008, Haiden 2005, Ohls 2001A, Ohls 2001B, Peltoniemi 2017, Song 2016"
+   ]
+  },
+  "perturbation_detection:severe_IVH:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:severe_IVH:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Juul 2020, Ohls 2001a, Ohls 2001b"
+   ]
+  },
+  "temporal_mcq:ROP_stage3:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994"
+   ]
+  },
+  "scenario_short_answer:ROP_stage3:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:ROP_stage3:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:ROP_stage3:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994"
+   ]
+  },
+  "perturbation_detection:ROP_stage3:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:NDI_any:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2015, Ohls 2001A, Ohls 2013, Song 2016"
+   ]
+  },
+  "scenario_short_answer:NDI_any:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:NDI_any:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:NDI_any:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2015, Ohls 2001A, Ohls 2013, Song 2016"
+   ]
+  },
+  "perturbation_detection:NDI_any:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MDI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2008, Fauchère 2015, Song 2016"
+   ]
+  },
+  "scenario_short_answer:MDI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:MDI:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:MDI:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2008, Fauchère 2015, Song 2016"
+   ]
+  },
+  "perturbation_detection:MDI:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:PVL:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2015, Maier 2002"
+   ]
+  },
+  "scenario_short_answer:PVL:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:PVL:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:PVL:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2015, Maier 2002"
+   ]
+  },
+  "perturbation_detection:PVL:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:survival_no_severe:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2015"
+   ]
+  },
+  "scenario_short_answer:survival_no_severe:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:survival_no_severe:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:survival_no_severe:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2015"
+   ]
+  },
+  "perturbation_detection:survival_no_severe:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:enteral_feeding:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:enteral_feeding:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:enteral_feeding:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:enteral_feeding:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:enteral_feeding:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:cerebral_palsy:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2008, Fauchère 2015, Ohls 2001A, Ohls 2013, Peltoniemi 2017, Song 2016"
+   ]
+  },
+  "scenario_short_answer:cerebral_palsy:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:cerebral_palsy:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:cerebral_palsy:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Fauchère 2008, Fauchère 2015, Ohls 2001A, Ohls 2013, Peltoniemi 2017, Song 2016"
+   ]
+  },
+  "perturbation_detection:cerebral_palsy:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:BSID3_cognitive:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Ohls 2013"
+   ]
+  },
+  "scenario_short_answer:BSID3_cognitive:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:BSID3_cognitive:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:BSID3_cognitive:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Ohls 2013"
+   ]
+  },
+  "perturbation_detection:BSID3_cognitive:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:WPPSI_FSIQ:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Ohls 2013"
+   ]
+  },
+  "scenario_short_answer:WPPSI_FSIQ:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:WPPSI_FSIQ:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "perturbation_detection:WPPSI_FSIQ:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Ohls 2013"
+   ]
+  },
+  "perturbation_detection:WPPSI_FSIQ:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:ROP_any:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994",
+    "no outcome data in excerpt of: Qiao 2017, Ohls 2025"
+   ]
+  },
+  "scenario_short_answer:ROP_any:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:ROP_any:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Maier 1994",
+    "no outcome data in excerpt of: Qiao 2017, Ohls 2025"
+   ]
+  },
+  "scenario_short_answer:NDI_mod_severe:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Juul 2020, Song 2016, Ohls 2025"
+   ]
+  },
+  "temporal_mcq:NDI_mod_severe:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:NDI_mod_severe:pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Juul 2020, Song 2016, Ohls 2025"
+   ]
+  },
+  "context_misalignment_mcq:transfusion:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Kremenopoulos 1997"
+   ]
+  },
+  "context_misalignment:severe_IVH:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6",
+    "no outcome data in excerpt of: Juul 2020, Ohls 2001a, Ohls 2001b"
+   ]
+  },
+  "context_misalignment_mcq:mortality:pub5-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "context_misalignment:mortality:pub6-pub7": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub6"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "frozen_on": "2026-11-25",
+ "purpose": "D8: EIC+EG rules frozen before new reviews are built",
+ "files": {
+  "code/regrade_core.py": "6f1d267dc1989e21fcd9b7e77215233fe5359a6b4f2b15cbf818fe08ccc94aed",
+  "code/regrade_m11.py": "307e11be40939ac912dd35af2104a3354b6c06bff511cd86cbaf5b9b019f0f15",
+  "code/scoring_v1.py": "a8424d07c3126198defd23d40d5d468134fc113157727d68f0db720abd040e1a",
+  "code/eic_context_v1.py": "3efb12821adae5c38b47cdab44fb30d040fac4002ea8c27d7ebdff28a3483159",
+  "results/regrade_state_cache.json": "462ca9042d7e8a51a9ad141e2bad5fca20596f2fd95a634a7e284c725a1fc3eb"
+ }
+}

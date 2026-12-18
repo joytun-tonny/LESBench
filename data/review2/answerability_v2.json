@@ -1,0 +1,1016 @@
+{
+ "review_id": "review2",
+ "settings": [
+  "parametric",
+  "gold_context",
+  "eic",
+  "eic_eg"
+ ],
+ "labels": {
+  "temporal_mcq:RQ1-transfusion_exposure:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ1-transfusion_exposure:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Topley 1956"
+   ]
+  },
+  "temporal_mcq:RQ1-transfusion_exposure:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999, Buckstein 2024a"
+   ]
+  },
+  "relative_time_mcq:RQ1-transfusion_exposure:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Topley 1956"
+   ]
+  },
+  "change_explanation:RQ1-transfusion_exposure:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Topley 1956"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ1-transfusion_exposure:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999, Buckstein 2024a"
+   ]
+  },
+  "change_explanation:RQ1-transfusion_exposure:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999, Buckstein 2024a"
+   ]
+  },
+  "event_sorting:RQ1-transfusion_exposure:pub4-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Villarejo 1999, Buckstein 2024a"
+   ]
+  },
+  "perturbation_detection:RQ1-transfusion_exposure:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-transfusion_exposure:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Topley 1956"
+   ]
+  },
+  "perturbation_detection:RQ1-transfusion_exposure:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999, Buckstein 2024a"
+   ]
+  },
+  "scenario_short_answer:RQ1-mortality_30day:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "temporal_mcq:RQ1-mortality_30day:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-mortality_30day:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "relative_time_qa:RQ1-mortality_30day:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-mortality_30day:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-mortality_30day:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "change_explanation:RQ1-mortality_30day:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "event_sorting:RQ1-mortality_30day:pub4-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "perturbation_detection:RQ1-mortality_30day:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-mortality_30day:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-mortality_30day:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "temporal_mcq:RQ1-myocardial_infarction:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Parker 2013, Villanueva 2013"
+   ]
+  },
+  "scenario_short_answer:RQ1-myocardial_infarction:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-myocardial_infarction:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a, Villarejo 1999",
+    "no outcome data in excerpt of: English 2024, Naidech 2010"
+   ]
+  },
+  "relative_time_mcq:RQ1-myocardial_infarction:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-myocardial_infarction:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-myocardial_infarction:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a, Villarejo 1999",
+    "no outcome data in excerpt of: English 2024, Naidech 2010"
+   ]
+  },
+  "change_explanation:RQ1-myocardial_infarction:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a, Villarejo 1999",
+    "no outcome data in excerpt of: English 2024, Naidech 2010"
+   ]
+  },
+  "event_sorting:RQ1-myocardial_infarction:pub4-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Buckstein 2024a, Villarejo 1999",
+    "no outcome data in excerpt of: English 2024, Naidech 2010"
+   ]
+  },
+  "perturbation_detection:RQ1-myocardial_infarction:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Parker 2013, Villanueva 2013"
+   ]
+  },
+  "perturbation_detection:RQ1-myocardial_infarction:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-myocardial_infarction:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a, Villarejo 1999",
+    "no outcome data in excerpt of: English 2024, Naidech 2010"
+   ]
+  },
+  "scenario_short_answer:RQ1-congestive_heart_failure:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Lacroix 2007, Parker 2013"
+   ]
+  },
+  "temporal_mcq:RQ1-congestive_heart_failure:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gillies 2020, Kola 2020"
+   ]
+  },
+  "scenario_short_answer:RQ1-congestive_heart_failure:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "relative_time_qa:RQ1-congestive_heart_failure:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gillies 2020, Kola 2020"
+   ]
+  },
+  "change_explanation:RQ1-congestive_heart_failure:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gillies 2020, Kola 2020"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ1-congestive_heart_failure:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "change_explanation:RQ1-congestive_heart_failure:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "event_sorting:RQ1-congestive_heart_failure:pub4-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "perturbation_detection:RQ1-congestive_heart_failure:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Lacroix 2007, Parker 2013"
+   ]
+  },
+  "perturbation_detection:RQ1-congestive_heart_failure:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gillies 2020, Kola 2020"
+   ]
+  },
+  "perturbation_detection:RQ1-congestive_heart_failure:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "temporal_mcq:RQ1-cva_stroke:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Holst 2014"
+   ]
+  },
+  "scenario_short_answer:RQ1-cva_stroke:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "temporal_mcq:RQ1-cva_stroke:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Cooper 2011, Hayakawa 2023, Taccone 2024"
+   ]
+  },
+  "relative_time_mcq:RQ1-cva_stroke:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "change_explanation:RQ1-cva_stroke:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ1-cva_stroke:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Cooper 2011, Hayakawa 2023, Taccone 2024"
+   ]
+  },
+  "change_explanation:RQ1-cva_stroke:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Cooper 2011, Hayakawa 2023, Taccone 2024"
+   ]
+  },
+  "event_sorting:RQ1-cva_stroke:pub4-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no outcome data in excerpt of: Cooper 2011, Hayakawa 2023, Taccone 2024"
+   ]
+  },
+  "perturbation_detection:RQ1-cva_stroke:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Holst 2014"
+   ]
+  },
+  "perturbation_detection:RQ1-cva_stroke:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "perturbation_detection:RQ1-cva_stroke:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Cooper 2011, Hayakawa 2023, Taccone 2024"
+   ]
+  },
+  "scenario_short_answer:RQ1-thromboembolism:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "temporal_mcq:RQ1-thromboembolism:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "scenario_short_answer:RQ1-thromboembolism:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "relative_time_qa:RQ1-thromboembolism:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "change_explanation:RQ1-thromboembolism:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "temporal_scenario_short_answer:RQ1-thromboembolism:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "change_explanation:RQ1-thromboembolism:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "event_sorting:RQ1-thromboembolism:pub4-pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "perturbation_detection:RQ1-thromboembolism:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-thromboembolism:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gobatto 2019"
+   ]
+  },
+  "perturbation_detection:RQ1-thromboembolism:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "temporal_mcq:RQ1-rebleeding:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ1-rebleeding:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-rebleeding:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "relative_time_mcq:RQ1-rebleeding:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "change_explanation:RQ1-rebleeding:pub4-pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-rebleeding:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ1-rebleeding:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_mcq:RQ1-pneumonia:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Fan 2014, Villanueva 2013"
+   ]
+  },
+  "scenario_short_answer:RQ1-pneumonia:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "target version has no SoF row (not visible in the inputs)"
+   ]
+  },
+  "temporal_mcq:RQ1-pneumonia:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-pneumonia:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Fan 2014, Villanueva 2013"
+   ]
+  },
+  "scenario_short_answer:RQ1-infection:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gillies 2020"
+   ]
+  },
+  "temporal_mcq:RQ1-infection:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "scenario_short_answer:RQ1-infection:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "temporal_scenario_short_answer:RQ1-infection:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "change_explanation:RQ1-infection:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "perturbation_detection:RQ1-infection:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: Gillies 2020"
+   ]
+  },
+  "perturbation_detection:RQ1-infection:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "scenario_short_answer:RQ1-unfavourable_neuro_outcome:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "temporal_mcq:RQ1-unfavourable_neuro_outcome:pub4": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "scenario_short_answer:RQ1-unfavourable_neuro_outcome:pub5": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": true,
+   "eic_eg": true,
+   "eic_reasons": []
+  },
+  "perturbation_detection:RQ1-unfavourable_neuro_outcome:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "temporal_mcq:RQ2-transfusion_exposure:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ2-transfusion_exposure:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ2-mortality_30day:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: New 2025 (RePAST), de Gast Bakker 2013"
+   ]
+  },
+  "perturbation_detection:RQ2-mortality_30day:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: New 2025 (RePAST), de Gast Bakker 2013"
+   ]
+  },
+  "temporal_mcq:RQ2-nmods:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "perturbation_detection:RQ2-nmods:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row"
+   ]
+  },
+  "scenario_short_answer:RQ2-cva:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Cholette 2017, Lacroix 2007 (TRIPICU)"
+   ]
+  },
+  "perturbation_detection:RQ2-cva:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Cholette 2017, Lacroix 2007 (TRIPICU)"
+   ]
+  },
+  "temporal_mcq:RQ2-infection:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Cholette 2017"
+   ]
+  },
+  "perturbation_detection:RQ2-infection:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Cholette 2017"
+   ]
+  },
+  "scenario_short_answer:RQ2-thrombosis:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Lacroix 2007 (TRIPICU)"
+   ]
+  },
+  "perturbation_detection:RQ2-thrombosis:pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "prior version has no rated row",
+    "no outcome data in excerpt of: Lacroix 2007 (TRIPICU)"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-transfusion_exposure:pub4-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Villarejo 1999, Buckstein 2024a"
+   ]
+  },
+  "context_misalignment:RQ1-mortality_30day:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-myocardial_infarction:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a, Villarejo 1999",
+    "no outcome data in excerpt of: English 2024, Naidech 2010"
+   ]
+  },
+  "context_misalignment:RQ1-cva_stroke:pub4-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no outcome data in excerpt of: Cooper 2011, Hayakawa 2023, Taccone 2024"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-thromboembolism:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "context_misalignment:RQ1-mortality_30day:pub4-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: Byun 2023, Morton 2022, Naidech 2010"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-congestive_heart_failure:pub4-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "context_misalignment:RQ1-congestive_heart_failure:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no text for: Villarejo 1999"
+   ]
+  },
+  "context_misalignment_mcq:RQ1-thromboembolism:pub4-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "item needs versions outside the hop: pub4",
+    "no text for: Buckstein 2024a",
+    "no outcome data in excerpt of: English 2024"
+   ]
+  },
+  "context_misalignment:RQ1-infection:pub5-pub6": {
+   "parametric": false,
+   "gold_context": true,
+   "eic": false,
+   "eic_eg": false,
+   "eic_reasons": [
+    "no outcome data in excerpt of: English 2024"
+   ]
+  }
+ }
+}

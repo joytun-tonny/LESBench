@@ -1,0 +1,10 @@
+{
+ "population": "Women with advanced epithelial ovarian cancer",
+ "intervention": "Neoadjuvant (platinum-based) chemotherapy followed by interval cytoreductive surgery",
+ "comparison_labels": {
+  "NACT": "Neoadjuvant chemotherapy and interval surgery vs primary cytoreductive surgery followed by chemotherapy"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}

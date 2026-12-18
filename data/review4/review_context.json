@@ -1,0 +1,14 @@
+{
+ "population": "People with COVID-19",
+ "intervention": "Convalescent plasma",
+ "comparison_labels": {
+  "MS_SOC": "Convalescent plasma vs placebo or standard care alone, moderate-to-severe disease",
+  "MS_SP": "Convalescent plasma vs standard plasma, moderate-to-severe disease",
+  "MS_IG": "Convalescent plasma vs human immunoglobulin, moderate-to-severe disease",
+  "MILD_SOC": "Convalescent plasma vs placebo or standard care alone, mild disease",
+  "MILD_SP": "Convalescent plasma vs standard plasma, outpatients with mild disease"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}

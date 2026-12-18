@@ -1,0 +1,10 @@
+{
+ "population": "Adults with myocardial infarction, stable angina, after coronary artery bypass graft surgery or percutaneous coronary intervention, or with heart failure, eligible for cardiac rehabilitation",
+ "intervention": "Interventions with the specific aim of increasing enrolment in, adherence to, or completion of cardiac rehabilitation",
+ "comparison_labels": {
+  "CR": "Interventions to promote cardiac rehabilitation utilisation vs no such intervention (equivalent opportunity to attend cardiac rehabilitation)"
+ },
+ "pre_rq_comparison_labels": {},
+ "population_scope_labels": {},
+ "prior_row_outcome_label_overrides": {}
+}
