@@ -1,5 +1,7 @@
 # LESBench
 
+**Paper:** [LESBench: Can Language Models Reliably Update Evidence Certainty in Living Evidence Synthesis?](https://arxiv.org/abs/2612.21062) (arXiv:2612.21062)
+
 LESBench (Living Evidence Synthesis Benchmark) is a benchmark for one step of maintaining a living
 systematic review: deciding, for each outcome, whether the GRADE certainty of the evidence should
 change when the review is updated, and why. It is built from the complete version histories of ten
@@ -163,5 +165,18 @@ resource for evaluating language models and must not be used to make clinical de
 
 ## Citation
 
-LESBench: Can language models reliably update evidence certainty in living evidence synthesis?
+If you use LESBench, please cite [the paper](https://arxiv.org/abs/2612.21062):
+
+```bibtex
+@misc{tonny2026lesbench,
+  title         = {{LESBench}: Can Language Models Reliably Update Evidence Certainty in Living Evidence Synthesis?},
+  author        = {Tonny, Joytun and Rahman, Sajidur and Sayeedi, Md. Faiyaz Abdullah and Mukta, Saddam and Arefeen, Md Adnan and Sadeque, Farig and Shatabda, Swakkhar},
+  year          = {2026},
+  eprint        = {2612.21062},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.21062}
+}
+```
+
 Please also cite the ten source reviews listed in `DATA_LICENSE.md`.
